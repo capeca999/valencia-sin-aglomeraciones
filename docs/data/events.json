@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T15:09+01:00",
+ "updated": "2026-11-28T23:30+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -529,7 +529,7 @@
   },
   {
    "date": "2026-11-28",
-   "title": "Una concentración en València subraya este sábado la \"necesidad de mantener viva la memoria\" de las víctimas de la dana",
+   "title": "Una concentración en Valencia subraya este sábado la \"necesidad de mantener viva la memoria\" de las víctimas de la dana",
    "type": "Manifestación",
    "zones": [],
    "level": 2,
@@ -540,7 +540,7 @@
    "official": false,
    "confirmed": false,
    "approx": true,
-   "raw": "Una concentración en València subraya este sábado la \"necesidad de mantener viva la memoria\" de las víctimas de la dana Ultima Hora",
+   "raw": "Una concentración en Valencia subraya este sábado la \"necesidad de mantener viva la memoria\" de las víctimas de la dana Teleprensa",
    "tags": [],
    "sid": "prensa",
    "geo": [],
@@ -554,8 +554,8 @@
    },
    "from": "",
    "source": {
-    "name": "Prensa: Ultima Hora",
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYVVQR1VZRWl0NmxkajFUVURiYlFvTTBIWlhKeWxlU04zRmZJOHhFWWxtaEh2cGhUZjg5SGVkWnhCSVdCY2ZiaExjZ3pWUDVHZFFnQ1BmNHhhVFZKVUpxd0VZM3NpUHFPLThBOTA5NTBQN2pxOE1GX0dNTXdEVTF4WVc0Sk1reFZtaFZ5SXZnS1NVYlc1MjliQ3NYQ0hOZmFUWXlrQlFwTTRNYkljd3hOS1dPaUFQNHpBUU8xYTdydWlRQWdFZ0FucC1oYUJ1dWIwcnNjd0lneEhCQVZBR3V4cVNPUUUxNmFZR0pNMHN6Q0s?oc=5"
+    "name": "Prensa: Teleprensa",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNUR1SzNkaGdpZ0NheFdlLWpmX0k0M2ZMb2ZJaHlWVWt4cXc3ZnVjYTdJOVI4bjNBRDl0XzBZSTUzQ3ZKNkZlQ2gyMEhYTXRFc1N1OTJWdU5ncVV4WTdJU040SFpSTTZ3NDZaNzQzc2hfSW84OGxTNVBVa09MNmxOcExLZnJGUU4wazRRbk9PXzdBV2J3ZUx0TzR6THhDamRhOVkxM1F6SEVqRHAzdzQxQ3FpVmhURzhSTkxLbVVxTm12TTJjYS15cEwtV0paejJKSjZkeHUxMTRnNTdIYkEwNm9uX1gwYW_SAecBQVVfeXFMTzVEdUszZGhnaWdDYXhXZS1qZl9JNDNmTG9mSWh5VlVreHF3N2Z1Y2E3STlSOG4zQUQ5dF8wWUk1M0N2SjZGZUNoMjBIWE10RXNTdTkyVnVOZ3FVeFk3SVNONEhaUk02dzQ2Wjc0M3NoX0lvODhsUzVQVWtPTDZsTnBMS2ZyRlFOMGs0UW5PT183QVdid2VMdE80ekx4Q2pkYTlZMTNRekhFakRwM3c0MUNxaVZoVEc4Uk5MS21VcU5tdk0yY2EteXBMLVdKWnoySko2ZHh1MTE0ZzU3SGJBMDZvbl9YMGFv?oc=5"
    }
   },
   {
