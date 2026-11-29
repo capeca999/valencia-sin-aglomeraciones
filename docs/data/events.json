@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:30+01:00",
+ "updated": "2026-11-29T02:00+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -419,43 +419,6 @@
  ],
  "events": [
   {
-   "date": "2026-11-27",
-   "title": "Feria Valencia: 2 RUEDAS",
-   "type": "Feria",
-   "zones": [
-    "feria"
-   ],
-   "level": 2,
-   "start": "10:00",
-   "to": "20:30",
-   "people": "decenas de miles de visitantes",
-   "tip": "El metro (líneas 2 y 4, parada Fira València) y los accesos al recinto van llenos, sobre todo por la tarde y el fin de semana.",
-   "official": true,
-   "confirmed": true,
-   "approx": true,
-   "raw": "",
-   "tags": [],
-   "sid": "feria",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "title": "Fira València: 2 RUEDAS",
-     "tip": "El metro (línies 2 i 4, parada Fira València) i els accessos al recinte van plens, sobretot per la vesprada i el cap de setmana.",
-     "people": "desenes de milers de visitants"
-    },
-    "en": {
-     "title": "Feria Valencia: 2 RUEDAS",
-     "tip": "The metro (lines 2 and 4, Fira València stop) and the access roads to the venue are crowded, especially in the afternoon and at weekends.",
-     "people": "tens of thousands of visitors"
-    }
-   },
-   "from": "10:00",
-   "source": {
-    "name": "Feria Valencia (calendario oficial)",
-    "url": "https://dosruedas.feriavalencia.com/"
-   }
-  },
-  {
    "date": "2026-11-28",
    "title": "Feria Valencia: 2 RUEDAS",
    "type": "Feria",
@@ -490,72 +453,6 @@
    "source": {
     "name": "Feria Valencia (calendario oficial)",
     "url": "https://dosruedas.feriavalencia.com/"
-   }
-  },
-  {
-   "date": "2026-11-28",
-   "title": "Mind Enterprises",
-   "type": "Concierto / espectáculo",
-   "zones": [
-    "roig"
-   ],
-   "level": 1,
-   "start": "21:00",
-   "to": "00:15",
-   "people": "hasta 2.000 personas",
-   "tip": "Evita el entorno del Auditorio del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
-   "official": true,
-   "confirmed": true,
-   "approx": true,
-   "raw": "",
-   "tags": [],
-   "sid": "roig_arena",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "tip": "Evita els voltants del Auditori del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
-     "people": "fins a 2.000 persones"
-    },
-    "en": {
-     "tip": "Avoid the area around the Roig Arena Auditorium (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
-     "people": "up to 2,000 people"
-    }
-   },
-   "from": "19:45",
-   "source": {
-    "name": "Roig Arena (web oficial)",
-    "url": "https://www.roigarena.com/es/event/mind-enterprises-20261128/"
-   }
-  },
-  {
-   "date": "2026-11-28",
-   "title": "Una concentración en Valencia subraya este sábado la \"necesidad de mantener viva la memoria\" de las víctimas de la dana",
-   "type": "Manifestación",
-   "zones": [],
-   "level": 2,
-   "start": "",
-   "to": "",
-   "people": "",
-   "tip": "Convocatoria publicada en prensa; hora y recorrido pueden cambiar. Las manifestaciones suelen cortar calles del centro y pueden ser ruidosas.",
-   "official": false,
-   "confirmed": false,
-   "approx": true,
-   "raw": "Una concentración en Valencia subraya este sábado la \"necesidad de mantener viva la memoria\" de las víctimas de la dana Teleprensa",
-   "tags": [],
-   "sid": "prensa",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "tip": "Convocatòria publicada en premsa; l'hora i el recorregut poden canviar. Les manifestacions solen tallar carrers del centre i poden ser sorolloses."
-    },
-    "en": {
-     "tip": "Call published in the press; time and route may change. Demonstrations usually close streets in the centre and can be noisy."
-    }
-   },
-   "from": "",
-   "source": {
-    "name": "Prensa: Teleprensa",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNUR1SzNkaGdpZ0NheFdlLWpmX0k0M2ZMb2ZJaHlWVWt4cXc3ZnVjYTdJOVI4bjNBRDl0XzBZSTUzQ3ZKNkZlQ2gyMEhYTXRFc1N1OTJWdU5ncVV4WTdJU040SFpSTTZ3NDZaNzQzc2hfSW84OGxTNVBVa09MNmxOcExLZnJGUU4wazRRbk9PXzdBV2J3ZUx0TzR6THhDamRhOVkxM1F6SEVqRHAzdzQxQ3FpVmhURzhSTkxLbVVxTm12TTJjYS15cEwtV0paejJKSjZkeHUxMTRnNTdIYkEwNm9uX1gwYW_SAecBQVVfeXFMTzVEdUszZGhnaWdDYXhXZS1qZl9JNDNmTG9mSWh5VlVreHF3N2Z1Y2E3STlSOG4zQUQ5dF8wWUk1M0N2SjZGZUNoMjBIWE10RXNTdTkyVnVOZ3FVeFk3SVNONEhaUk02dzQ2Wjc0M3NoX0lvODhsUzVQVWtPTDZsTnBMS2ZyRlFOMGs0UW5PT183QVdid2VMdE80ekx4Q2pkYTlZMTNRekhFakRwM3c0MUNxaVZoVEc4Uk5MS21VcU5tdk0yY2EteXBMLVdKWnoySko2ZHh1MTE0ZzU3SGJBMDZvbl9YMGFv?oc=5"
    }
   },
   {
@@ -2966,6 +2863,76 @@
    "source": {
     "name": "Roig Arena (web oficial)",
     "url": "https://www.roigarena.com/es/event/walls-en-valencia-20270115/"
+   }
+  },
+  {
+   "date": "2027-01-16",
+   "title": "Ritorno a la via dalma Tour - Sergio Dalma",
+   "type": "Concierto / espectáculo",
+   "zones": [
+    "roig"
+   ],
+   "level": 2,
+   "start": "21:00",
+   "to": "00:15",
+   "people": "hasta 15.000 personas",
+   "tip": "Evita el entorno del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
+   "official": true,
+   "confirmed": true,
+   "approx": true,
+   "raw": "",
+   "tags": [],
+   "sid": "roig_arena",
+   "geo": [],
+   "i18n": {
+    "va": {
+     "tip": "Evita els voltants del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
+     "people": "fins a 15.000 persones"
+    },
+    "en": {
+     "tip": "Avoid the area around the Roig Arena (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
+     "people": "up to 15,000 people"
+    }
+   },
+   "from": "19:45",
+   "source": {
+    "name": "Roig Arena (web oficial)",
+    "url": "https://www.roigarena.com/es/event/sergio-dalma-20270116/"
+   }
+  },
+  {
+   "date": "2027-01-16",
+   "title": "El Tour Intergaláctico - La La Love You",
+   "type": "Concierto / espectáculo",
+   "zones": [
+    "roig"
+   ],
+   "level": 1,
+   "start": "21:00",
+   "to": "00:15",
+   "people": "hasta 2.000 personas",
+   "tip": "Evita el entorno del Auditorio del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
+   "official": true,
+   "confirmed": true,
+   "approx": true,
+   "raw": "",
+   "tags": [],
+   "sid": "roig_arena",
+   "geo": [],
+   "i18n": {
+    "va": {
+     "tip": "Evita els voltants del Auditori del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
+     "people": "fins a 2.000 persones"
+    },
+    "en": {
+     "tip": "Avoid the area around the Roig Arena Auditorium (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
+     "people": "up to 2,000 people"
+    }
+   },
+   "from": "19:45",
+   "source": {
+    "name": "Roig Arena (web oficial)",
+    "url": "https://www.roigarena.com/es/event/la-la-tour-2027-20270116/"
    }
   },
   {
@@ -5855,7 +5822,7 @@
    "id": "roig_arena",
    "name": "Roig Arena (web oficial)",
    "ok": true,
-   "count": 36
+   "count": 37
   },
   {
    "id": "visitvalencia",
@@ -5867,7 +5834,7 @@
    "id": "feria",
    "name": "Feria Valencia (calendario oficial de ferias)",
    "ok": true,
-   "count": 48
+   "count": 47
   },
   {
    "id": "cruceros",
@@ -5885,7 +5852,7 @@
    "id": "prensa",
    "name": "Prensa (Google News): manifestaciones y huelgas, marcadas como «sin confirmar»",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "id": "meteo",
@@ -5921,7 +5888,7 @@
  "health": {
   "geoportal": {
    "zero_since": "2026-11-23",
-   "zero_days": 6
+   "zero_days": 7
   },
   "laliga": {},
   "roig_arena": {},
@@ -5929,13 +5896,13 @@
   "feria": {},
   "cruceros": {
    "zero_since": "2026-11-28",
-   "zero_days": 1
+   "zero_days": 2
   },
   "fiestas": {},
   "prensa": {},
   "meteo": {
    "zero_since": "2026-11-26",
-   "zero_days": 3
+   "zero_days": 4
   },
   "refugios": {},
   "fallas": {},
