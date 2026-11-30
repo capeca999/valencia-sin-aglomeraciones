@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:40+01:00",
+ "updated": "2026-11-30T02:46+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -418,111 +418,6 @@
   }
  ],
  "events": [
-  {
-   "date": "2026-11-28",
-   "title": "Feria Valencia: 2 RUEDAS",
-   "type": "Feria",
-   "zones": [
-    "feria"
-   ],
-   "level": 2,
-   "start": "10:00",
-   "to": "20:30",
-   "people": "decenas de miles de visitantes",
-   "tip": "El metro (líneas 2 y 4, parada Fira València) y los accesos al recinto van llenos, sobre todo por la tarde y el fin de semana.",
-   "official": true,
-   "confirmed": true,
-   "approx": true,
-   "raw": "",
-   "tags": [],
-   "sid": "feria",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "title": "Fira València: 2 RUEDAS",
-     "tip": "El metro (línies 2 i 4, parada Fira València) i els accessos al recinte van plens, sobretot per la vesprada i el cap de setmana.",
-     "people": "desenes de milers de visitants"
-    },
-    "en": {
-     "title": "Feria Valencia: 2 RUEDAS",
-     "tip": "The metro (lines 2 and 4, Fira València stop) and the access roads to the venue are crowded, especially in the afternoon and at weekends.",
-     "people": "tens of thousands of visitors"
-    }
-   },
-   "from": "10:00",
-   "source": {
-    "name": "Feria Valencia (calendario oficial)",
-    "url": "https://dosruedas.feriavalencia.com/"
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "title": "Feria Valencia: 2 RUEDAS y Elecciones Seccionales y CPCCS Ecuador 2027",
-   "type": "Feria",
-   "zones": [
-    "feria"
-   ],
-   "level": 2,
-   "start": "10:00",
-   "to": "20:30",
-   "people": "decenas de miles de visitantes",
-   "tip": "El metro (líneas 2 y 4, parada Fira València) y los accesos al recinto van llenos, sobre todo por la tarde y el fin de semana.",
-   "official": true,
-   "confirmed": true,
-   "approx": true,
-   "raw": "",
-   "tags": [],
-   "sid": "feria",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "title": "Fira València: 2 RUEDAS i Elecciones Seccionales y CPCCS Ecuador 2027",
-     "tip": "El metro (línies 2 i 4, parada Fira València) i els accessos al recinte van plens, sobretot per la vesprada i el cap de setmana.",
-     "people": "desenes de milers de visitants"
-    },
-    "en": {
-     "title": "Feria Valencia: 2 RUEDAS and Elecciones Seccionales y CPCCS Ecuador 2027",
-     "tip": "The metro (lines 2 and 4, Fira València stop) and the access roads to the venue are crowded, especially in the afternoon and at weekends.",
-     "people": "tens of thousands of visitors"
-    }
-   },
-   "from": "10:00",
-   "source": {
-    "name": "Feria Valencia (calendario oficial)",
-    "url": "https://dosruedas.feriavalencia.com/"
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "title": "La izquierda sacude la jornada de reflexión del 29N con una concentración política en Valencia",
-   "type": "Manifestación",
-   "zones": [],
-   "level": 2,
-   "start": "",
-   "to": "",
-   "people": "",
-   "tip": "Convocatoria publicada en prensa; hora y recorrido pueden cambiar. Las manifestaciones suelen cortar calles del centro y pueden ser ruidosas.",
-   "official": false,
-   "confirmed": false,
-   "approx": true,
-   "raw": "La izquierda sacude la jornada de reflexión del 29N con una concentración política en Valencia El Debate",
-   "tags": [],
-   "sid": "prensa",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "tip": "Convocatòria publicada en premsa; l'hora i el recorregut poden canviar. Les manifestacions solen tallar carrers del centre i poden ser sorolloses."
-    },
-    "en": {
-     "tip": "Call published in the press; time and route may change. Demonstrations usually close streets in the centre and can be noisy."
-    }
-   },
-   "from": "",
-   "source": {
-    "name": "Prensa: El Debate",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPblRXY2Y3VU5rYTcxQ24taUtGemkxQnJsNWkxcHQwVFNsaF94T3djNnZOUjZtOEZ4WTltb3hMbWZsVU03d0tLeTlXMkFlb3c3azRlS0Z6bWw0VWdSUHBYc3RXeW5idEtTU2s5RmZuVmZGSmZtQXZDdEVIZlNDZGRZNGNZTEJoLTFIRnIxLTFhUjlDS2dLM2FWMzRGRERoMTAtZ2xYdVNtbFh6bDJkVVE0RHFnRUZBdEF4SnFhVGlNbnFyTzBxNGt4c2NSNVhEZFE3V3laalVSRVZESEtv0gHiAUFVX3lxTFBSaUc5YmthXzZJaWdBQm5xOEhlWUN3RUNjcWpWbWltZzVJdXduazJEcFFRSGs5UktLRm11UV9Ea05WczlwdFV5T0R1VG9XdzgteTBTQk1mVEV0RHJsNEFzT2s5d1V3ZE9UQkVEclRKQkV3c1BCeGo2TU8zLVpYcS03MGNTZXg2U0pvUHE2NHdrRjFxY250RExLVE5fX05ubUFxWUxHVTVIVVBLMjlBSnlLMFhqUUpud1RVX01lWjNqT1ZLTHVsa1VUM2l6Q1N2VW5VZDRNem8tQTRmOHJIQ2VrSHc?oc=5"
-   }
-  },
   {
    "date": "2026-12-03",
    "title": "Feria Valencia: EXPO 42K FERIA VALENCIA",
@@ -5799,7 +5694,7 @@
    "id": "feria",
    "name": "Feria Valencia (calendario oficial de ferias)",
    "ok": true,
-   "count": 47
+   "count": 45
   },
   {
    "id": "cruceros",
@@ -5817,7 +5712,7 @@
    "id": "prensa",
    "name": "Prensa (Google News): manifestaciones y huelgas, marcadas como «sin confirmar»",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "meteo",
@@ -5853,7 +5748,7 @@
  "health": {
   "geoportal": {
    "zero_since": "2026-11-23",
-   "zero_days": 7
+   "zero_days": 8
   },
   "laliga": {},
   "roig_arena": {},
@@ -5861,13 +5756,16 @@
   "feria": {},
   "cruceros": {
    "zero_since": "2026-11-28",
-   "zero_days": 2
+   "zero_days": 3
   },
   "fiestas": {},
-  "prensa": {},
+  "prensa": {
+   "zero_since": "2026-11-30",
+   "zero_days": 1
+  },
   "meteo": {
    "zero_since": "2026-11-26",
-   "zero_days": 4
+   "zero_days": 5
   },
   "refugios": {},
   "fallas": {},
