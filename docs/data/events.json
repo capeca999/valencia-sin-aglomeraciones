@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:52+01:00",
+ "updated": "2026-12-01T10:12+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -4892,7 +4892,7 @@
    "laeq": 56.8,
    "laeq_d": 58.6,
    "laeq_e": 56.2,
-   "laeq_n": 51.8,
+   "laeq_n": 51.9,
    "source": "https://opendata.vlci.valencia.es/dataset/t248652-daily"
   },
   {
@@ -4902,7 +4902,7 @@
    "lon": -0.37514680000003864,
    "date": "2026-11-30",
    "laeq": 58.4,
-   "laeq_d": 60.3,
+   "laeq_d": 60.4,
    "laeq_e": 57.6,
    "laeq_n": 51.9,
    "source": "https://opendata.vlci.valencia.es/dataset/t248680-daily"
