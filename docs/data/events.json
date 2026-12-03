@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:54+01:00",
+ "updated": "2026-12-03T05:56+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -5006,7 +5006,7 @@
    "lat": 39.4613594,
    "lon": -0.37514680000003864,
    "date": "2026-12-01",
-   "laeq": 58.6,
+   "laeq": 58.7,
    "laeq_d": 60.1,
    "laeq_e": 59.4,
    "laeq_n": 53.5,
@@ -6084,9 +6084,8 @@
   {
    "id": "cruceros",
    "name": "Escalas de cruceros en el puerto (CruiseTimetables, no oficial)",
-   "ok": false,
-   "count": 0,
-   "error": "No se pudo descargar https://www.cruisetimetables.com/valenciaspainschedule-dec2026.html: 429 Client Error: Too Many Requests for url: https://www.cruisetimetables.com/valenciaspainschedule-dec2026.html"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "fiestas",
@@ -6134,25 +6133,24 @@
  "health": {
   "geoportal": {
    "zero_since": "2026-11-23",
-   "zero_days": 10
+   "zero_days": 11
   },
   "laliga": {},
   "roig_arena": {},
   "visitvalencia": {},
   "feria": {},
   "cruceros": {
-   "fail_since": "2026-12-02",
-   "last_error": "No se pudo descargar https://www.cruisetimetables.com/valenciaspainschedule-dec2026.html: 429 Client Error: Too Many Requests for url: https://www.cruisetimetables.com/valenciaspainschedule-dec2026.html",
-   "fail_days": 1
+   "zero_since": "2026-12-03",
+   "zero_days": 1
   },
   "fiestas": {},
   "prensa": {
    "zero_since": "2026-11-30",
-   "zero_days": 3
+   "zero_days": 4
   },
   "meteo": {
    "zero_since": "2026-11-26",
-   "zero_days": 7
+   "zero_days": 8
   },
   "refugios": {},
   "fallas": {},
