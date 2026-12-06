@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:43+01:00",
+ "updated": "2026-12-06T02:24+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -419,8 +419,8 @@
  ],
  "events": [
   {
-   "date": "2026-12-04",
-   "title": "Feria Valencia: EXPO 42K FERIA VALENCIA y FERIA DEL AUTOMÓVIL DE VALÈNCIA",
+   "date": "2026-12-05",
+   "title": "Feria Valencia: FERIA DEL AUTOMÓVIL DE VALÈNCIA",
    "type": "Feria",
    "zones": [
     "feria"
@@ -439,12 +439,12 @@
    "geo": [],
    "i18n": {
     "va": {
-     "title": "Fira València: EXPO 42K FERIA VALENCIA i FERIA DEL AUTOMÓVIL DE VALÈNCIA",
+     "title": "Fira València: FERIA DEL AUTOMÓVIL DE VALÈNCIA",
      "tip": "El metro (línies 2 i 4, parada Fira València) i els accessos al recinte van plens, sobretot per la vesprada i el cap de setmana.",
      "people": "desenes de milers de visitants"
     },
     "en": {
-     "title": "Feria Valencia: EXPO 42K FERIA VALENCIA and FERIA DEL AUTOMÓVIL DE VALÈNCIA",
+     "title": "Feria Valencia: FERIA DEL AUTOMÓVIL DE VALÈNCIA",
      "tip": "The metro (lines 2 and 4, Fira València stop) and the access roads to the venue are crowded, especially in the afternoon and at weekends.",
      "people": "tens of thousands of visitors"
     }
@@ -452,79 +452,7 @@
    "from": "10:00",
    "source": {
     "name": "Feria Valencia (calendario oficial)",
-    "url": "https://www.valenciaciudaddelrunning.com"
-   }
-  },
-  {
-   "date": "2026-12-05",
-   "title": "Feria Valencia: EXPO 42K FERIA VALENCIA y FERIA DEL AUTOMÓVIL DE VALÈNCIA",
-   "type": "Feria",
-   "zones": [
-    "feria"
-   ],
-   "level": 2,
-   "start": "10:00",
-   "to": "20:30",
-   "people": "decenas de miles de visitantes",
-   "tip": "El metro (líneas 2 y 4, parada Fira València) y los accesos al recinto van llenos, sobre todo por la tarde y el fin de semana.",
-   "official": true,
-   "confirmed": true,
-   "approx": true,
-   "raw": "",
-   "tags": [],
-   "sid": "feria",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "title": "Fira València: EXPO 42K FERIA VALENCIA i FERIA DEL AUTOMÓVIL DE VALÈNCIA",
-     "tip": "El metro (línies 2 i 4, parada Fira València) i els accessos al recinte van plens, sobretot per la vesprada i el cap de setmana.",
-     "people": "desenes de milers de visitants"
-    },
-    "en": {
-     "title": "Feria Valencia: EXPO 42K FERIA VALENCIA and FERIA DEL AUTOMÓVIL DE VALÈNCIA",
-     "tip": "The metro (lines 2 and 4, Fira València stop) and the access roads to the venue are crowded, especially in the afternoon and at weekends.",
-     "people": "tens of thousands of visitors"
-    }
-   },
-   "from": "10:00",
-   "source": {
-    "name": "Feria Valencia (calendario oficial)",
-    "url": "https://www.valenciaciudaddelrunning.com"
-   }
-  },
-  {
-   "date": "2026-12-05",
-   "title": "De Pata Negra a Raimundo Amador",
-   "type": "Concierto / espectáculo",
-   "zones": [
-    "roig"
-   ],
-   "level": 1,
-   "start": "21:00",
-   "to": "00:15",
-   "people": "hasta 2.000 personas",
-   "tip": "Evita el entorno del Auditorio del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
-   "official": true,
-   "confirmed": true,
-   "approx": true,
-   "raw": "",
-   "tags": [],
-   "sid": "roig_arena",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "tip": "Evita els voltants del Auditori del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
-     "people": "fins a 2.000 persones"
-    },
-    "en": {
-     "tip": "Avoid the area around the Roig Arena Auditorium (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
-     "people": "up to 2,000 people"
-    }
-   },
-   "from": "19:45",
-   "source": {
-    "name": "Roig Arena (web oficial)",
-    "url": "https://www.roigarena.com/es/event/raimundoamador-20261205/"
+    "url": "https://www.feriaautomovil.es/"
    }
   },
   {
@@ -3436,6 +3364,41 @@
    }
   },
   {
+   "date": "2027-02-04",
+   "title": "SB2 Tour Deluxe - Hecky",
+   "type": "Concierto / espectáculo",
+   "zones": [
+    "roig"
+   ],
+   "level": 1,
+   "start": "20:30",
+   "to": "23:45",
+   "people": "hasta 2.000 personas",
+   "tip": "Evita el entorno del Auditorio del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
+   "official": true,
+   "confirmed": true,
+   "approx": true,
+   "raw": "",
+   "tags": [],
+   "sid": "roig_arena",
+   "geo": [],
+   "i18n": {
+    "va": {
+     "tip": "Evita els voltants del Auditori del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
+     "people": "fins a 2.000 persones"
+    },
+    "en": {
+     "tip": "Avoid the area around the Roig Arena Auditorium (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
+     "people": "up to 2,000 people"
+    }
+   },
+   "from": "19:15",
+   "source": {
+    "name": "Roig Arena (web oficial)",
+    "url": "https://www.roigarena.com/es/event/hecky-20270204/"
+   }
+  },
+  {
    "date": "2027-02-17",
    "title": "Feria Valencia: NUTRACEUTICALS EUROPE – Summit&Expo",
    "type": "Feria",
@@ -6155,7 +6118,7 @@
    "id": "feria",
    "name": "Feria Valencia (calendario oficial de ferias)",
    "ok": true,
-   "count": 44
+   "count": 45
   },
   {
    "id": "cruceros",
@@ -6209,7 +6172,7 @@
  "health": {
   "geoportal": {
    "zero_since": "2026-11-23",
-   "zero_days": 13
+   "zero_days": 14
   },
   "laliga": {},
   "roig_arena": {},
@@ -6217,12 +6180,12 @@
   "feria": {},
   "cruceros": {
    "zero_since": "2026-12-05",
-   "zero_days": 1
+   "zero_days": 2
   },
   "fiestas": {},
   "prensa": {
    "zero_since": "2026-11-30",
-   "zero_days": 6
+   "zero_days": 7
   },
   "meteo": {},
   "refugios": {},
