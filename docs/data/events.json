@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:22+01:00",
+ "updated": "2026-12-06T23:48+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -530,41 +530,6 @@
    "source": {
     "name": "Feria Valencia (calendario oficial)",
     "url": "https://www.feriaautomovil.es/"
-   }
-  },
-  {
-   "date": "2026-12-06",
-   "title": "Niña Pastori",
-   "type": "Concierto / espectáculo",
-   "zones": [
-    "roig"
-   ],
-   "level": 1,
-   "start": "21:00",
-   "to": "00:15",
-   "people": "hasta 2.000 personas",
-   "tip": "Evita el entorno del Auditorio del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
-   "official": true,
-   "confirmed": true,
-   "approx": true,
-   "raw": "",
-   "tags": [],
-   "sid": "roig_arena",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "tip": "Evita els voltants del Auditori del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
-     "people": "fins a 2.000 persones"
-    },
-    "en": {
-     "tip": "Avoid the area around the Roig Arena Auditorium (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
-     "people": "up to 2,000 people"
-    }
-   },
-   "from": "19:45",
-   "source": {
-    "name": "Roig Arena (web oficial)",
-    "url": "https://www.roigarena.com/es/event/nina-pastori-20261206/"
    }
   },
   {
@@ -6106,7 +6071,7 @@
    "id": "roig_arena",
    "name": "Roig Arena (web oficial)",
    "ok": true,
-   "count": 49
+   "count": 48
   },
   {
    "id": "visitvalencia",
