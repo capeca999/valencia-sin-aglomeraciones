@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:48+01:00",
+ "updated": "2026-12-07T02:41+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -419,43 +419,6 @@
  ],
  "events": [
   {
-   "date": "2026-12-05",
-   "title": "Feria Valencia: FERIA DEL AUTOMÓVIL DE VALÈNCIA",
-   "type": "Feria",
-   "zones": [
-    "feria"
-   ],
-   "level": 2,
-   "start": "10:00",
-   "to": "20:30",
-   "people": "decenas de miles de visitantes",
-   "tip": "El metro (líneas 2 y 4, parada Fira València) y los accesos al recinto van llenos, sobre todo por la tarde y el fin de semana.",
-   "official": true,
-   "confirmed": true,
-   "approx": true,
-   "raw": "",
-   "tags": [],
-   "sid": "feria",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "title": "Fira València: FERIA DEL AUTOMÓVIL DE VALÈNCIA",
-     "tip": "El metro (línies 2 i 4, parada Fira València) i els accessos al recinte van plens, sobretot per la vesprada i el cap de setmana.",
-     "people": "desenes de milers de visitants"
-    },
-    "en": {
-     "title": "Feria Valencia: FERIA DEL AUTOMÓVIL DE VALÈNCIA",
-     "tip": "The metro (lines 2 and 4, Fira València stop) and the access roads to the venue are crowded, especially in the afternoon and at weekends.",
-     "people": "tens of thousands of visitors"
-    }
-   },
-   "from": "10:00",
-   "source": {
-    "name": "Feria Valencia (calendario oficial)",
-    "url": "https://www.feriaautomovil.es/"
-   }
-  },
-  {
    "date": "2026-12-06",
    "title": "Maratón Valencia Trinidad Alfonso",
    "type": "Carrera",
@@ -494,43 +457,6 @@
    "official": false,
    "sid": "manual",
    "tags": []
-  },
-  {
-   "date": "2026-12-06",
-   "title": "Feria Valencia: FERIA DEL AUTOMÓVIL DE VALÈNCIA",
-   "type": "Feria",
-   "zones": [
-    "feria"
-   ],
-   "level": 2,
-   "start": "10:00",
-   "to": "20:30",
-   "people": "decenas de miles de visitantes",
-   "tip": "El metro (líneas 2 y 4, parada Fira València) y los accesos al recinto van llenos, sobre todo por la tarde y el fin de semana.",
-   "official": true,
-   "confirmed": true,
-   "approx": true,
-   "raw": "",
-   "tags": [],
-   "sid": "feria",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "title": "Fira València: FERIA DEL AUTOMÓVIL DE VALÈNCIA",
-     "tip": "El metro (línies 2 i 4, parada Fira València) i els accessos al recinte van plens, sobretot per la vesprada i el cap de setmana.",
-     "people": "desenes de milers de visitants"
-    },
-    "en": {
-     "title": "Feria Valencia: FERIA DEL AUTOMÓVIL DE VALÈNCIA",
-     "tip": "The metro (lines 2 and 4, Fira València stop) and the access roads to the venue are crowded, especially in the afternoon and at weekends.",
-     "people": "tens of thousands of visitors"
-    }
-   },
-   "from": "10:00",
-   "source": {
-    "name": "Feria Valencia (calendario oficial)",
-    "url": "https://www.feriaautomovil.es/"
-   }
   },
   {
    "date": "2026-12-07",
@@ -2758,7 +2684,7 @@
   },
   {
    "date": "2027-01-20",
-   "title": "Feria Valencia: BABYKID SPAIN, FOOTOLOGY y FIMI-OTOÑO/INVIERNO",
+   "title": "Feria Valencia: BABYKID SPAIN, FIMI-OTOÑO/INVIERNO y FOOTOLOGY",
    "type": "Feria",
    "zones": [
     "feria"
@@ -2779,12 +2705,12 @@
    "geo": [],
    "i18n": {
     "va": {
-     "title": "Fira València: BABYKID SPAIN, FOOTOLOGY i FIMI-OTOÑO/INVIERNO",
+     "title": "Fira València: BABYKID SPAIN, FIMI-OTOÑO/INVIERNO i FOOTOLOGY",
      "tip": "Fira professional: més trànsit i metro una mica més ple cap a Fira València a l'hora d'entrada i d'eixida.",
      "people": "fira professional"
     },
     "en": {
-     "title": "Feria Valencia: BABYKID SPAIN, FOOTOLOGY and FIMI-OTOÑO/INVIERNO",
+     "title": "Feria Valencia: BABYKID SPAIN, FIMI-OTOÑO/INVIERNO and FOOTOLOGY",
      "tip": "Trade fair: more traffic and a somewhat busier metro towards Feria Valencia at opening and closing times.",
      "people": "trade fair"
     }
@@ -2832,7 +2758,7 @@
   },
   {
    "date": "2027-01-21",
-   "title": "Feria Valencia: BABYKID SPAIN, FOOTOLOGY y FIMI-OTOÑO/INVIERNO",
+   "title": "Feria Valencia: BABYKID SPAIN, FIMI-OTOÑO/INVIERNO y FOOTOLOGY",
    "type": "Feria",
    "zones": [
     "feria"
@@ -2853,12 +2779,12 @@
    "geo": [],
    "i18n": {
     "va": {
-     "title": "Fira València: BABYKID SPAIN, FOOTOLOGY i FIMI-OTOÑO/INVIERNO",
+     "title": "Fira València: BABYKID SPAIN, FIMI-OTOÑO/INVIERNO i FOOTOLOGY",
      "tip": "Fira professional: més trànsit i metro una mica més ple cap a Fira València a l'hora d'entrada i d'eixida.",
      "people": "fira professional"
     },
     "en": {
-     "title": "Feria Valencia: BABYKID SPAIN, FOOTOLOGY and FIMI-OTOÑO/INVIERNO",
+     "title": "Feria Valencia: BABYKID SPAIN, FIMI-OTOÑO/INVIERNO and FOOTOLOGY",
      "tip": "Trade fair: more traffic and a somewhat busier metro towards Feria Valencia at opening and closing times.",
      "people": "trade fair"
     }
@@ -2906,7 +2832,7 @@
   },
   {
    "date": "2027-01-22",
-   "title": "Feria Valencia: BABYKID SPAIN, FOOTOLOGY y FIMI-OTOÑO/INVIERNO",
+   "title": "Feria Valencia: BABYKID SPAIN, FIMI-OTOÑO/INVIERNO y FOOTOLOGY",
    "type": "Feria",
    "zones": [
     "feria"
@@ -2927,12 +2853,12 @@
    "geo": [],
    "i18n": {
     "va": {
-     "title": "Fira València: BABYKID SPAIN, FOOTOLOGY i FIMI-OTOÑO/INVIERNO",
+     "title": "Fira València: BABYKID SPAIN, FIMI-OTOÑO/INVIERNO i FOOTOLOGY",
      "tip": "Fira professional: més trànsit i metro una mica més ple cap a Fira València a l'hora d'entrada i d'eixida.",
      "people": "fira professional"
     },
     "en": {
-     "title": "Feria Valencia: BABYKID SPAIN, FOOTOLOGY and FIMI-OTOÑO/INVIERNO",
+     "title": "Feria Valencia: BABYKID SPAIN, FIMI-OTOÑO/INVIERNO and FOOTOLOGY",
      "tip": "Trade fair: more traffic and a somewhat busier metro towards Feria Valencia at opening and closing times.",
      "people": "trade fair"
     }
@@ -3361,6 +3287,76 @@
    "source": {
     "name": "Roig Arena (web oficial)",
     "url": "https://www.roigarena.com/es/event/hecky-20270204/"
+   }
+  },
+  {
+   "date": "2027-02-05",
+   "title": "Valencia Basket - FC Barcelona (EuroLeague Masculina)",
+   "type": "Baloncesto",
+   "zones": [
+    "roig"
+   ],
+   "level": 2,
+   "start": "20:45",
+   "to": "23:30",
+   "people": "unas 12.000 personas",
+   "tip": "Evita el entorno del Roig Arena y el transporte hacia Quatre Carreres en esa franja.",
+   "official": true,
+   "confirmed": true,
+   "approx": false,
+   "raw": "",
+   "tags": [],
+   "sid": "visitvalencia",
+   "geo": [],
+   "i18n": {
+    "va": {
+     "people": "unes 12.000 persones",
+     "tip": "Evita els voltants del Roig Arena i el transport cap a Quatre Carreres en eixa franja."
+    },
+    "en": {
+     "people": "about 12,000 people",
+     "tip": "Avoid the Roig Arena area and transport towards Quatre Carreres during this time."
+    }
+   },
+   "from": "19:30",
+   "source": {
+    "name": "Visit València (Ayuntamiento)",
+    "url": "https://www.visitvalencia.com/agenda-valencia/partidos-del-valencia-basket-liga-endesa-y-euroliga-en-roig-arena"
+   }
+  },
+  {
+   "date": "2027-02-05",
+   "title": "Niña Polaca",
+   "type": "Concierto / espectáculo",
+   "zones": [
+    "roig"
+   ],
+   "level": 1,
+   "start": "",
+   "to": "",
+   "people": "hasta 2.000 personas",
+   "tip": "Evita el entorno del Auditorio del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
+   "official": true,
+   "confirmed": true,
+   "approx": true,
+   "raw": "",
+   "tags": [],
+   "sid": "roig_arena",
+   "geo": [],
+   "i18n": {
+    "va": {
+     "tip": "Evita els voltants del Auditori del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
+     "people": "fins a 2.000 persones"
+    },
+    "en": {
+     "tip": "Avoid the area around the Roig Arena Auditorium (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
+     "people": "up to 2,000 people"
+    }
+   },
+   "from": "",
+   "source": {
+    "name": "Roig Arena (web oficial)",
+    "url": "https://www.roigarena.com/es/event/nina-polaca-20270205/"
    }
   },
   {
@@ -6071,19 +6067,19 @@
    "id": "roig_arena",
    "name": "Roig Arena (web oficial)",
    "ok": true,
-   "count": 48
+   "count": 49
   },
   {
    "id": "visitvalencia",
    "name": "Visit València (calendario Valencia Basket)",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "id": "feria",
    "name": "Feria Valencia (calendario oficial de ferias)",
    "ok": true,
-   "count": 45
+   "count": 43
   },
   {
    "id": "cruceros",
@@ -6137,7 +6133,7 @@
  "health": {
   "geoportal": {
    "zero_since": "2026-11-23",
-   "zero_days": 14
+   "zero_days": 15
   },
   "laliga": {},
   "roig_arena": {},
@@ -6145,12 +6141,12 @@
   "feria": {},
   "cruceros": {
    "zero_since": "2026-12-05",
-   "zero_days": 2
+   "zero_days": 3
   },
   "fiestas": {},
   "prensa": {
    "zero_since": "2026-11-30",
-   "zero_days": 7
+   "zero_days": 8
   },
   "meteo": {},
   "refugios": {},
