@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:41+01:00",
+ "updated": "2026-12-07T17:56+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -4985,11 +4985,11 @@
    "name": "Sueca Esq. Denia",
    "lat": 39.4628376,
    "lon": -0.37588849999997365,
-   "date": "2026-12-05",
-   "laeq": 61.5,
-   "laeq_d": 62.4,
-   "laeq_e": 62.7,
-   "laeq_n": 58.7,
+   "date": "2026-12-06",
+   "laeq": 59.5,
+   "laeq_d": 59.5,
+   "laeq_e": 60.9,
+   "laeq_n": 58.5,
    "source": "https://opendata.vlci.valencia.es/dataset/t248652-daily"
   },
   {
@@ -4997,11 +4997,11 @@
    "name": "Sueca, 32",
    "lat": 39.4613594,
    "lon": -0.37514680000003864,
-   "date": "2026-12-05",
-   "laeq": 64.3,
-   "laeq_d": 65.4,
-   "laeq_e": 65.7,
-   "laeq_n": 60.3,
+   "date": "2026-12-06",
+   "laeq": 59.9,
+   "laeq_d": 60.9,
+   "laeq_e": 58.8,
+   "laeq_n": 58.7,
    "source": "https://opendata.vlci.valencia.es/dataset/t248680-daily"
   },
   {
@@ -5009,11 +5009,11 @@
    "name": "Sueca, 61",
    "lat": 39.4605601,
    "lon": -0.37411520000000564,
-   "date": "2026-12-05",
-   "laeq": 63.8,
-   "laeq_d": 64.1,
-   "laeq_e": 66.6,
-   "laeq_n": 60.4,
+   "date": "2026-12-06",
+   "laeq": 58.5,
+   "laeq_d": 59.5,
+   "laeq_e": 56.0,
+   "laeq_n": 57.7,
    "source": "https://opendata.vlci.valencia.es/dataset/t248684-daily"
   },
   {
@@ -5021,11 +5021,11 @@
    "name": "Sueca, 2",
    "lat": 39.4633107,
    "lon": -0.3766378000000259,
-   "date": "2026-12-05",
-   "laeq": 58.1,
-   "laeq_d": 57.2,
-   "laeq_e": 57.6,
-   "laeq_n": 59.3,
+   "date": "2026-12-06",
+   "laeq": 65.1,
+   "laeq_d": 66.2,
+   "laeq_e": 66.5,
+   "laeq_n": 60.7,
    "source": "https://opendata.vlci.valencia.es/dataset/t248683-daily"
   },
   {
@@ -5033,11 +5033,11 @@
    "name": "Puerto Rico, 21",
    "lat": 39.4609867,
    "lon": -0.3761412000000064,
-   "date": "2026-12-05",
-   "laeq": 61.0,
-   "laeq_d": 60.4,
-   "laeq_e": 64.0,
-   "laeq_n": 59.3,
+   "date": "2026-12-06",
+   "laeq": 57.3,
+   "laeq_d": 58.2,
+   "laeq_e": 56.9,
+   "laeq_n": 55.9,
    "source": "https://opendata.vlci.valencia.es/dataset/t248672-daily"
   },
   {
@@ -5045,11 +5045,11 @@
    "name": "Matías Perelló Esq. Doctor Sumsi",
    "lat": 39.4614718,
    "lon": -0.36814430000003995,
-   "date": "2026-12-05",
-   "laeq": 62.0,
-   "laeq_d": 60.5,
-   "laeq_e": 64.8,
-   "laeq_n": 61.9,
+   "date": "2026-12-06",
+   "laeq": 60.9,
+   "laeq_d": 62.2,
+   "laeq_e": 60.2,
+   "laeq_n": 58.5,
    "source": "https://opendata.vlci.valencia.es/dataset/t248679-daily"
   },
   {
@@ -5057,11 +5057,11 @@
    "name": "General Prim Chaflán Donoso Cortés",
    "lat": 39.4625622,
    "lon": -0.370427100000029,
-   "date": "2026-12-05",
-   "laeq": 55.0,
-   "laeq_d": 56.2,
-   "laeq_e": 56.3,
-   "laeq_n": 50.6,
+   "date": "2026-12-06",
+   "laeq": 54.9,
+   "laeq_d": 56.3,
+   "laeq_e": 53.2,
+   "laeq_n": 52.3,
    "source": "https://opendata.vlci.valencia.es/dataset/t248661-daily"
   },
   {
@@ -5069,11 +5069,11 @@
    "name": "Salvador Abril Chaflán Maestro José Serrano",
    "lat": 39.4635655,
    "lon": -0.37060220000000754,
-   "date": "2026-12-05",
-   "laeq": 59.4,
-   "laeq_d": 59.2,
-   "laeq_e": 62.1,
-   "laeq_n": 57.5,
+   "date": "2026-12-06",
+   "laeq": 59.6,
+   "laeq_d": 60.5,
+   "laeq_e": 60.7,
+   "laeq_n": 56.8,
    "source": "https://opendata.vlci.valencia.es/dataset/t248676-daily"
   },
   {
@@ -5093,11 +5093,11 @@
    "name": "Cuba, 3",
    "lat": 39.4628861,
    "lon": -0.3775977000000239,
-   "date": "2026-12-05",
-   "laeq": 63.7,
-   "laeq_d": 62.2,
-   "laeq_e": 67.7,
-   "laeq_n": 62.0,
+   "date": "2026-12-06",
+   "laeq": 63.2,
+   "laeq_d": 63.2,
+   "laeq_e": 63.0,
+   "laeq_n": 63.3,
    "source": "https://opendata.vlci.valencia.es/dataset/t248682-daily"
   },
   {
@@ -5105,11 +5105,11 @@
    "name": "Carles Cervera, Chaflán Reina Doña María",
    "lat": 39.4613005,
    "lon": -0.37288599999999406,
-   "date": "2026-12-05",
-   "laeq": 63.8,
-   "laeq_d": 62.5,
-   "laeq_e": 66.2,
-   "laeq_n": 63.8,
+   "date": "2026-12-06",
+   "laeq": 60.4,
+   "laeq_d": 60.6,
+   "laeq_e": 59.0,
+   "laeq_n": 60.8,
    "source": "https://opendata.vlci.valencia.es/dataset/t248670-daily"
   },
   {
@@ -5117,11 +5117,11 @@
    "name": "Carles Cervera, 34",
    "lat": 39.4615883,
    "lon": -0.3727962000000389,
-   "date": "2026-12-05",
-   "laeq": 59.6,
-   "laeq_d": 57.4,
-   "laeq_e": 60.2,
-   "laeq_n": 61.1,
+   "date": "2026-12-06",
+   "laeq": 60.6,
+   "laeq_d": 59.4,
+   "laeq_e": 56.4,
+   "laeq_n": 62.8,
    "source": "https://opendata.vlci.valencia.es/dataset/t248678-daily"
   },
   {
@@ -5129,11 +5129,11 @@
    "name": "Vivons Chaflán Cádiz",
    "lat": 39.4599927,
    "lon": -0.3721407000000454,
-   "date": "2026-12-05",
-   "laeq": 63.4,
-   "laeq_d": 64.7,
-   "laeq_e": 63.7,
-   "laeq_n": 58.5,
+   "date": "2026-12-06",
+   "laeq": 61.1,
+   "laeq_d": 62.4,
+   "laeq_e": 60.4,
+   "laeq_n": 58.7,
    "source": "https://opendata.vlci.valencia.es/dataset/t248677-daily"
   },
   {
@@ -5141,11 +5141,11 @@
    "name": "Cádiz, 3",
    "lat": 39.4640447,
    "lon": -0.3750515000000405,
-   "date": "2026-12-05",
-   "laeq": 65.4,
-   "laeq_d": 65.1,
-   "laeq_e": 67.6,
-   "laeq_n": 64.4,
+   "date": "2026-12-06",
+   "laeq": 69.0,
+   "laeq_d": 67.0,
+   "laeq_e": 77.5,
+   "laeq_n": 66.3,
    "source": "https://opendata.vlci.valencia.es/dataset/t248655-daily"
   },
   {
@@ -5153,11 +5153,11 @@
    "name": "Cádiz, 16",
    "lat": 39.4631424,
    "lon": -0.3746647000000394,
-   "date": "2026-12-05",
-   "laeq": 61.6,
-   "laeq_d": 61.6,
-   "laeq_e": 63.2,
-   "laeq_n": 60.4,
+   "date": "2026-12-06",
+   "laeq": 68.6,
+   "laeq_d": 62.6,
+   "laeq_e": 75.5,
+   "laeq_n": 61.2,
    "source": "https://opendata.vlci.valencia.es/dataset/t248671-daily"
   },
   {
@@ -5165,23 +5165,15 @@
    "name": "Cura Femenía, 14",
    "lat": 39.46227,
    "lon": -0.3732538,
-   "date": "2026-12-05",
-   "laeq": 66.5,
-   "laeq_d": 65.8,
-   "laeq_e": 70.0,
-   "laeq_n": 64.3,
+   "date": "2026-12-06",
+   "laeq": 60.2,
+   "laeq_d": 57.9,
+   "laeq_e": 57.5,
+   "laeq_n": 62.9,
    "source": "https://opendata.vlci.valencia.es/dataset/t251234-daily"
   }
  ],
- "weather": [
-  {
-   "kind": "rain",
-   "level": 1,
-   "from": "2026-12-06T11:00+01:00",
-   "to": "2026-12-07T05:59+01:00",
-   "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos?k=val"
-  }
- ],
+ "weather": [],
  "refuges": [
   {
    "name": "Biblioteca Clara Santiró i Font",
@@ -6103,7 +6095,7 @@
    "id": "meteo",
    "name": "AEMET · avisos meteorológicos (vía MeteoAlarm)",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "refugios",
@@ -6148,7 +6140,10 @@
    "zero_since": "2026-11-30",
    "zero_days": 8
   },
-  "meteo": {},
+  "meteo": {
+   "zero_since": "2026-12-07",
+   "zero_days": 1
+  },
   "refugios": {},
   "fallas": {},
   "zas": {},
