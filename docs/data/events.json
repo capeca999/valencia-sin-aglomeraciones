@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:56+01:00",
+ "updated": "2026-12-08T06:01+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -418,81 +418,6 @@
   }
  ],
  "events": [
-  {
-   "date": "2026-12-06",
-   "title": "Maratón Valencia Trinidad Alfonso",
-   "type": "Carrera",
-   "zones": [
-    "cac",
-    "tarongers",
-    "blasco",
-    "malvarrosa",
-    "marina",
-    "ayuntamiento",
-    "america"
-   ],
-   "level": 3,
-   "start": "08:15",
-   "from": "07:00",
-   "to": "15:30",
-   "people": "36.000 corredores + público",
-   "confirmed": true,
-   "tip": "Toda la mañana hay calles cortadas, música de animación y mucha gente en buena parte de la ciudad. Mejor no salir antes de las 15:30 o quedarse lejos del recorrido. El Ayuntamiento publicará los cortes exactos unos días antes.",
-   "source": {
-    "name": "Visit València",
-    "url": "https://www.visitvalencia.com/agenda-valencia/calendario-de-carreras-y-maratones-en-valencia"
-   },
-   "i18n": {
-    "va": {
-     "title": "Marató València Trinidad Alfonso",
-     "people": "36.000 corredors + públic",
-     "tip": "Tot el matí hi ha carrers tallats, música d'animació i molta gent en bona part de la ciutat. Millor no eixir abans de les 15:30 o quedar-se lluny del recorregut. L'Ajuntament publicarà els talls exactes uns dies abans."
-    },
-    "en": {
-     "title": "Valencia Trinidad Alfonso Marathon",
-     "people": "36,000 runners + spectators",
-     "tip": "All morning there are closed streets, cheering music and lots of people across much of the city. Better not to go out before 3:30pm, or stay away from the route. The City Council will publish the exact closures a few days before."
-    }
-   },
-   "official": false,
-   "sid": "manual",
-   "tags": []
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Nuevas Mutaciones Tour 2026 - Bunbury",
-   "type": "Concierto / espectáculo",
-   "zones": [
-    "roig"
-   ],
-   "level": 2,
-   "start": "20:30",
-   "to": "23:45",
-   "people": "hasta 15.000 personas",
-   "tip": "Evita el entorno del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
-   "official": true,
-   "confirmed": true,
-   "approx": true,
-   "raw": "",
-   "tags": [],
-   "sid": "roig_arena",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "tip": "Evita els voltants del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
-     "people": "fins a 15.000 persones"
-    },
-    "en": {
-     "tip": "Avoid the area around the Roig Arena (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
-     "people": "up to 15,000 people"
-    }
-   },
-   "from": "19:15",
-   "source": {
-    "name": "Roig Arena (web oficial)",
-    "url": "https://www.roigarena.com/es/event/nuevas-mutaciones-tour-2026-20261207/"
-   }
-  },
   {
    "date": "2026-12-08",
    "title": "Jay Wheeler",
@@ -6059,7 +5984,7 @@
    "id": "roig_arena",
    "name": "Roig Arena (web oficial)",
    "ok": true,
-   "count": 49
+   "count": 48
   },
   {
    "id": "visitvalencia",
@@ -6125,7 +6050,7 @@
  "health": {
   "geoportal": {
    "zero_since": "2026-11-23",
-   "zero_days": 15
+   "zero_days": 16
   },
   "laliga": {},
   "roig_arena": {},
@@ -6133,16 +6058,16 @@
   "feria": {},
   "cruceros": {
    "zero_since": "2026-12-05",
-   "zero_days": 3
+   "zero_days": 4
   },
   "fiestas": {},
   "prensa": {
    "zero_since": "2026-11-30",
-   "zero_days": 8
+   "zero_days": 9
   },
   "meteo": {
    "zero_since": "2026-12-07",
-   "zero_days": 1
+   "zero_days": 2
   },
   "refugios": {},
   "fallas": {},
