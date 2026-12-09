@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:30+01:00",
+ "updated": "2026-12-09T19:54+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -2966,6 +2966,41 @@
    }
   },
   {
+   "date": "2027-01-28",
+   "title": "C Marí",
+   "type": "Concierto / espectáculo",
+   "zones": [
+    "roig"
+   ],
+   "level": 1,
+   "start": "21:00",
+   "to": "00:15",
+   "people": "hasta 2.000 personas",
+   "tip": "Evita el entorno del Auditorio del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
+   "official": true,
+   "confirmed": true,
+   "approx": true,
+   "raw": "",
+   "tags": [],
+   "sid": "roig_arena",
+   "geo": [],
+   "i18n": {
+    "va": {
+     "tip": "Evita els voltants del Auditori del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
+     "people": "fins a 2.000 persones"
+    },
+    "en": {
+     "tip": "Avoid the area around the Roig Arena Auditorium (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
+     "people": "up to 2,000 people"
+    }
+   },
+   "from": "19:45",
+   "source": {
+    "name": "Roig Arena (web oficial)",
+    "url": "https://www.roigarena.com/es/event/c-mari-20270128/"
+   }
+  },
+  {
    "date": "2027-01-29",
    "title": "No quiero hablar de mí, pero yo - Albert Pla",
    "type": "Concierto / espectáculo",
@@ -5011,11 +5046,11 @@
    "name": "Sueca Esq. Denia",
    "lat": 39.4628376,
    "lon": -0.37588849999997365,
-   "date": "2026-12-07",
-   "laeq": 58.3,
-   "laeq_d": 59.7,
-   "laeq_e": 58.5,
-   "laeq_n": 54.8,
+   "date": "2026-12-08",
+   "laeq": 56.7,
+   "laeq_d": 58.0,
+   "laeq_e": 56.7,
+   "laeq_n": 53.5,
    "source": "https://opendata.vlci.valencia.es/dataset/t248652-daily"
   },
   {
@@ -5023,11 +5058,11 @@
    "name": "Sueca, 32",
    "lat": 39.4613594,
    "lon": -0.37514680000003864,
-   "date": "2026-12-07",
-   "laeq": 60.9,
-   "laeq_d": 62.6,
-   "laeq_e": 61.2,
-   "laeq_n": 55.3,
+   "date": "2026-12-08",
+   "laeq": 57.4,
+   "laeq_d": 58.3,
+   "laeq_e": 59.0,
+   "laeq_n": 53.8,
    "source": "https://opendata.vlci.valencia.es/dataset/t248680-daily"
   },
   {
@@ -5035,11 +5070,11 @@
    "name": "Sueca, 61",
    "lat": 39.4605601,
    "lon": -0.37411520000000564,
-   "date": "2026-12-07",
-   "laeq": 65.4,
-   "laeq_d": 64.9,
-   "laeq_e": 69.6,
-   "laeq_n": 60.3,
+   "date": "2026-12-08",
+   "laeq": 58.7,
+   "laeq_d": 59.6,
+   "laeq_e": 58.7,
+   "laeq_n": 56.7,
    "source": "https://opendata.vlci.valencia.es/dataset/t248684-daily"
   },
   {
@@ -5047,11 +5082,11 @@
    "name": "Sueca, 2",
    "lat": 39.4633107,
    "lon": -0.3766378000000259,
-   "date": "2026-12-07",
-   "laeq": 64.9,
-   "laeq_d": 66.0,
-   "laeq_e": 62.8,
-   "laeq_n": 63.8,
+   "date": "2026-12-08",
+   "laeq": 59.8,
+   "laeq_d": 59.2,
+   "laeq_e": 59.3,
+   "laeq_n": 60.8,
    "source": "https://opendata.vlci.valencia.es/dataset/t248683-daily"
   },
   {
@@ -5059,11 +5094,11 @@
    "name": "Puerto Rico, 21",
    "lat": 39.4609867,
    "lon": -0.3761412000000064,
-   "date": "2026-12-07",
-   "laeq": 58.8,
-   "laeq_d": 60.1,
-   "laeq_e": 60.1,
-   "laeq_n": 54.1,
+   "date": "2026-12-08",
+   "laeq": 56.5,
+   "laeq_d": 57.0,
+   "laeq_e": 56.9,
+   "laeq_n": 55.5,
    "source": "https://opendata.vlci.valencia.es/dataset/t248672-daily"
   },
   {
@@ -5071,11 +5106,11 @@
    "name": "Matías Perelló Esq. Doctor Sumsi",
    "lat": 39.4614718,
    "lon": -0.36814430000003995,
-   "date": "2026-12-07",
-   "laeq": 60.7,
-   "laeq_d": 61.3,
-   "laeq_e": 63.2,
-   "laeq_n": 56.5,
+   "date": "2026-12-08",
+   "laeq": 58.5,
+   "laeq_d": 59.3,
+   "laeq_e": 60.5,
+   "laeq_n": 54.8,
    "source": "https://opendata.vlci.valencia.es/dataset/t248679-daily"
   },
   {
@@ -5083,11 +5118,11 @@
    "name": "General Prim Chaflán Donoso Cortés",
    "lat": 39.4625622,
    "lon": -0.370427100000029,
-   "date": "2026-12-07",
-   "laeq": 55.8,
-   "laeq_d": 57.5,
-   "laeq_e": 55.4,
-   "laeq_n": 51.5,
+   "date": "2026-12-08",
+   "laeq": 52.5,
+   "laeq_d": 53.8,
+   "laeq_e": 52.7,
+   "laeq_n": 49.5,
    "source": "https://opendata.vlci.valencia.es/dataset/t248661-daily"
   },
   {
@@ -5095,11 +5130,11 @@
    "name": "Salvador Abril Chaflán Maestro José Serrano",
    "lat": 39.4635655,
    "lon": -0.37060220000000754,
-   "date": "2026-12-07",
-   "laeq": 59.3,
-   "laeq_d": 60.4,
-   "laeq_e": 60.6,
-   "laeq_n": 55.1,
+   "date": "2026-12-08",
+   "laeq": 56.9,
+   "laeq_d": 57.9,
+   "laeq_e": 57.6,
+   "laeq_n": 54.2,
    "source": "https://opendata.vlci.valencia.es/dataset/t248676-daily"
   },
   {
@@ -5119,11 +5154,11 @@
    "name": "Cuba, 3",
    "lat": 39.4628861,
    "lon": -0.3775977000000239,
-   "date": "2026-12-07",
-   "laeq": 61.4,
-   "laeq_d": 62.6,
-   "laeq_e": 60.6,
-   "laeq_n": 59.0,
+   "date": "2026-12-08",
+   "laeq": 59.6,
+   "laeq_d": 60.6,
+   "laeq_e": 60.8,
+   "laeq_n": 56.1,
    "source": "https://opendata.vlci.valencia.es/dataset/t248682-daily"
   },
   {
@@ -5131,11 +5166,11 @@
    "name": "Carles Cervera, Chaflán Reina Doña María",
    "lat": 39.4613005,
    "lon": -0.37288599999999406,
-   "date": "2026-12-07",
-   "laeq": 61.8,
-   "laeq_d": 62.0,
-   "laeq_e": 64.9,
-   "laeq_n": 58.3,
+   "date": "2026-12-08",
+   "laeq": 60.1,
+   "laeq_d": 60.0,
+   "laeq_e": 61.5,
+   "laeq_n": 59.3,
    "source": "https://opendata.vlci.valencia.es/dataset/t248670-daily"
   },
   {
@@ -5143,11 +5178,11 @@
    "name": "Carles Cervera, 34",
    "lat": 39.4615883,
    "lon": -0.3727962000000389,
-   "date": "2026-12-07",
-   "laeq": 55.8,
-   "laeq_d": 56.7,
-   "laeq_e": 58.6,
-   "laeq_n": 52.8,
+   "date": "2026-12-08",
+   "laeq": 57.1,
+   "laeq_d": 55.5,
+   "laeq_e": 56.3,
+   "laeq_n": 58.5,
    "source": "https://opendata.vlci.valencia.es/dataset/t248678-daily"
   },
   {
@@ -5155,11 +5190,11 @@
    "name": "Vivons Chaflán Cádiz",
    "lat": 39.4599927,
    "lon": -0.3721407000000454,
-   "date": "2026-12-07",
-   "laeq": 61.5,
-   "laeq_d": 61.0,
-   "laeq_e": 65.7,
-   "laeq_n": 56.6,
+   "date": "2026-12-08",
+   "laeq": 59.5,
+   "laeq_d": 60.8,
+   "laeq_e": 59.7,
+   "laeq_n": 56.4,
    "source": "https://opendata.vlci.valencia.es/dataset/t248677-daily"
   },
   {
@@ -5167,11 +5202,11 @@
    "name": "Cádiz, 3",
    "lat": 39.4640447,
    "lon": -0.3750515000000405,
-   "date": "2026-12-07",
-   "laeq": 64.9,
-   "laeq_d": 65.7,
-   "laeq_e": 65.7,
-   "laeq_n": 62.7,
+   "date": "2026-12-08",
+   "laeq": 64.3,
+   "laeq_d": 64.6,
+   "laeq_e": 65.3,
+   "laeq_n": 63.2,
    "source": "https://opendata.vlci.valencia.es/dataset/t248655-daily"
   },
   {
@@ -5179,10 +5214,10 @@
    "name": "Cádiz, 16",
    "lat": 39.4631424,
    "lon": -0.3746647000000394,
-   "date": "2026-12-07",
-   "laeq": 61.0,
-   "laeq_d": 61.8,
-   "laeq_e": 61.9,
+   "date": "2026-12-08",
+   "laeq": 60.6,
+   "laeq_d": 61.1,
+   "laeq_e": 61.8,
    "laeq_n": 58.6,
    "source": "https://opendata.vlci.valencia.es/dataset/t248671-daily"
   },
@@ -5191,11 +5226,11 @@
    "name": "Cura Femenía, 14",
    "lat": 39.46227,
    "lon": -0.3732538,
-   "date": "2026-12-07",
-   "laeq": 58.5,
-   "laeq_d": 59.0,
-   "laeq_e": 61.2,
-   "laeq_n": 54.5,
+   "date": "2026-12-08",
+   "laeq": 57.6,
+   "laeq_d": 58.5,
+   "laeq_e": 56.3,
+   "laeq_n": 56.6,
    "source": "https://opendata.vlci.valencia.es/dataset/t251234-daily"
   }
  ],
@@ -6085,7 +6120,7 @@
    "id": "roig_arena",
    "name": "Roig Arena (web oficial)",
    "ok": true,
-   "count": 48
+   "count": 49
   },
   {
    "id": "visitvalencia",
