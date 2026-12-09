@@ -10,8 +10,31 @@ X-WR-CALDESC:Dónde y cuándo habrá mucha gente en València. https://cap
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:19644a768937801d6a78@valenciasinaglomeraciones
+DTSTAMP:20261209T043045Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Mucha gente: Cortes de tráfico este sábado en el centro de Valen
+ cia por la huelga de Educación
+LOCATION:Toda la ciudad
+DESCRIPTION:Mucha gente. Zona a evitar: Toda la ciudad.\nHuelga anunciada 
+ en prensa. El transporte público funcionará con servicios mínimos: hab
+ rá menos metros y autobuses y más gente esperando en paradas y andenes.
+ \n\nFuente: Prensa: 7TeleValencia https://news.google.com/rss/articles/CB
+ MirAFBVV95cUxNZHB0dExGcUdyUmNrUHVIM1I4WkpLVG8xaktUcGVXdHZxZlJ2NUtwUHBIeFR
+ aRnVmT2pxUmdfbWxhWWhpbUs0UF85dUFKVURfaDJhWWhYeE9DY0JseFpYeTByZUJ5VTJvTjlD
+ dFVzOEJOdTBEcTVNSWxjTFdRb2NFRHV0N2dmSDNNYjdxU0s2VzBYbnVESEVXazdfeUtZV3hIM
+ EFkQlU5YVI2d19K0gGyAUFVX3lxTE5BcUNyNHZsSmlqN3QzZVM0SGVNNnBEXzFFZDBGYjVPaE
+ g0ZTlVdWFHWTRXaGNOWXFITnk0QndmZ013UUhrMklSd0VKeTRhUHlIcnFLcTh4YW5aY2x2aW1
+ PdDhReE9yN1kyZldYMTdtVkUyUE1jTW1PNUFSanR3b01KVk5LQzR2M3U3R3Z1VmFVc2drWnpr
+ OVEwSGpaOWswTThyeHloYUNscVF3WVVVQmFhRHc?oc=5\nhttps://capeca999.github.io
+ /valencia-sin-aglomeraciones/
+URL:https://capeca999.github.io/valencia-sin-aglomeraciones/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:5dd325f5361338f10744@valenciasinaglomeraciones
-DTSTAMP:20261209T015138Z
+DTSTAMP:20261209T043045Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:🔥 Muchísima gente: Semana de Fallas: TODA la ciudad llena de g
@@ -38,7 +61,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a377c1f17db83db7d153@valenciasinaglomeraciones
-DTSTAMP:20261209T015138Z
+DTSTAMP:20261209T043045Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:🔥 Muchísima gente: Semana de Fallas: TODA la ciudad llena de g
@@ -65,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2a1ddb933f795c7732e7@valenciasinaglomeraciones
-DTSTAMP:20261209T015138Z
+DTSTAMP:20261209T043045Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:🔥 Muchísima gente: Semana de Fallas: TODA la ciudad llena de g
@@ -92,7 +115,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5cb2f202fa5e1825a9b6@valenciasinaglomeraciones
-DTSTAMP:20261209T015138Z
+DTSTAMP:20261209T043045Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:🔥 Muchísima gente: Semana de Fallas: TODA la ciudad llena de g
@@ -119,7 +142,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:88a86f8c94bdcbc3a131@valenciasinaglomeraciones
-DTSTAMP:20261209T015138Z
+DTSTAMP:20261209T043045Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:🔥 Muchísima gente: Semana de Fallas: TODA la ciudad llena de g
@@ -146,7 +169,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:87c79c1167b7a08e4a39@valenciasinaglomeraciones
-DTSTAMP:20261209T015138Z
+DTSTAMP:20261209T043045Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:🔥 Muchísima gente: Semana de Fallas: TODA la ciudad llena de g
