@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:42+01:00",
+ "updated": "2026-12-10T21:50+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -807,6 +807,41 @@
    "source": {
     "name": "Feria Valencia (calendario oficial)",
     "url": "https://europeandroneoperatorsummit.com"
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Valencia Basket vs Emlak Konut",
+   "type": "Baloncesto",
+   "zones": [
+    "roig"
+   ],
+   "level": 2,
+   "start": "19:30",
+   "to": "22:15",
+   "people": "unas 12.000 personas",
+   "tip": "Evita el entorno del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
+   "official": true,
+   "confirmed": true,
+   "approx": true,
+   "raw": "",
+   "tags": [],
+   "sid": "roig_arena",
+   "geo": [],
+   "i18n": {
+    "va": {
+     "tip": "Evita els voltants del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
+     "people": "unes 12.000 persones"
+    },
+    "en": {
+     "tip": "Avoid the area around the Roig Arena (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
+     "people": "about 12,000 people"
+    }
+   },
+   "from": "18:15",
+   "source": {
+    "name": "Roig Arena (web oficial)",
+    "url": "https://www.roigarena.com/es/event/valencia-basket-vs-konut-202612/"
    }
   },
   {
@@ -2324,6 +2359,41 @@
    }
   },
   {
+   "date": "2027-01-13",
+   "title": "Valencia Basket vs Tango Bourges Basket",
+   "type": "Baloncesto",
+   "zones": [
+    "roig"
+   ],
+   "level": 2,
+   "start": "19:30",
+   "to": "22:15",
+   "people": "unas 12.000 personas",
+   "tip": "Evita el entorno del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
+   "official": true,
+   "confirmed": true,
+   "approx": true,
+   "raw": "",
+   "tags": [],
+   "sid": "roig_arena",
+   "geo": [],
+   "i18n": {
+    "va": {
+     "tip": "Evita els voltants del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
+     "people": "unes 12.000 persones"
+    },
+    "en": {
+     "tip": "Avoid the area around the Roig Arena (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
+     "people": "about 12,000 people"
+    }
+   },
+   "from": "18:15",
+   "source": {
+    "name": "Roig Arena (web oficial)",
+    "url": "https://www.roigarena.com/es/event/valencia-basket-vs-tango-202701/"
+   }
+  },
+  {
    "date": "2027-01-14",
    "title": "El Día Que Me Olvides Tour - Segunda Fecha - Walls",
    "type": "Concierto / espectáculo",
@@ -2566,6 +2636,41 @@
    "source": {
     "name": "Roig Arena (web oficial)",
     "url": "https://www.roigarena.com/es/event/tini-futttura-20270119/"
+   }
+  },
+  {
+   "date": "2027-01-19",
+   "title": "Valencia Basket vs ZVVZ USK Praha",
+   "type": "Baloncesto",
+   "zones": [
+    "roig"
+   ],
+   "level": 2,
+   "start": "",
+   "to": "",
+   "people": "unas 12.000 personas",
+   "tip": "Evita el entorno del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
+   "official": true,
+   "confirmed": true,
+   "approx": true,
+   "raw": "",
+   "tags": [],
+   "sid": "roig_arena",
+   "geo": [],
+   "i18n": {
+    "va": {
+     "tip": "Evita els voltants del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
+     "people": "unes 12.000 persones"
+    },
+    "en": {
+     "tip": "Avoid the area around the Roig Arena (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
+     "people": "about 12,000 people"
+    }
+   },
+   "from": "",
+   "source": {
+    "name": "Roig Arena (web oficial)",
+    "url": "https://www.roigarena.com/es/event/valencia-basket-vs-usk-202701/"
    }
   },
   {
@@ -5014,8 +5119,8 @@
    "date": "2026-12-09",
    "laeq": 59.1,
    "laeq_d": 58.7,
-   "laeq_e": 62.6,
-   "laeq_n": 56.1,
+   "laeq_e": 62.7,
+   "laeq_n": 56.2,
    "source": "https://opendata.vlci.valencia.es/dataset/t248652-daily"
   },
   {
@@ -6085,7 +6190,7 @@
    "id": "roig_arena",
    "name": "Roig Arena (web oficial)",
    "ok": true,
-   "count": 48
+   "count": 51
   },
   {
    "id": "visitvalencia",
