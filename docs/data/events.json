@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:57+01:00",
+ "updated": "2026-12-11T22:58+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -5085,7 +5085,7 @@
    "laeq": 58.1,
    "laeq_d": 59.2,
    "laeq_e": 59.5,
-   "laeq_n": 53.4,
+   "laeq_n": 53.3,
    "source": "https://opendata.vlci.valencia.es/dataset/t248652-daily"
   },
   {
@@ -6172,8 +6172,9 @@
   {
    "id": "cruceros",
    "name": "Escalas de cruceros en el puerto (CruiseTimetables, no oficial)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "count": 0,
+   "error": "No se pudo descargar https://www.cruisetimetables.com/valenciaspainschedule-dec2026.html: 429 Client Error: Too Many Requests for url: https://www.cruisetimetables.com/valenciaspainschedule-dec2026.html"
   },
   {
    "id": "fiestas",
@@ -6190,8 +6191,9 @@
   {
    "id": "meteo",
    "name": "AEMET · avisos meteorológicos (vía MeteoAlarm)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "count": 0,
+   "error": "No se pudo descargar https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-spain: HTTPSConnectionPool(host='feeds.meteoalarm.org', port=443): Max retries exceeded with url: /feeds/meteoalarm-legacy-atom-spain (Caused by ConnectTimeoutError(<HTTPSConnection(host='feeds.meteoalarm.org', port=443) "
   },
   {
    "id": "refugios",
@@ -6228,14 +6230,16 @@
   "visitvalencia": {},
   "feria": {},
   "cruceros": {
-   "zero_since": "2026-12-08",
-   "zero_days": 4
+   "fail_since": "2026-12-11",
+   "last_error": "No se pudo descargar https://www.cruisetimetables.com/valenciaspainschedule-dec2026.html: 429 Client Error: Too Many Requests for url: https://www.cruisetimetables.com/valenciaspainschedule-dec2026.html",
+   "fail_days": 1
   },
   "fiestas": {},
   "prensa": {},
   "meteo": {
-   "zero_since": "2026-12-07",
-   "zero_days": 5
+   "fail_since": "2026-12-11",
+   "last_error": "No se pudo descargar https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-spain: HTTPSConnectionPool(host='feeds.meteoalarm.org', port=443): Max retries exceeded with url: /feeds/meteoalarm-legacy-atom-spain (Caused by ConnectTimeoutError(<HTTPSConnection(host='feeds.meteoalarm.org', port=443) ",
+   "fail_days": 1
   },
   "refugios": {},
   "fallas": {},
