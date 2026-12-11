@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:08+01:00",
+ "updated": "2026-12-11T10:57+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -6148,9 +6148,8 @@
   {
    "id": "laliga",
    "name": "LaLiga (Valencia CF y Levante UD)",
-   "ok": false,
-   "count": 8,
-   "error": "valencia-cf: No se pudo descargar https://www.laliga.com/clubes/valencia-cf/proximos-partidos: HTTPSConnectionPool(host='www.laliga.com', port=443): Read timed out. (read timeout=30); levante-ud: No se pudo descargar https://www.laliga.com/clubes/levante-ud/proximos-partidos: 504 Server Error: Gatew"
+   "ok": true,
+   "count": 8
   },
   {
    "id": "roig_arena",
@@ -6224,11 +6223,7 @@
    "zero_since": "2026-11-23",
    "zero_days": 19
   },
-  "laliga": {
-   "fail_since": "2026-12-11",
-   "last_error": "valencia-cf: No se pudo descargar https://www.laliga.com/clubes/valencia-cf/proximos-partidos: HTTPSConnectionPool(host='www.laliga.com', port=443): Read timed out. (read timeout=30); levante-ud: No se pudo descargar https://www.laliga.com/clubes/levante-ud/proximos-partidos: 504 Server Error: Gatew",
-   "fail_days": 1
-  },
+  "laliga": {},
   "roig_arena": {},
   "visitvalencia": {},
   "feria": {},
