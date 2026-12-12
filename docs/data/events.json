@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:24+01:00",
+ "updated": "2026-12-12T21:42+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -418,41 +418,6 @@
   }
  ],
  "events": [
-  {
-   "date": "2026-12-12",
-   "title": "Levante UD – Deportivo Alavés (LALIGA EA SPORTS)",
-   "type": "Fútbol",
-   "zones": [
-    "ciutat"
-   ],
-   "level": 3,
-   "start": "14:00",
-   "to": "17:00",
-   "people": "hasta 26.000 personas",
-   "tip": "Evita el entorno del estadio (Orriols, Av. Hermanos Machado) y el metro de Orriols en esa franja.",
-   "official": true,
-   "confirmed": true,
-   "approx": false,
-   "raw": "",
-   "tags": [],
-   "sid": "laliga",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "tip": "Evita els voltants de l'estadi (Orriols, Av. Germans Machado) i el metro d'Orriols en eixa franja.",
-     "people": "fins a 26.000 persones"
-    },
-    "en": {
-     "tip": "Avoid the area around the stadium (Orriols, Av. Hermanos Machado) and Orriols metro station during this time.",
-     "people": "up to 26,000 people"
-    }
-   },
-   "from": "12:00",
-   "source": {
-    "name": "LaLiga (web oficial)",
-    "url": "https://www.laliga.com/clubes/levante-ud/proximos-partidos"
-   }
-  },
   {
    "date": "2026-12-12",
    "title": "Pop Rock Tour - Melendi",
@@ -6048,7 +6013,7 @@
    "id": "laliga",
    "name": "LaLiga (Valencia CF y Levante UD)",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "roig_arena",
@@ -6071,9 +6036,8 @@
   {
    "id": "cruceros",
    "name": "Escalas de cruceros en el puerto (CruiseTimetables, no oficial)",
-   "ok": false,
-   "count": 0,
-   "error": "No se pudo descargar https://www.cruisetimetables.com/valenciaspainschedule-dec2026.html: 429 Client Error: Too Many Requests for url: https://www.cruisetimetables.com/valenciaspainschedule-dec2026.html"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "fiestas",
@@ -6090,8 +6054,9 @@
   {
    "id": "meteo",
    "name": "AEMET · avisos meteorológicos (vía MeteoAlarm)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "count": 0,
+   "error": "No se pudo descargar https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-spain: 500 Server Error: Internal Server Error for url: https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-spain"
   },
   {
    "id": "refugios",
@@ -6128,9 +6093,8 @@
   "visitvalencia": {},
   "feria": {},
   "cruceros": {
-   "fail_since": "2026-12-12",
-   "last_error": "No se pudo descargar https://www.cruisetimetables.com/valenciaspainschedule-dec2026.html: 429 Client Error: Too Many Requests for url: https://www.cruisetimetables.com/valenciaspainschedule-dec2026.html",
-   "fail_days": 1
+   "zero_since": "2026-12-12",
+   "zero_days": 1
   },
   "fiestas": {},
   "prensa": {
@@ -6138,8 +6102,9 @@
    "zero_days": 1
   },
   "meteo": {
-   "zero_since": "2026-12-12",
-   "zero_days": 1
+   "fail_since": "2026-12-12",
+   "last_error": "No se pudo descargar https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-spain: 500 Server Error: Internal Server Error for url: https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-spain",
+   "fail_days": 1
   },
   "refugios": {},
   "fallas": {},
