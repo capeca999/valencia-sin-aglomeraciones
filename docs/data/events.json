@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:13+01:00",
+ "updated": "2026-12-12T11:24+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -521,37 +521,6 @@
    "source": {
     "name": "Roig Arena (web oficial)",
     "url": "https://www.roigarena.com/es/event/sofia-ellar-20261212/"
-   }
-  },
-  {
-   "date": "2026-12-12",
-   "title": "Cortes de tráfico este sábado en el centro de Valencia por la huelga de Educación",
-   "type": "Huelga",
-   "zones": [],
-   "level": 2,
-   "start": "",
-   "to": "",
-   "people": "",
-   "tip": "Huelga anunciada en prensa. El transporte público funcionará con servicios mínimos: habrá menos metros y autobuses y más gente esperando en paradas y andenes.",
-   "official": false,
-   "confirmed": false,
-   "approx": true,
-   "raw": "Cortes de tráfico este sábado en el centro de Valencia por la huelga de Educación 7TeleValencia",
-   "tags": [],
-   "sid": "prensa",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "tip": "Vaga anunciada en premsa. El transport públic funcionarà amb serveis mínims: hi haurà menys metros i autobusos i més gent esperant a parades i andanes."
-    },
-    "en": {
-     "tip": "Strike announced in the press. Public transport will run minimum services: fewer metros and buses and more people waiting at stops and platforms."
-    }
-   },
-   "from": "",
-   "source": {
-    "name": "Prensa: 7TeleValencia",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZHB0dExGcUdyUmNrUHVIM1I4WkpLVG8xaktUcGVXdHZxZlJ2NUtwUHBIeFRaRnVmT2pxUmdfbWxhWWhpbUs0UF85dUFKVURfaDJhWWhYeE9DY0JseFpYeTByZUJ5VTJvTjlDdFVzOEJOdTBEcTVNSWxjTFdRb2NFRHV0N2dmSDNNYjdxU0s2VzBYbnVESEVXazdfeUtZV3hIMEFkQlU5YVI2d19K0gGyAUFVX3lxTE5BcUNyNHZsSmlqN3QzZVM0SGVNNnBEXzFFZDBGYjVPaEg0ZTlVdWFHWTRXaGNOWXFITnk0QndmZ013UUhrMklSd0VKeTRhUHlIcnFLcTh4YW5aY2x2aW1PdDhReE9yN1kyZldYMTdtVkUyUE1jTW1PNUFSanR3b01KVk5LQzR2M3U3R3Z1VmFVc2drWnprOVEwSGpaOWswTThyeHloYUNscVF3WVVVQmFhRHc?oc=5"
    }
   },
   {
@@ -6102,8 +6071,9 @@
   {
    "id": "cruceros",
    "name": "Escalas de cruceros en el puerto (CruiseTimetables, no oficial)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "count": 0,
+   "error": "No se pudo descargar https://www.cruisetimetables.com/valenciaspainschedule-dec2026.html: 429 Client Error: Too Many Requests for url: https://www.cruisetimetables.com/valenciaspainschedule-dec2026.html"
   },
   {
    "id": "fiestas",
@@ -6115,7 +6085,7 @@
    "id": "prensa",
    "name": "Prensa (Google News): manifestaciones y huelgas, marcadas como «sin confirmar»",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "meteo",
@@ -6158,11 +6128,15 @@
   "visitvalencia": {},
   "feria": {},
   "cruceros": {
+   "fail_since": "2026-12-12",
+   "last_error": "No se pudo descargar https://www.cruisetimetables.com/valenciaspainschedule-dec2026.html: 429 Client Error: Too Many Requests for url: https://www.cruisetimetables.com/valenciaspainschedule-dec2026.html",
+   "fail_days": 1
+  },
+  "fiestas": {},
+  "prensa": {
    "zero_since": "2026-12-12",
    "zero_days": 1
   },
-  "fiestas": {},
-  "prensa": {},
   "meteo": {
    "zero_since": "2026-12-12",
    "zero_days": 1
