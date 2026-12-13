@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:42+01:00",
+ "updated": "2026-12-13T07:26+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -418,76 +418,6 @@
   }
  ],
  "events": [
-  {
-   "date": "2026-12-12",
-   "title": "Pop Rock Tour - Melendi",
-   "type": "Concierto / espectáculo",
-   "zones": [
-    "roig"
-   ],
-   "level": 2,
-   "start": "20:30",
-   "to": "23:45",
-   "people": "hasta 15.000 personas",
-   "tip": "Evita el entorno del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
-   "official": true,
-   "confirmed": true,
-   "approx": true,
-   "raw": "",
-   "tags": [],
-   "sid": "roig_arena",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "tip": "Evita els voltants del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
-     "people": "fins a 15.000 persones"
-    },
-    "en": {
-     "tip": "Avoid the area around the Roig Arena (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
-     "people": "up to 15,000 people"
-    }
-   },
-   "from": "19:15",
-   "source": {
-    "name": "Roig Arena (web oficial)",
-    "url": "https://www.roigarena.com/es/event/melendi-pop-rock-tour-20261212/"
-   }
-  },
-  {
-   "date": "2026-12-12",
-   "title": "ELLAR - Sofía Ellar",
-   "type": "Concierto / espectáculo",
-   "zones": [
-    "roig"
-   ],
-   "level": 1,
-   "start": "21:00",
-   "to": "00:15",
-   "people": "hasta 2.000 personas",
-   "tip": "Evita el entorno del Auditorio del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
-   "official": true,
-   "confirmed": true,
-   "approx": true,
-   "raw": "",
-   "tags": [],
-   "sid": "roig_arena",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "tip": "Evita els voltants del Auditori del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
-     "people": "fins a 2.000 persones"
-    },
-    "en": {
-     "tip": "Avoid the area around the Roig Arena Auditorium (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
-     "people": "up to 2,000 people"
-    }
-   },
-   "from": "19:45",
-   "source": {
-    "name": "Roig Arena (web oficial)",
-    "url": "https://www.roigarena.com/es/event/sofia-ellar-20261212/"
-   }
-  },
   {
    "date": "2026-12-13",
    "title": "Pop Rock Tour - Melendi",
@@ -3320,6 +3250,76 @@
    }
   },
   {
+   "date": "2027-02-11",
+   "title": "Valencia Basket - Paris Basketball (EuroLeague Masculina)",
+   "type": "Baloncesto",
+   "zones": [
+    "roig"
+   ],
+   "level": 2,
+   "start": "20:30",
+   "to": "23:15",
+   "people": "unas 12.000 personas",
+   "tip": "Evita el entorno del Roig Arena y el transporte hacia Quatre Carreres en esa franja.",
+   "official": true,
+   "confirmed": true,
+   "approx": false,
+   "raw": "",
+   "tags": [],
+   "sid": "visitvalencia",
+   "geo": [],
+   "i18n": {
+    "va": {
+     "people": "unes 12.000 persones",
+     "tip": "Evita els voltants del Roig Arena i el transport cap a Quatre Carreres en eixa franja."
+    },
+    "en": {
+     "people": "about 12,000 people",
+     "tip": "Avoid the Roig Arena area and transport towards Quatre Carreres during this time."
+    }
+   },
+   "from": "19:15",
+   "source": {
+    "name": "Visit València (Ayuntamiento)",
+    "url": "https://www.visitvalencia.com/agenda-valencia/partidos-del-valencia-basket-liga-endesa-y-euroliga-en-roig-arena"
+   }
+  },
+  {
+   "date": "2027-02-11",
+   "title": "Siempre Héroes",
+   "type": "Concierto / espectáculo",
+   "zones": [
+    "roig"
+   ],
+   "level": 1,
+   "start": "21:00",
+   "to": "00:15",
+   "people": "hasta 2.000 personas",
+   "tip": "Evita el entorno del Auditorio del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
+   "official": true,
+   "confirmed": true,
+   "approx": true,
+   "raw": "",
+   "tags": [],
+   "sid": "roig_arena",
+   "geo": [],
+   "i18n": {
+    "va": {
+     "tip": "Evita els voltants del Auditori del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
+     "people": "fins a 2.000 persones"
+    },
+    "en": {
+     "tip": "Avoid the area around the Roig Arena Auditorium (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
+     "people": "up to 2,000 people"
+    }
+   },
+   "from": "19:45",
+   "source": {
+    "name": "Roig Arena (web oficial)",
+    "url": "https://www.roigarena.com/es/event/siempre-heroes-270211/"
+   }
+  },
+  {
    "date": "2027-02-17",
    "title": "Feria Valencia: NUTRACEUTICALS EUROPE – Summit&Expo",
    "type": "Feria",
@@ -6019,13 +6019,13 @@
    "id": "roig_arena",
    "name": "Roig Arena (web oficial)",
    "ok": true,
-   "count": 49
+   "count": 48
   },
   {
    "id": "visitvalencia",
    "name": "Visit València (calendario Valencia Basket)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "feria",
@@ -6086,7 +6086,7 @@
  "health": {
   "geoportal": {
    "zero_since": "2026-11-23",
-   "zero_days": 20
+   "zero_days": 21
   },
   "laliga": {},
   "roig_arena": {},
@@ -6094,17 +6094,17 @@
   "feria": {},
   "cruceros": {
    "zero_since": "2026-12-12",
-   "zero_days": 1
+   "zero_days": 2
   },
   "fiestas": {},
   "prensa": {
    "zero_since": "2026-12-12",
-   "zero_days": 1
+   "zero_days": 2
   },
   "meteo": {
    "fail_since": "2026-12-12",
    "last_error": "No se pudo descargar https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-spain: 500 Server Error: Internal Server Error for url: https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-spain",
-   "fail_days": 1
+   "fail_days": 2
   },
   "refugios": {},
   "fallas": {},
