@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:41+01:00",
+ "updated": "2026-12-15T15:54+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -780,6 +780,37 @@
    "source": {
     "name": "Roig Arena (web oficial)",
     "url": "https://www.roigarena.com/es/event/toni-pons-20261219/"
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Convocan una manifestación el sábado en València contra la 'prioridad nacional' y todas las formas de racismo",
+   "type": "Manifestación",
+   "zones": [],
+   "level": 2,
+   "start": "",
+   "to": "",
+   "people": "",
+   "tip": "Convocatoria publicada en prensa; hora y recorrido pueden cambiar. Las manifestaciones suelen cortar calles del centro y pueden ser ruidosas.",
+   "official": false,
+   "confirmed": false,
+   "approx": true,
+   "raw": "Convocan una manifestación el sábado en València contra la 'prioridad nacional' y todas las formas de racismo Europa Press",
+   "tags": [],
+   "sid": "prensa",
+   "geo": [],
+   "i18n": {
+    "va": {
+     "tip": "Convocatòria publicada en premsa; l'hora i el recorregut poden canviar. Les manifestacions solen tallar carrers del centre i poden ser sorolloses."
+    },
+    "en": {
+     "tip": "Call published in the press; time and route may change. Demonstrations usually close streets in the centre and can be noisy."
+    }
+   },
+   "from": "",
+   "source": {
+    "name": "Prensa: Europa Press",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdjlwaW90SGZUcjJPdVFNV0tTOG9yVjRFSzJSMjk3b3VWNF8yWmRfN3RNeC1CNmRFbW50OF9XTEdKNnZDUi1Ka0w0cG9BSzVWM3QzX2F3MjZKSkdRem5lempQNjRjSXJmZVczSkpkZkJaMWloNUFXTlBTazhOMTU1aEwyMDdySGR2aWpRbjA1WmkxM1lMc1ppX0JHZ0dHOG5sYjFxV3BqM1pwU2c5RDNfNUpGVkJIRDhiYS1ONmY3ckFjVkhtQ0xNTmpYd3B3QXZXeVA0cVR2VThHaVZTNW1TbEdTYkhobU9URXF5R3BNNTl2VEE?oc=5"
    }
   },
   {
@@ -5054,7 +5085,7 @@
    "date": "2026-12-14",
    "laeq": 54.0,
    "laeq_d": 54.3,
-   "laeq_e": 54.4,
+   "laeq_e": 54.3,
    "laeq_n": 53.3,
    "source": "https://opendata.vlci.valencia.es/dataset/t248683-daily"
   },
@@ -6119,7 +6150,7 @@
    "id": "prensa",
    "name": "Prensa (Google News): manifestaciones y huelgas, marcadas como «sin confirmar»",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "meteo",
@@ -6166,10 +6197,7 @@
    "zero_days": 4
   },
   "fiestas": {},
-  "prensa": {
-   "zero_since": "2026-12-12",
-   "zero_days": 4
-  },
+  "prensa": {},
   "meteo": {
    "zero_since": "2026-12-13",
    "zero_days": 3
