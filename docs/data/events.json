@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:04+01:00",
+ "updated": "2026-12-16T16:57+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -1934,6 +1934,41 @@
   },
   {
    "date": "2027-01-09",
+   "title": "Valencia CF – Málaga CF (LALIGA EA SPORTS)",
+   "type": "Fútbol",
+   "zones": [
+    "mestalla"
+   ],
+   "level": 3,
+   "start": "18:30",
+   "to": "21:30",
+   "people": "hasta 49.000 personas",
+   "tip": "Evita Blasco Ibáñez, Av. Aragón, Av. Suecia y el metro de Aragón y Facultats en esa franja.",
+   "official": true,
+   "confirmed": true,
+   "approx": false,
+   "raw": "",
+   "tags": [],
+   "sid": "laliga",
+   "geo": [],
+   "i18n": {
+    "va": {
+     "tip": "Evita Blasco Ibáñez, l'Av. d'Aragó, l'Av. de Suècia i el metro d'Aragó i Facultats en eixa franja.",
+     "people": "fins a 49.000 persones"
+    },
+    "en": {
+     "tip": "Avoid Blasco Ibáñez, Av. Aragón, Av. Suecia and the Aragó and Facultats metro stations during this time.",
+     "people": "up to 49,000 people"
+    }
+   },
+   "from": "16:30",
+   "source": {
+    "name": "LaLiga (web oficial)",
+    "url": "https://www.laliga.com/clubes/valencia-cf/proximos-partidos"
+   }
+  },
+  {
+   "date": "2027-01-09",
    "title": "VÉRTIGO TOUR - OBK",
    "type": "Concierto / espectáculo",
    "zones": [
@@ -2000,41 +2035,6 @@
    "source": {
     "name": "Roig Arena (web oficial)",
     "url": "https://www.roigarena.com/es/event/tributotinaturner-20270101/"
-   }
-  },
-  {
-   "date": "2027-01-10",
-   "title": "Valencia CF – Málaga CF (LALIGA EA SPORTS)",
-   "type": "Fútbol",
-   "zones": [
-    "mestalla"
-   ],
-   "level": 3,
-   "start": "",
-   "to": "",
-   "people": "hasta 49.000 personas",
-   "tip": "Evita Blasco Ibáñez, Av. Aragón, Av. Suecia y el metro de Aragón y Facultats en esa franja. La hora aún no está anunciada: LaLiga la confirma 2-3 semanas antes y el partido puede moverse un día.",
-   "official": true,
-   "confirmed": false,
-   "approx": false,
-   "raw": "",
-   "tags": [],
-   "sid": "laliga",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "tip": "Evita Blasco Ibáñez, l'Av. d'Aragó, l'Av. de Suècia i el metro d'Aragó i Facultats en eixa franja. L'hora encara no està anunciada: LaLiga la confirma 2-3 setmanes abans i el partit es pot moure un dia.",
-     "people": "fins a 49.000 persones"
-    },
-    "en": {
-     "tip": "Avoid Blasco Ibáñez, Av. Aragón, Av. Suecia and the Aragó and Facultats metro stations during this time. Kick-off time not announced yet: LaLiga confirms it 2-3 weeks before and the match may move by a day.",
-     "people": "up to 49,000 people"
-    }
-   },
-   "from": "",
-   "source": {
-    "name": "LaLiga (web oficial)",
-    "url": "https://www.laliga.com/clubes/valencia-cf/proximos-partidos"
    }
   },
   {
@@ -2712,6 +2712,45 @@
    "source": {
     "name": "LaLiga (web oficial)",
     "url": "https://www.laliga.com/clubes/valencia-cf/proximos-partidos"
+   }
+  },
+  {
+   "date": "2027-01-28",
+   "title": "Feria Valencia: Convención Grupo HydroSud",
+   "type": "Feria",
+   "zones": [
+    "feria"
+   ],
+   "level": 1,
+   "start": "10:00",
+   "to": "20:30",
+   "people": "feria profesional",
+   "tip": "Feria profesional: más tráfico y metro algo más lleno hacia Feria Valencia en horario de entrada y salida.",
+   "official": true,
+   "confirmed": true,
+   "approx": true,
+   "raw": "",
+   "tags": [
+    "profesional"
+   ],
+   "sid": "feria",
+   "geo": [],
+   "i18n": {
+    "va": {
+     "title": "Fira València: Convención Grupo HydroSud",
+     "tip": "Fira professional: més trànsit i metro una mica més ple cap a Fira València a l'hora d'entrada i d'eixida.",
+     "people": "fira professional"
+    },
+    "en": {
+     "title": "Feria Valencia: Convención Grupo HydroSud",
+     "tip": "Trade fair: more traffic and a somewhat busier metro towards Feria Valencia at opening and closing times.",
+     "people": "trade fair"
+    }
+   },
+   "from": "10:00",
+   "source": {
+    "name": "Feria Valencia (calendario oficial)",
+    "url": "https://www.hydrosud.es/"
    }
   },
   {
@@ -5197,7 +5236,7 @@
    "lon": -0.37288599999999406,
    "date": "2026-12-15",
    "laeq": 60.9,
-   "laeq_d": 62.3,
+   "laeq_d": 62.4,
    "laeq_e": 61.6,
    "laeq_n": 55.6,
    "source": "https://opendata.vlci.valencia.es/dataset/t248670-daily"
@@ -5210,7 +5249,7 @@
    "date": "2026-12-15",
    "laeq": 56.5,
    "laeq_d": 56.5,
-   "laeq_e": 58.7,
+   "laeq_e": 58.6,
    "laeq_n": 51.9,
    "source": "https://opendata.vlci.valencia.es/dataset/t248678-daily"
   },
@@ -6161,7 +6200,7 @@
    "id": "feria",
    "name": "Feria Valencia (calendario oficial de ferias)",
    "ok": true,
-   "count": 43
+   "count": 47
   },
   {
    "id": "cruceros",

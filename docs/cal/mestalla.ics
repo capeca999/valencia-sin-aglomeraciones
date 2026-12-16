@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:90dcedf6fcc5165cf7c6@valenciasinaglomeraciones
-DTSTAMP:20261216T090439Z
+DTSTAMP:20261216T155705Z
 DTSTART:20261219T131500Z
 DTEND:20261219T181500Z
 SUMMARY:Muchísima gente: Valencia CF – RCD Espanyol de Barcelona (LALIG
@@ -26,24 +26,23 @@ URL:https://capeca999.github.io/valencia-sin-aglomeraciones/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:1910360abd482eb3d00c@valenciasinaglomeraciones
-DTSTAMP:20261216T090439Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+UID:9261d5911a56e3200a45@valenciasinaglomeraciones
+DTSTAMP:20261216T155705Z
+DTSTART:20270109T153000Z
+DTEND:20270109T203000Z
 SUMMARY:Muchísima gente: Valencia CF – Málaga CF (LALIGA EA SPORTS)
 LOCATION:Estadio de Mestalla
 DESCRIPTION:Muchísima gente. Zona a evitar: Estadio de Mestalla.\nEvita B
  lasco Ibáñez\, Av. Aragón\, Av. Suecia y el metro de Aragón y Faculta
- ts en esa franja. La hora aún no está anunciada: LaLiga la confirma 2-3
-  semanas antes y el partido puede moverse un día.\n\nFuente: LaLiga (web
-  oficial) https://www.laliga.com/clubes/valencia-cf/proximos-partidos\nht
- tps://capeca999.github.io/valencia-sin-aglomeraciones/
+ ts en esa franja.\n\nFuente: LaLiga (web oficial) https://www.laliga.com/
+ clubes/valencia-cf/proximos-partidos\nhttps://capeca999.github.io/valenci
+ a-sin-aglomeraciones/
 URL:https://capeca999.github.io/valencia-sin-aglomeraciones/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d0d88a2e273a9f183ece@valenciasinaglomeraciones
-DTSTAMP:20261216T090439Z
+DTSTAMP:20261216T155705Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Muchísima gente: Valencia CF – Sevilla FC (LALIGA EA SPORTS)
@@ -59,7 +58,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa83a9ab7b67eefc490e@valenciasinaglomeraciones
-DTSTAMP:20261216T090439Z
+DTSTAMP:20261216T155705Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Muchísima gente: Valencia CF – R. Racing Club (LALIGA EA SPORTS
@@ -76,7 +75,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e9fbed26da4b125b9d94@valenciasinaglomeraciones
-DTSTAMP:20261216T090439Z
+DTSTAMP:20261216T155705Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Muchísima gente: Valencia CF – Deportivo Alavés (LALIGA EA SPO
@@ -93,7 +92,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5dd325f5361338f10744@valenciasinaglomeraciones
-DTSTAMP:20261216T090439Z
+DTSTAMP:20261216T155705Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:🔥 Muchísima gente: Semana de Fallas: TODA la ciudad llena de g
@@ -120,7 +119,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a377c1f17db83db7d153@valenciasinaglomeraciones
-DTSTAMP:20261216T090439Z
+DTSTAMP:20261216T155705Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:🔥 Muchísima gente: Semana de Fallas: TODA la ciudad llena de g
@@ -147,7 +146,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2a1ddb933f795c7732e7@valenciasinaglomeraciones
-DTSTAMP:20261216T090439Z
+DTSTAMP:20261216T155705Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:🔥 Muchísima gente: Semana de Fallas: TODA la ciudad llena de g
@@ -174,7 +173,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5cb2f202fa5e1825a9b6@valenciasinaglomeraciones
-DTSTAMP:20261216T090439Z
+DTSTAMP:20261216T155705Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:🔥 Muchísima gente: Semana de Fallas: TODA la ciudad llena de g
@@ -201,7 +200,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:88a86f8c94bdcbc3a131@valenciasinaglomeraciones
-DTSTAMP:20261216T090439Z
+DTSTAMP:20261216T155705Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:🔥 Muchísima gente: Semana de Fallas: TODA la ciudad llena de g
@@ -228,7 +227,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:87c79c1167b7a08e4a39@valenciasinaglomeraciones
-DTSTAMP:20261216T090439Z
+DTSTAMP:20261216T155705Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:🔥 Muchísima gente: Semana de Fallas: TODA la ciudad llena de g
