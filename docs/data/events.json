@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:34+01:00",
+ "updated": "2026-12-18T00:21+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -418,45 +418,6 @@
   }
  ],
  "events": [
-  {
-   "date": "2026-12-16",
-   "title": "Feria Valencia: EDOS – Cumbre Europea de Operadores de Drones",
-   "type": "Feria",
-   "zones": [
-    "feria"
-   ],
-   "level": 1,
-   "start": "10:00",
-   "to": "20:30",
-   "people": "feria profesional",
-   "tip": "Feria profesional: más tráfico y metro algo más lleno hacia Feria Valencia en horario de entrada y salida.",
-   "official": true,
-   "confirmed": true,
-   "approx": true,
-   "raw": "",
-   "tags": [
-    "profesional"
-   ],
-   "sid": "feria",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "title": "Fira València: EDOS – Cumbre Europea de Operadores de Drones",
-     "tip": "Fira professional: més trànsit i metro una mica més ple cap a Fira València a l'hora d'entrada i d'eixida.",
-     "people": "fira professional"
-    },
-    "en": {
-     "title": "Feria Valencia: EDOS – Cumbre Europea de Operadores de Drones",
-     "tip": "Trade fair: more traffic and a somewhat busier metro towards Feria Valencia at opening and closing times.",
-     "people": "trade fair"
-    }
-   },
-   "from": "10:00",
-   "source": {
-    "name": "Feria Valencia (calendario oficial)",
-    "url": "https://europeandroneoperatorsummit.com"
-   }
-  },
   {
    "date": "2026-12-17",
    "title": "Feria Valencia: EDOS – Cumbre Europea de Operadores de Drones",
@@ -6130,7 +6091,7 @@
    "id": "feria",
    "name": "Feria Valencia (calendario oficial de ferias)",
    "ok": true,
-   "count": 47
+   "count": 46
   },
   {
    "id": "cruceros",
@@ -6177,14 +6138,15 @@
   {
    "id": "ruido",
    "name": "Ajuntament de València · Sonómetros de Ruzafa (datos abiertos)",
-   "ok": true,
-   "count": 16
+   "ok": false,
+   "count": 16,
+   "error": "No se pudo descargar https://opendata.vlci.valencia.es/api/3/action/package_search?q=soroll+Russafa&rows=60: HTTPSConnectionPool(host='opendata.vlci.valencia.es', port=443): Max retries exceeded with url: /api/3/action/package_search?q=soroll+Russafa&rows=60 (Caused by ConnectTimeoutError(<HTTPSConn"
   }
  ],
  "health": {
   "geoportal": {
    "zero_since": "2026-11-23",
-   "zero_days": 25
+   "zero_days": 26
   },
   "laliga": {},
   "roig_arena": {},
@@ -6192,17 +6154,21 @@
   "feria": {},
   "cruceros": {
    "zero_since": "2026-12-17",
-   "zero_days": 1
+   "zero_days": 2
   },
   "fiestas": {},
   "prensa": {},
   "meteo": {
    "zero_since": "2026-12-17",
-   "zero_days": 1
+   "zero_days": 2
   },
   "refugios": {},
   "fallas": {},
   "zas": {},
-  "ruido": {}
+  "ruido": {
+   "fail_since": "2026-12-18",
+   "last_error": "No se pudo descargar https://opendata.vlci.valencia.es/api/3/action/package_search?q=soroll+Russafa&rows=60: HTTPSConnectionPool(host='opendata.vlci.valencia.es', port=443): Max retries exceeded with url: /api/3/action/package_search?q=soroll+Russafa&rows=60 (Caused by ConnectTimeoutError(<HTTPSConn",
+   "fail_days": 1
+  }
  }
 }
