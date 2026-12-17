@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:05+01:00",
+ "updated": "2026-12-17T02:15+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -1930,6 +1930,41 @@
    "source": {
     "name": "Roig Arena (web oficial)",
     "url": "https://www.roigarena.com/es/event/obk-20270116/"
+   }
+  },
+  {
+   "date": "2027-01-10",
+   "title": "Simply The Best - Tina Turner Tribute",
+   "type": "Concierto / espectáculo",
+   "zones": [
+    "roig"
+   ],
+   "level": 1,
+   "start": "20:00",
+   "to": "23:15",
+   "people": "hasta 2.000 personas",
+   "tip": "Evita el entorno del Auditorio del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
+   "official": true,
+   "confirmed": true,
+   "approx": true,
+   "raw": "",
+   "tags": [],
+   "sid": "roig_arena",
+   "geo": [],
+   "i18n": {
+    "va": {
+     "tip": "Evita els voltants del Auditori del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
+     "people": "fins a 2.000 persones"
+    },
+    "en": {
+     "tip": "Avoid the area around the Roig Arena Auditorium (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
+     "people": "up to 2,000 people"
+    }
+   },
+   "from": "18:45",
+   "source": {
+    "name": "Roig Arena (web oficial)",
+    "url": "https://www.roigarena.com/es/event/tributotinaturner-20270101/"
    }
   },
   {
@@ -6083,7 +6118,7 @@
    "id": "roig_arena",
    "name": "Roig Arena (web oficial)",
    "ok": true,
-   "count": 45
+   "count": 46
   },
   {
    "id": "visitvalencia",
@@ -6100,9 +6135,8 @@
   {
    "id": "cruceros",
    "name": "Escalas de cruceros en el puerto (CruiseTimetables, no oficial)",
-   "ok": false,
-   "count": 0,
-   "error": "No se pudo descargar https://www.cruisetimetables.com/valenciaspainschedule-dec2026.html: 429 Client Error: Too Many Requests for url: https://www.cruisetimetables.com/valenciaspainschedule-dec2026.html"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "fiestas",
@@ -6119,9 +6153,8 @@
   {
    "id": "meteo",
    "name": "AEMET · avisos meteorológicos (vía MeteoAlarm)",
-   "ok": false,
-   "count": 0,
-   "error": "No se pudo descargar https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-spain: HTTPSConnectionPool(host='feeds.meteoalarm.org', port=443): Max retries exceeded with url: /feeds/meteoalarm-legacy-atom-spain (Caused by ConnectTimeoutError(<HTTPSConnection(host='feeds.meteoalarm.org', port=443) "
+   "ok": true,
+   "count": 0
   },
   {
    "id": "refugios",
@@ -6158,16 +6191,14 @@
   "visitvalencia": {},
   "feria": {},
   "cruceros": {
-   "fail_since": "2026-12-17",
-   "last_error": "No se pudo descargar https://www.cruisetimetables.com/valenciaspainschedule-dec2026.html: 429 Client Error: Too Many Requests for url: https://www.cruisetimetables.com/valenciaspainschedule-dec2026.html",
-   "fail_days": 1
+   "zero_since": "2026-12-17",
+   "zero_days": 1
   },
   "fiestas": {},
   "prensa": {},
   "meteo": {
-   "fail_since": "2026-12-17",
-   "last_error": "No se pudo descargar https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-spain: HTTPSConnectionPool(host='feeds.meteoalarm.org', port=443): Max retries exceeded with url: /feeds/meteoalarm-legacy-atom-spain (Caused by ConnectTimeoutError(<HTTPSConnection(host='feeds.meteoalarm.org', port=443) ",
-   "fail_days": 1
+   "zero_since": "2026-12-17",
+   "zero_days": 1
   },
   "refugios": {},
   "fallas": {},
