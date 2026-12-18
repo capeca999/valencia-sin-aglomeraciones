@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:31+01:00",
+ "updated": "2026-12-19T00:20+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -418,41 +418,6 @@
   }
  ],
  "events": [
-  {
-   "date": "2026-12-18",
-   "title": "Japan Sound Quest",
-   "type": "Concierto / espectáculo",
-   "zones": [
-    "roig"
-   ],
-   "level": 2,
-   "start": "18:00",
-   "to": "21:15",
-   "people": "hasta 15.000 personas",
-   "tip": "Evita el entorno del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
-   "official": true,
-   "confirmed": true,
-   "approx": true,
-   "raw": "",
-   "tags": [],
-   "sid": "roig_arena",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "tip": "Evita els voltants del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
-     "people": "fins a 15.000 persones"
-    },
-    "en": {
-     "tip": "Avoid the area around the Roig Arena (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
-     "people": "up to 15,000 people"
-    }
-   },
-   "from": "16:45",
-   "source": {
-    "name": "Roig Arena (web oficial)",
-    "url": "https://www.roigarena.com/es/event/japan-sound-quest-20261218/"
-   }
-  },
   {
    "date": "2026-12-19",
    "title": "Valencia CF – RCD Espanyol de Barcelona (LALIGA EA SPORTS)",
@@ -1496,41 +1461,6 @@
   },
   {
    "date": "2027-01-04",
-   "title": "Estoy Solo en Casa | 19:30h",
-   "type": "Concierto / espectáculo",
-   "zones": [
-    "roig"
-   ],
-   "level": 1,
-   "start": "19:30",
-   "to": "22:45",
-   "people": "hasta 2.000 personas",
-   "tip": "Evita el entorno del Auditorio del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
-   "official": true,
-   "confirmed": true,
-   "approx": true,
-   "raw": "",
-   "tags": [],
-   "sid": "roig_arena",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "tip": "Evita els voltants del Auditori del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
-     "people": "fins a 2.000 persones"
-    },
-    "en": {
-     "tip": "Avoid the area around the Roig Arena Auditorium (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
-     "people": "up to 2,000 people"
-    }
-   },
-   "from": "18:15",
-   "source": {
-    "name": "Roig Arena (web oficial)",
-    "url": "https://www.roigarena.com/es/event/estoy-solo-en-casa202701044/"
-   }
-  },
-  {
-   "date": "2027-01-04",
    "title": "Valencia Basket - Real Madrid (Liga ACB Masculina)",
    "type": "Baloncesto",
    "zones": [
@@ -2202,41 +2132,6 @@
    "source": {
     "name": "Roig Arena (web oficial)",
     "url": "https://www.roigarena.com/es/event/tini-futttura-20270119/"
-   }
-  },
-  {
-   "date": "2027-01-19",
-   "title": "Valencia Basket vs ZVVZ USK Praha",
-   "type": "Baloncesto",
-   "zones": [
-    "roig"
-   ],
-   "level": 2,
-   "start": "",
-   "to": "",
-   "people": "unas 12.000 personas",
-   "tip": "Evita el entorno del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
-   "official": true,
-   "confirmed": true,
-   "approx": true,
-   "raw": "",
-   "tags": [],
-   "sid": "roig_arena",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "tip": "Evita els voltants del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
-     "people": "unes 12.000 persones"
-    },
-    "en": {
-     "tip": "Avoid the area around the Roig Arena (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
-     "people": "about 12,000 people"
-    }
-   },
-   "from": "",
-   "source": {
-    "name": "Roig Arena (web oficial)",
-    "url": "https://www.roigarena.com/es/event/valencia-basket-vs-usk-202701/"
    }
   },
   {
@@ -6075,7 +5970,7 @@
    "id": "roig_arena",
    "name": "Roig Arena (web oficial)",
    "ok": true,
-   "count": 46
+   "count": 43
   },
   {
    "id": "visitvalencia",
@@ -6087,7 +5982,7 @@
    "id": "feria",
    "name": "Feria Valencia (calendario oficial de ferias)",
    "ok": true,
-   "count": 45
+   "count": 48
   },
   {
    "id": "cruceros",
@@ -6134,14 +6029,15 @@
   {
    "id": "ruido",
    "name": "Ajuntament de València · Sonómetros de Ruzafa (datos abiertos)",
-   "ok": true,
-   "count": 16
+   "ok": false,
+   "count": 16,
+   "error": "No se pudo descargar https://opendata.vlci.valencia.es/api/3/action/package_search?q=soroll+Russafa&rows=60: HTTPSConnectionPool(host='opendata.vlci.valencia.es', port=443): Max retries exceeded with url: /api/3/action/package_search?q=soroll+Russafa&rows=60 (Caused by ConnectTimeoutError(<HTTPSConn"
   }
  ],
  "health": {
   "geoportal": {
    "zero_since": "2026-11-23",
-   "zero_days": 26
+   "zero_days": 27
   },
   "laliga": {},
   "roig_arena": {},
@@ -6149,17 +6045,21 @@
   "feria": {},
   "cruceros": {
    "zero_since": "2026-12-17",
-   "zero_days": 2
+   "zero_days": 3
   },
   "fiestas": {},
   "prensa": {},
   "meteo": {
    "zero_since": "2026-12-17",
-   "zero_days": 2
+   "zero_days": 3
   },
   "refugios": {},
   "fallas": {},
   "zas": {},
-  "ruido": {}
+  "ruido": {
+   "fail_since": "2026-12-19",
+   "last_error": "No se pudo descargar https://opendata.vlci.valencia.es/api/3/action/package_search?q=soroll+Russafa&rows=60: HTTPSConnectionPool(host='opendata.vlci.valencia.es', port=443): Max retries exceeded with url: /api/3/action/package_search?q=soroll+Russafa&rows=60 (Caused by ConnectTimeoutError(<HTTPSConn",
+   "fail_days": 1
+  }
  }
 }
