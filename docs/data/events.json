@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:43+01:00",
+ "updated": "2026-12-19T20:50+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -418,41 +418,6 @@
   }
  ],
  "events": [
-  {
-   "date": "2026-12-19",
-   "title": "Valencia CF – RCD Espanyol de Barcelona (LALIGA EA SPORTS)",
-   "type": "Fútbol",
-   "zones": [
-    "mestalla"
-   ],
-   "level": 3,
-   "start": "16:15",
-   "to": "19:15",
-   "people": "hasta 49.000 personas",
-   "tip": "Evita Blasco Ibáñez, Av. Aragón, Av. Suecia y el metro de Aragón y Facultats en esa franja.",
-   "official": true,
-   "confirmed": true,
-   "approx": false,
-   "raw": "",
-   "tags": [],
-   "sid": "laliga",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "tip": "Evita Blasco Ibáñez, l'Av. d'Aragó, l'Av. de Suècia i el metro d'Aragó i Facultats en eixa franja.",
-     "people": "fins a 49.000 persones"
-    },
-    "en": {
-     "tip": "Avoid Blasco Ibáñez, Av. Aragón, Av. Suecia and the Aragó and Facultats metro stations during this time.",
-     "people": "up to 49,000 people"
-    }
-   },
-   "from": "14:15",
-   "source": {
-    "name": "LaLiga (web oficial)",
-    "url": "https://www.laliga.com/clubes/valencia-cf/proximos-partidos"
-   }
-  },
   {
    "date": "2026-12-19",
    "title": "Festival Locos por la Música Valencia 2026",
@@ -6042,7 +6007,7 @@
    "id": "laliga",
    "name": "LaLiga (Valencia CF y Levante UD)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "roig_arena",
