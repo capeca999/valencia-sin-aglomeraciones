@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:50+01:00",
+ "updated": "2026-12-19T23:47+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -418,41 +418,6 @@
   }
  ],
  "events": [
-  {
-   "date": "2026-12-19",
-   "title": "Festival Locos por la Música Valencia 2026",
-   "type": "Concierto / espectáculo",
-   "zones": [
-    "roig"
-   ],
-   "level": 2,
-   "start": "17:00",
-   "to": "20:15",
-   "people": "hasta 15.000 personas",
-   "tip": "Evita el entorno del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
-   "official": true,
-   "confirmed": true,
-   "approx": true,
-   "raw": "",
-   "tags": [],
-   "sid": "roig_arena",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "tip": "Evita els voltants del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
-     "people": "fins a 15.000 persones"
-    },
-    "en": {
-     "tip": "Avoid the area around the Roig Arena (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
-     "people": "up to 15,000 people"
-    }
-   },
-   "from": "15:45",
-   "source": {
-    "name": "Roig Arena (web oficial)",
-    "url": "https://www.roigarena.com/es/event/locos-por-la-musica-20261219/"
-   }
-  },
   {
    "date": "2026-12-19",
    "title": "¡DESPIERTA! - Toni Pons",
@@ -2097,41 +2062,6 @@
    "source": {
     "name": "LaLiga (web oficial)",
     "url": "https://www.laliga.com/clubes/levante-ud/proximos-partidos"
-   }
-  },
-  {
-   "date": "2027-01-19",
-   "title": "Futttura Tour - TINI",
-   "type": "Concierto / espectáculo",
-   "zones": [
-    "roig"
-   ],
-   "level": 2,
-   "start": "20:00",
-   "to": "23:15",
-   "people": "hasta 15.000 personas",
-   "tip": "Evita el entorno del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
-   "official": true,
-   "confirmed": true,
-   "approx": true,
-   "raw": "",
-   "tags": [],
-   "sid": "roig_arena",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "tip": "Evita els voltants del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
-     "people": "fins a 15.000 persones"
-    },
-    "en": {
-     "tip": "Avoid the area around the Roig Arena (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
-     "people": "up to 15,000 people"
-    }
-   },
-   "from": "18:45",
-   "source": {
-    "name": "Roig Arena (web oficial)",
-    "url": "https://www.roigarena.com/es/event/tini-futttura-20270119/"
    }
   },
   {
@@ -6000,8 +5930,9 @@
   {
    "id": "geoportal",
    "name": "Ajuntament de València · Geoportal (ocupación de vía pública y festejos)",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "count": 0,
+   "error": "No se pudo descargar https://geoportal.valencia.es/server/rest/services/OPENDATA/Trafico/MapServer/209/query?where=1%3D1&outFields=*&outSR=4326&f=json&returnGeometry=true&resultRecordCount=2000: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   {
    "id": "laliga",
@@ -6013,7 +5944,7 @@
    "id": "roig_arena",
    "name": "Roig Arena (web oficial)",
    "ok": true,
-   "count": 45
+   "count": 43
   },
   {
    "id": "visitvalencia",
@@ -6060,14 +5991,16 @@
   {
    "id": "fallas",
    "name": "Ajuntament de València · Geoportal (monumentos falleros y zonas de actividades)",
-   "ok": true,
-   "count": 345
+   "ok": false,
+   "count": 0,
+   "error": "Respuesta inesperada del Geoportal: {'error': {'code': 400, 'message': 'Failed to execute query.', 'details': []}}"
   },
   {
    "id": "zas",
    "name": "Ajuntament de València · Zonas acústicamente saturadas (ZAS)",
-   "ok": true,
-   "count": 5
+   "ok": false,
+   "count": 5,
+   "error": "Respuesta inesperada del Geoportal: {'error': {'code': 400, 'message': 'Failed to execute query.', 'details': []}}"
   },
   {
    "id": "ruido",
@@ -6078,8 +6011,9 @@
  ],
  "health": {
   "geoportal": {
-   "zero_since": "2026-11-23",
-   "zero_days": 27
+   "fail_since": "2026-12-19",
+   "last_error": "No se pudo descargar https://geoportal.valencia.es/server/rest/services/OPENDATA/Trafico/MapServer/209/query?where=1%3D1&outFields=*&outSR=4326&f=json&returnGeometry=true&resultRecordCount=2000: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "fail_days": 1
   },
   "laliga": {},
   "roig_arena": {},
@@ -6093,8 +6027,16 @@
   "prensa": {},
   "meteo": {},
   "refugios": {},
-  "fallas": {},
-  "zas": {},
+  "fallas": {
+   "fail_since": "2026-12-19",
+   "last_error": "Respuesta inesperada del Geoportal: {'error': {'code': 400, 'message': 'Failed to execute query.', 'details': []}}",
+   "fail_days": 1
+  },
+  "zas": {
+   "fail_since": "2026-12-19",
+   "last_error": "Respuesta inesperada del Geoportal: {'error': {'code': 400, 'message': 'Failed to execute query.', 'details': []}}",
+   "fail_days": 1
+  },
   "ruido": {}
  }
 }
