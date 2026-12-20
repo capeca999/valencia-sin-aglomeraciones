@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:47+01:00",
+ "updated": "2026-12-20T11:47+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -418,72 +418,6 @@
   }
  ],
  "events": [
-  {
-   "date": "2026-12-19",
-   "title": "¡DESPIERTA! - Toni Pons",
-   "type": "Concierto / espectáculo",
-   "zones": [
-    "roig"
-   ],
-   "level": 2,
-   "start": "19:00",
-   "to": "22:15",
-   "people": "hasta 15.000 personas",
-   "tip": "Evita el entorno del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
-   "official": true,
-   "confirmed": true,
-   "approx": true,
-   "raw": "",
-   "tags": [],
-   "sid": "roig_arena",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "tip": "Evita els voltants del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
-     "people": "fins a 15.000 persones"
-    },
-    "en": {
-     "tip": "Avoid the area around the Roig Arena (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
-     "people": "up to 15,000 people"
-    }
-   },
-   "from": "17:45",
-   "source": {
-    "name": "Roig Arena (web oficial)",
-    "url": "https://www.roigarena.com/es/event/toni-pons-20261219/"
-   }
-  },
-  {
-   "date": "2026-12-19",
-   "title": "Convocan una manifestación el sábado en València contra la 'prioridad nacional' y todas las formas de racismo",
-   "type": "Manifestación",
-   "zones": [],
-   "level": 2,
-   "start": "",
-   "to": "",
-   "people": "",
-   "tip": "Convocatoria publicada en prensa; hora y recorrido pueden cambiar. Las manifestaciones suelen cortar calles del centro y pueden ser ruidosas.",
-   "official": false,
-   "confirmed": false,
-   "approx": true,
-   "raw": "Convocan una manifestación el sábado en València contra la 'prioridad nacional' y todas las formas de racismo Europa Press",
-   "tags": [],
-   "sid": "prensa",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "tip": "Convocatòria publicada en premsa; l'hora i el recorregut poden canviar. Les manifestacions solen tallar carrers del centre i poden ser sorolloses."
-    },
-    "en": {
-     "tip": "Call published in the press; time and route may change. Demonstrations usually close streets in the centre and can be noisy."
-    }
-   },
-   "from": "",
-   "source": {
-    "name": "Prensa: Europa Press",
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQdjlwaW90SGZUcjJPdVFNV0tTOG9yVjRFSzJSMjk3b3VWNF8yWmRfN3RNeC1CNmRFbW50OF9XTEdKNnZDUi1Ka0w0cG9BSzVWM3QzX2F3MjZKSkdRem5lempQNjRjSXJmZVczSkpkZkJaMWloNUFXTlBTazhOMTU1aEwyMDdySGR2aWpRbjA1WmkxM1lMc1ppX0JHZ0dHOG5sYjFxV3BqM1pwU2c5RDNfNUpGVkJIRDhiYS1ONmY3ckFjVkhtQ0xNTmpYd3B3QXZXeVA0cVR2VThHaVZTNW1TbEdTYkhobU9URXF5R3BNNTl2VEE?oc=5"
-   }
-  },
   {
    "date": "2026-12-20",
    "title": "Valencia BC - Cadí La Seu (Liga Femenina Endesa)",
@@ -2066,6 +2000,41 @@
   },
   {
    "date": "2027-01-19",
+   "title": "Futttura Tour - TINI",
+   "type": "Concierto / espectáculo",
+   "zones": [
+    "roig"
+   ],
+   "level": 2,
+   "start": "20:00",
+   "to": "23:15",
+   "people": "hasta 15.000 personas",
+   "tip": "Evita el entorno del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
+   "official": true,
+   "confirmed": true,
+   "approx": true,
+   "raw": "",
+   "tags": [],
+   "sid": "roig_arena",
+   "geo": [],
+   "i18n": {
+    "va": {
+     "tip": "Evita els voltants del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
+     "people": "fins a 15.000 persones"
+    },
+    "en": {
+     "tip": "Avoid the area around the Roig Arena (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
+     "people": "up to 15,000 people"
+    }
+   },
+   "from": "18:45",
+   "source": {
+    "name": "Roig Arena (web oficial)",
+    "url": "https://www.roigarena.com/es/event/tini-futttura-20270119/"
+   }
+  },
+  {
+   "date": "2027-01-19",
    "title": "Valencia Basket vs ZVVZ USK Praha",
    "type": "Baloncesto",
    "zones": [
@@ -3311,6 +3280,41 @@
    "source": {
     "name": "Feria Valencia (calendario oficial)",
     "url": "https://www.nutraceuticalseurope.com/home/"
+   }
+  },
+  {
+   "date": "2027-02-18",
+   "title": "Copa del Rey 2027",
+   "type": "Concierto / espectáculo",
+   "zones": [
+    "roig"
+   ],
+   "level": 2,
+   "start": "",
+   "to": "",
+   "people": "hasta 15.000 personas",
+   "tip": "Evita el entorno del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
+   "official": true,
+   "confirmed": true,
+   "approx": true,
+   "raw": "",
+   "tags": [],
+   "sid": "roig_arena",
+   "geo": [],
+   "i18n": {
+    "va": {
+     "tip": "Evita els voltants del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
+     "people": "fins a 15.000 persones"
+    },
+    "en": {
+     "tip": "Avoid the area around the Roig Arena (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
+     "people": "up to 15,000 people"
+    }
+   },
+   "from": "",
+   "source": {
+    "name": "Roig Arena (web oficial)",
+    "url": "https://www.roigarena.com/es/event/copa-del-rey-2027/"
    }
   },
   {
@@ -4861,11 +4865,11 @@
    "name": "Sueca Esq. Denia",
    "lat": 39.4628376,
    "lon": -0.37588849999997365,
-   "date": "2026-12-18",
-   "laeq": 61.3,
-   "laeq_d": 61.0,
-   "laeq_e": 65.3,
-   "laeq_n": 58.1,
+   "date": "2026-12-19",
+   "laeq": 63.5,
+   "laeq_d": 63.1,
+   "laeq_e": 67.3,
+   "laeq_n": 60.0,
    "source": "https://opendata.vlci.valencia.es/dataset/t248652-daily"
   },
   {
@@ -4873,11 +4877,11 @@
    "name": "Sueca, 32",
    "lat": 39.4613594,
    "lon": -0.37514680000003864,
-   "date": "2026-12-18",
-   "laeq": 62.0,
-   "laeq_d": 62.2,
-   "laeq_e": 65.4,
-   "laeq_n": 58.6,
+   "date": "2026-12-19",
+   "laeq": 64.9,
+   "laeq_d": 64.2,
+   "laeq_e": 68.0,
+   "laeq_n": 63.3,
    "source": "https://opendata.vlci.valencia.es/dataset/t248680-daily"
   },
   {
@@ -4885,11 +4889,11 @@
    "name": "Sueca, 61",
    "lat": 39.4605601,
    "lon": -0.37411520000000564,
-   "date": "2026-12-18",
-   "laeq": 62.8,
-   "laeq_d": 63.2,
-   "laeq_e": 66.0,
-   "laeq_n": 58.4,
+   "date": "2026-12-19",
+   "laeq": 64.4,
+   "laeq_d": 65.2,
+   "laeq_e": 66.7,
+   "laeq_n": 60.1,
    "source": "https://opendata.vlci.valencia.es/dataset/t248684-daily"
   },
   {
@@ -4897,11 +4901,11 @@
    "name": "Sueca, 2",
    "lat": 39.4633107,
    "lon": -0.3766378000000259,
-   "date": "2026-12-18",
-   "laeq": 56.0,
-   "laeq_d": 56.3,
-   "laeq_e": 56.9,
-   "laeq_n": 55.2,
+   "date": "2026-12-19",
+   "laeq": 56.8,
+   "laeq_d": 56.8,
+   "laeq_e": 56.8,
+   "laeq_n": 56.8,
    "source": "https://opendata.vlci.valencia.es/dataset/t248683-daily"
   },
   {
@@ -4909,11 +4913,11 @@
    "name": "Puerto Rico, 21",
    "lat": 39.4609867,
    "lon": -0.3761412000000064,
-   "date": "2026-12-18",
-   "laeq": 59.5,
-   "laeq_d": 60.4,
-   "laeq_e": 62.1,
-   "laeq_n": 54.2,
+   "date": "2026-12-19",
+   "laeq": 61.5,
+   "laeq_d": 60.6,
+   "laeq_e": 64.0,
+   "laeq_n": 60.9,
    "source": "https://opendata.vlci.valencia.es/dataset/t248672-daily"
   },
   {
@@ -4921,11 +4925,11 @@
    "name": "Matías Perelló Esq. Doctor Sumsi",
    "lat": 39.4614718,
    "lon": -0.36814430000003995,
-   "date": "2026-12-18",
-   "laeq": 62.9,
-   "laeq_d": 63.0,
-   "laeq_e": 66.0,
-   "laeq_n": 60.0,
+   "date": "2026-12-19",
+   "laeq": 62.4,
+   "laeq_d": 62.5,
+   "laeq_e": 63.3,
+   "laeq_n": 61.8,
    "source": "https://opendata.vlci.valencia.es/dataset/t248679-daily"
   },
   {
@@ -4933,11 +4937,11 @@
    "name": "General Prim Chaflán Donoso Cortés",
    "lat": 39.4625622,
    "lon": -0.370427100000029,
-   "date": "2026-12-18",
-   "laeq": 63.6,
-   "laeq_d": 57.3,
-   "laeq_e": 71.3,
-   "laeq_n": 49.7,
+   "date": "2026-12-19",
+   "laeq": 55.5,
+   "laeq_d": 57.2,
+   "laeq_e": 55.3,
+   "laeq_n": 50.8,
    "source": "https://opendata.vlci.valencia.es/dataset/t248661-daily"
   },
   {
@@ -4945,11 +4949,11 @@
    "name": "Salvador Abril Chaflán Maestro José Serrano",
    "lat": 39.4635655,
    "lon": -0.37060220000000754,
-   "date": "2026-12-18",
-   "laeq": 60.7,
-   "laeq_d": 61.3,
-   "laeq_e": 63.7,
-   "laeq_n": 56.3,
+   "date": "2026-12-19",
+   "laeq": 60.0,
+   "laeq_d": 60.1,
+   "laeq_e": 62.5,
+   "laeq_n": 57.5,
    "source": "https://opendata.vlci.valencia.es/dataset/t248676-daily"
   },
   {
@@ -4969,11 +4973,11 @@
    "name": "Cuba, 3",
    "lat": 39.4628861,
    "lon": -0.3775977000000239,
-   "date": "2026-12-18",
-   "laeq": 62.5,
-   "laeq_d": 62.0,
-   "laeq_e": 67.0,
-   "laeq_n": 58.3,
+   "date": "2026-12-19",
+   "laeq": 66.3,
+   "laeq_d": 62.5,
+   "laeq_e": 69.9,
+   "laeq_n": 67.3,
    "source": "https://opendata.vlci.valencia.es/dataset/t248682-daily"
   },
   {
@@ -4981,11 +4985,11 @@
    "name": "Carles Cervera, Chaflán Reina Doña María",
    "lat": 39.4613005,
    "lon": -0.37288599999999406,
-   "date": "2026-12-18",
-   "laeq": 62.5,
-   "laeq_d": 62.3,
-   "laeq_e": 66.1,
-   "laeq_n": 59.7,
+   "date": "2026-12-19",
+   "laeq": 64.0,
+   "laeq_d": 64.3,
+   "laeq_e": 65.8,
+   "laeq_n": 62.1,
    "source": "https://opendata.vlci.valencia.es/dataset/t248670-daily"
   },
   {
@@ -4993,11 +4997,11 @@
    "name": "Carles Cervera, 34",
    "lat": 39.4615883,
    "lon": -0.3727962000000389,
-   "date": "2026-12-18",
-   "laeq": 57.6,
-   "laeq_d": 57.9,
-   "laeq_e": 60.9,
-   "laeq_n": 54.6,
+   "date": "2026-12-19",
+   "laeq": 59.6,
+   "laeq_d": 58.0,
+   "laeq_e": null,
+   "laeq_n": 61.4,
    "source": "https://opendata.vlci.valencia.es/dataset/t248678-daily"
   },
   {
@@ -5005,11 +5009,11 @@
    "name": "Vivons Chaflán Cádiz",
    "lat": 39.4599927,
    "lon": -0.3721407000000454,
-   "date": "2026-12-18",
-   "laeq": 61.5,
-   "laeq_d": 62.5,
-   "laeq_e": 64.0,
-   "laeq_n": 56.5,
+   "date": "2026-12-19",
+   "laeq": 62.7,
+   "laeq_d": 63.8,
+   "laeq_e": 64.4,
+   "laeq_n": 57.7,
    "source": "https://opendata.vlci.valencia.es/dataset/t248677-daily"
   },
   {
@@ -5017,11 +5021,11 @@
    "name": "Cádiz, 3",
    "lat": 39.4640447,
    "lon": -0.3750515000000405,
-   "date": "2026-12-18",
-   "laeq": 66.1,
-   "laeq_d": 66.6,
-   "laeq_e": 68.4,
-   "laeq_n": 63.0,
+   "date": "2026-12-19",
+   "laeq": 70.2,
+   "laeq_d": 71.8,
+   "laeq_e": 70.2,
+   "laeq_n": 65.4,
    "source": "https://opendata.vlci.valencia.es/dataset/t248655-daily"
   },
   {
@@ -5029,11 +5033,11 @@
    "name": "Cádiz, 16",
    "lat": 39.4631424,
    "lon": -0.3746647000000394,
-   "date": "2026-12-18",
-   "laeq": 64.7,
-   "laeq_d": 63.8,
-   "laeq_e": 69.9,
-   "laeq_n": 59.3,
+   "date": "2026-12-19",
+   "laeq": 68.9,
+   "laeq_d": 71.2,
+   "laeq_e": 65.8,
+   "laeq_n": 61.6,
    "source": "https://opendata.vlci.valencia.es/dataset/t248671-daily"
   },
   {
@@ -5041,11 +5045,11 @@
    "name": "Cura Femenía, 14",
    "lat": 39.46227,
    "lon": -0.3732538,
-   "date": "2026-12-18",
-   "laeq": 65.9,
-   "laeq_d": 65.0,
-   "laeq_e": 71.1,
-   "laeq_n": 60.4,
+   "date": "2026-12-19",
+   "laeq": 69.0,
+   "laeq_d": 67.2,
+   "laeq_e": 73.4,
+   "laeq_n": 68.7,
    "source": "https://opendata.vlci.valencia.es/dataset/t251234-daily"
   }
  ],
@@ -5930,9 +5934,8 @@
   {
    "id": "geoportal",
    "name": "Ajuntament de València · Geoportal (ocupación de vía pública y festejos)",
-   "ok": false,
-   "count": 0,
-   "error": "No se pudo descargar https://geoportal.valencia.es/server/rest/services/OPENDATA/Trafico/MapServer/209/query?where=1%3D1&outFields=*&outSR=4326&f=json&returnGeometry=true&resultRecordCount=2000: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "ok": true,
+   "count": 0
   },
   {
    "id": "laliga",
@@ -5944,7 +5947,7 @@
    "id": "roig_arena",
    "name": "Roig Arena (web oficial)",
    "ok": true,
-   "count": 43
+   "count": 44
   },
   {
    "id": "visitvalencia",
@@ -5974,7 +5977,7 @@
    "id": "prensa",
    "name": "Prensa (Google News): manifestaciones y huelgas, marcadas como «sin confirmar»",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "meteo",
@@ -5991,16 +5994,14 @@
   {
    "id": "fallas",
    "name": "Ajuntament de València · Geoportal (monumentos falleros y zonas de actividades)",
-   "ok": false,
-   "count": 0,
-   "error": "Respuesta inesperada del Geoportal: {'error': {'code': 400, 'message': 'Failed to execute query.', 'details': []}}"
+   "ok": true,
+   "count": 345
   },
   {
    "id": "zas",
    "name": "Ajuntament de València · Zonas acústicamente saturadas (ZAS)",
-   "ok": false,
-   "count": 5,
-   "error": "Respuesta inesperada del Geoportal: {'error': {'code': 400, 'message': 'Failed to execute query.', 'details': []}}"
+   "ok": true,
+   "count": 5
   },
   {
    "id": "ruido",
@@ -6011,9 +6012,8 @@
  ],
  "health": {
   "geoportal": {
-   "fail_since": "2026-12-19",
-   "last_error": "No se pudo descargar https://geoportal.valencia.es/server/rest/services/OPENDATA/Trafico/MapServer/209/query?where=1%3D1&outFields=*&outSR=4326&f=json&returnGeometry=true&resultRecordCount=2000: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-   "fail_days": 1
+   "zero_since": "2026-12-20",
+   "zero_days": 1
   },
   "laliga": {},
   "roig_arena": {},
@@ -6021,22 +6021,17 @@
   "feria": {},
   "cruceros": {
    "zero_since": "2026-12-17",
-   "zero_days": 3
+   "zero_days": 4
   },
   "fiestas": {},
-  "prensa": {},
+  "prensa": {
+   "zero_since": "2026-12-20",
+   "zero_days": 1
+  },
   "meteo": {},
   "refugios": {},
-  "fallas": {
-   "fail_since": "2026-12-19",
-   "last_error": "Respuesta inesperada del Geoportal: {'error': {'code': 400, 'message': 'Failed to execute query.', 'details': []}}",
-   "fail_days": 1
-  },
-  "zas": {
-   "fail_since": "2026-12-19",
-   "last_error": "Respuesta inesperada del Geoportal: {'error': {'code': 400, 'message': 'Failed to execute query.', 'details': []}}",
-   "fail_days": 1
-  },
+  "fallas": {},
+  "zas": {},
   "ruido": {}
  }
 }
