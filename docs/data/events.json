@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:03+01:00",
+ "updated": "2026-12-21T00:00+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -418,76 +418,6 @@
   }
  ],
  "events": [
-  {
-   "date": "2026-12-20",
-   "title": "Valencia BC - Cadí La Seu (Liga Femenina Endesa)",
-   "type": "Baloncesto",
-   "zones": [
-    "roig"
-   ],
-   "level": 1,
-   "start": "12:15",
-   "to": "15:00",
-   "people": "unos miles de personas",
-   "tip": "Evita el entorno del Roig Arena y el transporte hacia Quatre Carreres en esa franja.",
-   "official": true,
-   "confirmed": true,
-   "approx": false,
-   "raw": "",
-   "tags": [],
-   "sid": "visitvalencia",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "people": "uns quants milers de persones",
-     "tip": "Evita els voltants del Roig Arena i el transport cap a Quatre Carreres en eixa franja."
-    },
-    "en": {
-     "people": "a few thousand people",
-     "tip": "Avoid the Roig Arena area and transport towards Quatre Carreres during this time."
-    }
-   },
-   "from": "11:00",
-   "source": {
-    "name": "Visit València (Ayuntamiento)",
-    "url": "https://www.visitvalencia.com/agenda-valencia/partidos-del-valencia-basket-liga-endesa-y-euroliga-en-roig-arena"
-   }
-  },
-  {
-   "date": "2026-12-20",
-   "title": "Valencia Basket - La Laguna Tenerife (Liga ACB Masculina)",
-   "type": "Baloncesto",
-   "zones": [
-    "roig"
-   ],
-   "level": 2,
-   "start": "12:30",
-   "to": "15:15",
-   "people": "unas 12.000 personas",
-   "tip": "Evita el entorno del Roig Arena y el transporte hacia Quatre Carreres en esa franja.",
-   "official": true,
-   "confirmed": true,
-   "approx": false,
-   "raw": "",
-   "tags": [],
-   "sid": "visitvalencia",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "people": "unes 12.000 persones",
-     "tip": "Evita els voltants del Roig Arena i el transport cap a Quatre Carreres en eixa franja."
-    },
-    "en": {
-     "people": "about 12,000 people",
-     "tip": "Avoid the Roig Arena area and transport towards Quatre Carreres during this time."
-    }
-   },
-   "from": "11:15",
-   "source": {
-    "name": "Visit València (Ayuntamiento)",
-    "url": "https://www.visitvalencia.com/agenda-valencia/partidos-del-valencia-basket-liga-endesa-y-euroliga-en-roig-arena"
-   }
-  },
   {
    "date": "2026-12-20",
    "title": "Valencia Basket vs Cadi La Seu",
@@ -5945,7 +5875,7 @@
    "id": "visitvalencia",
    "name": "Visit València (calendario Valencia Basket)",
    "ok": true,
-   "count": 9
+   "count": 7
   },
   {
    "id": "feria",
