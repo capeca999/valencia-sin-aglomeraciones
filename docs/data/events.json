@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:38+01:00",
+ "updated": "2026-12-22T22:27+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -5070,7 +5070,7 @@
   {
    "kind": "coastal",
    "level": 1,
-   "from": "2026-12-22T12:00+01:00",
+   "from": "2026-12-22T18:00+01:00",
    "to": "2026-12-22T23:59+01:00",
    "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos?k=val"
   }
