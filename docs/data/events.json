@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:19+01:00",
+ "updated": "2026-12-24T00:56+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -418,6 +418,46 @@
   }
  ],
  "events": [
+  {
+   "date": "2026-12-24",
+   "title": "Delegación de fiestas y tradiciones · Pl. Ajuntament",
+   "type": "Evento",
+   "zones": [],
+   "level": 2,
+   "start": "",
+   "to": "",
+   "people": "",
+   "tip": "Ocupación oficial de la vía pública registrada por el Ayuntamiento. Calles: Pl. Ajuntament.",
+   "official": true,
+   "confirmed": true,
+   "approx": false,
+   "raw": "INCIDENCIAS · DELEGACIÓN DE FIESTAS Y TRADICIONES · ZONA CARGA-DESCARGA",
+   "tags": [],
+   "sid": "geoportal",
+   "geo": [
+    [
+     39.46919,
+     -0.37625
+    ],
+    [
+     39.46917,
+     -0.37646
+    ]
+   ],
+   "i18n": {
+    "va": {
+     "tip": "Ocupació oficial de la via pública registrada per l'Ajuntament. Carrers: Pl. Ajuntament."
+    },
+    "en": {
+     "tip": "Official public-road occupation registered by the City Council. Streets: Pl. Ajuntament."
+    }
+   },
+   "from": "",
+   "source": {
+    "name": "Ajuntament de València · Geoportal (ocupación de vía pública)",
+    "url": "https://geoportal.valencia.es/apps/GeoportalHome/es/inicio/geodatos-abiertos"
+   }
+  },
   {
    "date": "2026-12-26",
    "title": "Feria Valencia: JOC&ROL y EXPOJOVE",
@@ -5892,7 +5932,7 @@
    "id": "geoportal",
    "name": "Ajuntament de València · Geoportal (ocupación de vía pública y festejos)",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "laliga",
@@ -5968,26 +6008,23 @@
   }
  ],
  "health": {
-  "geoportal": {
-   "zero_since": "2026-12-20",
-   "zero_days": 4
-  },
+  "geoportal": {},
   "laliga": {},
   "roig_arena": {},
   "visitvalencia": {},
   "feria": {},
   "cruceros": {
    "zero_since": "2026-12-17",
-   "zero_days": 7
+   "zero_days": 8
   },
   "fiestas": {},
   "prensa": {
    "zero_since": "2026-12-20",
-   "zero_days": 4
+   "zero_days": 5
   },
   "meteo": {
    "zero_since": "2026-12-23",
-   "zero_days": 1
+   "zero_days": 2
   },
   "refugios": {},
   "fallas": {},
