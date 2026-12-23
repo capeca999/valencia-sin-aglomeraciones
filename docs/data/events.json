@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:27+01:00",
+ "updated": "2026-12-23T01:06+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -418,47 +418,6 @@
   }
  ],
  "events": [
-  {
-   "date": "2026-12-22",
-   "title": "Valencia BC - Hozono Global Jairis (Liga Femenina Endesa)",
-   "type": "Baloncesto",
-   "zones": [
-    "roig"
-   ],
-   "level": 2,
-   "start": "20:00",
-   "to": "22:45",
-   "people": "unos miles de personas",
-   "tip": "Evita el entorno del Roig Arena y el transporte hacia Quatre Carreres en esa franja.",
-   "official": true,
-   "confirmed": true,
-   "approx": false,
-   "raw": "",
-   "tags": [],
-   "sid": "visitvalencia",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "people": "uns quants milers de persones",
-     "tip": "Evita els voltants del Roig Arena i el transport cap a Quatre Carreres en eixa franja."
-    },
-    "en": {
-     "people": "a few thousand people",
-     "tip": "Avoid the Roig Arena area and transport towards Quatre Carreres during this time."
-    }
-   },
-   "from": "18:45",
-   "source": {
-    "name": "Visit València (Ayuntamiento)",
-    "url": "https://www.visitvalencia.com/agenda-valencia/partidos-del-valencia-basket-liga-endesa-y-euroliga-en-roig-arena"
-   },
-   "also": [
-    {
-     "name": "Roig Arena (web oficial)",
-     "url": "https://www.roigarena.com/es/event/valencia-basket-vs-hozono-20261222/"
-    }
-   ]
-  },
   {
    "date": "2026-12-26",
    "title": "Feria Valencia: JOC&ROL y EXPOJOVE",
@@ -5059,22 +5018,7 @@
    "source": "https://opendata.vlci.valencia.es/dataset/t251234-daily"
   }
  ],
- "weather": [
-  {
-   "kind": "wind",
-   "level": 1,
-   "from": "2026-12-22T08:00+01:00",
-   "to": "2026-12-22T23:59+01:00",
-   "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos?k=val"
-  },
-  {
-   "kind": "coastal",
-   "level": 1,
-   "from": "2026-12-22T18:00+01:00",
-   "to": "2026-12-22T23:59+01:00",
-   "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos?k=val"
-  }
- ],
+ "weather": [],
  "refuges": [
   {
    "name": "Biblioteca Clara Santiró i Font",
@@ -5960,13 +5904,13 @@
    "id": "roig_arena",
    "name": "Roig Arena (web oficial)",
    "ok": true,
-   "count": 43
+   "count": 42
   },
   {
    "id": "visitvalencia",
    "name": "Visit València (calendario Valencia Basket)",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "id": "feria",
@@ -5996,7 +5940,7 @@
    "id": "meteo",
    "name": "AEMET · avisos meteorológicos (vía MeteoAlarm)",
    "ok": true,
-   "count": 2
+   "count": 0
   },
   {
    "id": "refugios",
@@ -6026,7 +5970,7 @@
  "health": {
   "geoportal": {
    "zero_since": "2026-12-20",
-   "zero_days": 3
+   "zero_days": 4
   },
   "laliga": {},
   "roig_arena": {},
@@ -6034,14 +5978,17 @@
   "feria": {},
   "cruceros": {
    "zero_since": "2026-12-17",
-   "zero_days": 6
+   "zero_days": 7
   },
   "fiestas": {},
   "prensa": {
    "zero_since": "2026-12-20",
-   "zero_days": 3
+   "zero_days": 4
   },
-  "meteo": {},
+  "meteo": {
+   "zero_since": "2026-12-23",
+   "zero_days": 1
+  },
   "refugios": {},
   "fallas": {},
   "zas": {},
