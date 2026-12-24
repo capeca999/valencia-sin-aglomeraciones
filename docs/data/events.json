@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:18+01:00",
+ "updated": "2026-12-25T00:56+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -419,40 +419,72 @@
  ],
  "events": [
   {
-   "date": "2026-12-24",
-   "title": "Delegación de fiestas y tradiciones · Pl. Ajuntament",
-   "type": "Evento",
+   "date": "2026-12-25",
+   "title": "Alcaldia pedanea castellar-l'oliveral · C/ Periodista Enrique Ginés",
+   "type": "Fiesta / desfile",
    "zones": [],
    "level": 2,
-   "start": "",
-   "to": "",
+   "start": "00:00",
+   "to": "02:00",
    "people": "",
-   "tip": "Ocupación oficial de la vía pública registrada por el Ayuntamiento. Calles: Pl. Ajuntament.",
+   "tip": "Ocupación oficial de la vía pública registrada por el Ayuntamiento. Calles: C/ Periodista Enrique Ginés.",
    "official": true,
    "confirmed": true,
    "approx": false,
-   "raw": "INCIDENCIAS · DELEGACIÓN DE FIESTAS Y TRADICIONES · ZONA CARGA-DESCARGA",
+   "raw": "FESTEJOS · ALCALDIA PEDANEA CASTELLAR-L'OLIVERAL · CORTE TRAFICO",
    "tags": [],
    "sid": "geoportal",
    "geo": [
     [
-     39.46919,
-     -0.37625
-    ],
-    [
-     39.46917,
-     -0.37646
+     39.42791,
+     -0.36192
     ]
    ],
    "i18n": {
     "va": {
-     "tip": "Ocupació oficial de la via pública registrada per l'Ajuntament. Carrers: Pl. Ajuntament."
+     "tip": "Ocupació oficial de la via pública registrada per l'Ajuntament. Carrers: C/ Periodista Enrique Ginés."
     },
     "en": {
-     "tip": "Official public-road occupation registered by the City Council. Streets: Pl. Ajuntament."
+     "tip": "Official public-road occupation registered by the City Council. Streets: C/ Periodista Enrique Ginés."
     }
    },
-   "from": "",
+   "from": "00:00",
+   "source": {
+    "name": "Ajuntament de València · Geoportal (ocupación de vía pública)",
+    "url": "https://geoportal.valencia.es/apps/GeoportalHome/es/inicio/geodatos-abiertos"
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Permanente",
+   "type": "Fiesta / desfile",
+   "zones": [],
+   "level": 2,
+   "start": "00:00",
+   "to": "02:00",
+   "people": "",
+   "tip": "Ocupación oficial de la vía pública registrada por el Ayuntamiento.",
+   "official": true,
+   "confirmed": true,
+   "approx": false,
+   "raw": "FESTEJOS · Permanente",
+   "tags": [],
+   "sid": "geoportal",
+   "geo": [
+    [
+     39.42791,
+     -0.36193
+    ]
+   ],
+   "i18n": {
+    "va": {
+     "tip": "Ocupació oficial de la via pública registrada per l'Ajuntament."
+    },
+    "en": {
+     "tip": "Official public-road occupation registered by the City Council."
+    }
+   },
+   "from": "00:00",
    "source": {
     "name": "Ajuntament de València · Geoportal (ocupación de vía pública)",
     "url": "https://geoportal.valencia.es/apps/GeoportalHome/es/inicio/geodatos-abiertos"
@@ -5932,7 +5964,7 @@
    "id": "geoportal",
    "name": "Ajuntament de València · Geoportal (ocupación de vía pública y festejos)",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "id": "laliga",
@@ -6003,8 +6035,9 @@
   {
    "id": "ruido",
    "name": "Ajuntament de València · Sonómetros de Ruzafa (datos abiertos)",
-   "ok": true,
-   "count": 16
+   "ok": false,
+   "count": 16,
+   "error": "No se pudo descargar https://opendata.vlci.valencia.es/api/3/action/package_search?q=soroll+Russafa&rows=60: HTTPSConnectionPool(host='opendata.vlci.valencia.es', port=443): Max retries exceeded with url: /api/3/action/package_search?q=soroll+Russafa&rows=60 (Caused by ConnectTimeoutError(<HTTPSConn"
   }
  ],
  "health": {
@@ -6015,20 +6048,24 @@
   "feria": {},
   "cruceros": {
    "zero_since": "2026-12-17",
-   "zero_days": 8
+   "zero_days": 9
   },
   "fiestas": {},
   "prensa": {
    "zero_since": "2026-12-20",
-   "zero_days": 5
+   "zero_days": 6
   },
   "meteo": {
    "zero_since": "2026-12-23",
-   "zero_days": 2
+   "zero_days": 3
   },
   "refugios": {},
   "fallas": {},
   "zas": {},
-  "ruido": {}
+  "ruido": {
+   "fail_since": "2026-12-25",
+   "last_error": "No se pudo descargar https://opendata.vlci.valencia.es/api/3/action/package_search?q=soroll+Russafa&rows=60: HTTPSConnectionPool(host='opendata.vlci.valencia.es', port=443): Max retries exceeded with url: /api/3/action/package_search?q=soroll+Russafa&rows=60 (Caused by ConnectTimeoutError(<HTTPSConn",
+   "fail_days": 1
+  }
  }
 }
