@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:56+01:00",
+ "updated": "2026-12-24T13:26+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -6003,8 +6003,9 @@
   {
    "id": "ruido",
    "name": "Ajuntament de València · Sonómetros de Ruzafa (datos abiertos)",
-   "ok": true,
-   "count": 16
+   "ok": false,
+   "count": 16,
+   "error": "No se pudo descargar https://opendata.vlci.valencia.es/api/3/action/package_search?q=soroll+Russafa&rows=60: HTTPSConnectionPool(host='opendata.vlci.valencia.es', port=443): Max retries exceeded with url: /api/3/action/package_search?q=soroll+Russafa&rows=60 (Caused by ConnectTimeoutError(<HTTPSConn"
   }
  ],
  "health": {
@@ -6029,6 +6030,10 @@
   "refugios": {},
   "fallas": {},
   "zas": {},
-  "ruido": {}
+  "ruido": {
+   "fail_since": "2026-12-24",
+   "last_error": "No se pudo descargar https://opendata.vlci.valencia.es/api/3/action/package_search?q=soroll+Russafa&rows=60: HTTPSConnectionPool(host='opendata.vlci.valencia.es', port=443): Max retries exceeded with url: /api/3/action/package_search?q=soroll+Russafa&rows=60 (Caused by ConnectTimeoutError(<HTTPSConn",
+   "fail_days": 1
+  }
  }
 }
