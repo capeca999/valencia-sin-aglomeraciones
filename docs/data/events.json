@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:19+01:00",
+ "updated": "2026-12-26T00:39+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -419,78 +419,6 @@
  ],
  "events": [
   {
-   "date": "2026-12-25",
-   "title": "Alcaldia pedanea castellar-l'oliveral · C/ Periodista Enrique Ginés",
-   "type": "Fiesta / desfile",
-   "zones": [],
-   "level": 2,
-   "start": "00:00",
-   "to": "02:00",
-   "people": "",
-   "tip": "Ocupación oficial de la vía pública registrada por el Ayuntamiento. Calles: C/ Periodista Enrique Ginés.",
-   "official": true,
-   "confirmed": true,
-   "approx": false,
-   "raw": "FESTEJOS · ALCALDIA PEDANEA CASTELLAR-L'OLIVERAL · CORTE TRAFICO",
-   "tags": [],
-   "sid": "geoportal",
-   "geo": [
-    [
-     39.42791,
-     -0.36192
-    ]
-   ],
-   "i18n": {
-    "va": {
-     "tip": "Ocupació oficial de la via pública registrada per l'Ajuntament. Carrers: C/ Periodista Enrique Ginés."
-    },
-    "en": {
-     "tip": "Official public-road occupation registered by the City Council. Streets: C/ Periodista Enrique Ginés."
-    }
-   },
-   "from": "00:00",
-   "source": {
-    "name": "Ajuntament de València · Geoportal (ocupación de vía pública)",
-    "url": "https://geoportal.valencia.es/apps/GeoportalHome/es/inicio/geodatos-abiertos"
-   }
-  },
-  {
-   "date": "2026-12-25",
-   "title": "Permanente",
-   "type": "Fiesta / desfile",
-   "zones": [],
-   "level": 2,
-   "start": "00:00",
-   "to": "02:00",
-   "people": "",
-   "tip": "Ocupación oficial de la vía pública registrada por el Ayuntamiento.",
-   "official": true,
-   "confirmed": true,
-   "approx": false,
-   "raw": "FESTEJOS · Permanente",
-   "tags": [],
-   "sid": "geoportal",
-   "geo": [
-    [
-     39.42791,
-     -0.36193
-    ]
-   ],
-   "i18n": {
-    "va": {
-     "tip": "Ocupació oficial de la via pública registrada per l'Ajuntament."
-    },
-    "en": {
-     "tip": "Official public-road occupation registered by the City Council."
-    }
-   },
-   "from": "00:00",
-   "source": {
-    "name": "Ajuntament de València · Geoportal (ocupación de vía pública)",
-    "url": "https://geoportal.valencia.es/apps/GeoportalHome/es/inicio/geodatos-abiertos"
-   }
-  },
-  {
    "date": "2026-12-26",
    "title": "Feria Valencia: JOC&ROL y EXPOJOVE",
    "type": "Feria",
@@ -560,6 +488,46 @@
    "source": {
     "name": "Roig Arena (web oficial)",
     "url": "https://www.roigarena.com/es/event/rudolph-musical-20261226/"
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "title": "Delegación de fiestas y tradiciones · C/ Luz Casanova",
+   "type": "Evento",
+   "zones": [],
+   "level": 2,
+   "start": "",
+   "to": "",
+   "people": "",
+   "tip": "Ocupación oficial de la vía pública registrada por el Ayuntamiento. Calles: C/ Luz Casanova.",
+   "official": true,
+   "confirmed": true,
+   "approx": false,
+   "raw": "INCIDENCIAS · DELEGACIÓN DE FIESTAS Y TRADICIONES · ZONA ESTACIONAMIENTO",
+   "tags": [],
+   "sid": "geoportal",
+   "geo": [
+    [
+     39.48804,
+     -0.37344
+    ],
+    [
+     39.4878,
+     -0.37346
+    ]
+   ],
+   "i18n": {
+    "va": {
+     "tip": "Ocupació oficial de la via pública registrada per l'Ajuntament. Carrers: C/ Luz Casanova."
+    },
+    "en": {
+     "tip": "Official public-road occupation registered by the City Council. Streets: C/ Luz Casanova."
+    }
+   },
+   "from": "",
+   "source": {
+    "name": "Ajuntament de València · Geoportal (ocupación de vía pública)",
+    "url": "https://geoportal.valencia.es/apps/GeoportalHome/es/inicio/geodatos-abiertos"
    }
   },
   {
@@ -5964,7 +5932,7 @@
    "id": "geoportal",
    "name": "Ajuntament de València · Geoportal (ocupación de vía pública y festejos)",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "id": "laliga",
@@ -5988,7 +5956,7 @@
    "id": "feria",
    "name": "Feria Valencia (calendario oficial de ferias)",
    "ok": true,
-   "count": 55
+   "count": 58
   },
   {
    "id": "cruceros",
@@ -6047,16 +6015,16 @@
   "feria": {},
   "cruceros": {
    "zero_since": "2026-12-17",
-   "zero_days": 9
+   "zero_days": 10
   },
   "fiestas": {},
   "prensa": {
    "zero_since": "2026-12-20",
-   "zero_days": 6
+   "zero_days": 7
   },
   "meteo": {
    "zero_since": "2026-12-23",
-   "zero_days": 3
+   "zero_days": 4
   },
   "refugios": {},
   "fallas": {},
