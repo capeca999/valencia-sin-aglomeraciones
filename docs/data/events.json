@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:42+01:00",
+ "updated": "2026-12-26T21:08+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -4870,11 +4870,11 @@
    "name": "Cura Femenía, 14",
    "lat": 39.46227,
    "lon": -0.3732538,
-   "date": "2026-12-24",
-   "laeq": 60.4,
-   "laeq_d": 62.4,
-   "laeq_e": 60.3,
-   "laeq_n": 53.2,
+   "date": "2026-12-25",
+   "laeq": 59.3,
+   "laeq_d": 60.3,
+   "laeq_e": 60.7,
+   "laeq_n": 55.8,
    "source": "https://opendata.vlci.valencia.es/dataset/t251234-daily"
   },
   {
@@ -4882,11 +4882,11 @@
    "name": "Sueca, 2",
    "lat": 39.4633107,
    "lon": -0.3766378000000259,
-   "date": "2026-12-24",
-   "laeq": 52.9,
-   "laeq_d": 53.4,
-   "laeq_e": 53.0,
-   "laeq_n": 52.0,
+   "date": "2026-12-25",
+   "laeq": 51.9,
+   "laeq_d": 51.9,
+   "laeq_e": 52.0,
+   "laeq_n": 51.7,
    "source": "https://opendata.vlci.valencia.es/dataset/t248683-daily"
   },
   {
@@ -4894,11 +4894,11 @@
    "name": "Sueca, 61",
    "lat": 39.4605601,
    "lon": -0.37411520000000564,
-   "date": "2026-12-24",
-   "laeq": 58.6,
-   "laeq_d": 60.7,
-   "laeq_e": 55.0,
-   "laeq_n": 54.4,
+   "date": "2026-12-25",
+   "laeq": 55.7,
+   "laeq_d": 56.5,
+   "laeq_e": 56.8,
+   "laeq_n": 53.2,
    "source": "https://opendata.vlci.valencia.es/dataset/t248684-daily"
   },
   {
@@ -4906,11 +4906,11 @@
    "name": "Sueca, 32",
    "lat": 39.4613594,
    "lon": -0.37514680000003864,
-   "date": "2026-12-24",
-   "laeq": 59.5,
-   "laeq_d": 62.0,
-   "laeq_e": 55.0,
-   "laeq_n": 51.7,
+   "date": "2026-12-25",
+   "laeq": 57.4,
+   "laeq_d": 55.8,
+   "laeq_e": 61.8,
+   "laeq_n": 55.2,
    "source": "https://opendata.vlci.valencia.es/dataset/t248680-daily"
   },
   {
@@ -4918,11 +4918,11 @@
    "name": "Cuba, 3",
    "lat": 39.4628861,
    "lon": -0.3775977000000239,
-   "date": "2026-12-24",
-   "laeq": 58.3,
-   "laeq_d": 59.1,
-   "laeq_e": 59.2,
-   "laeq_n": 56.2,
+   "date": "2026-12-25",
+   "laeq": 58.0,
+   "laeq_d": 56.3,
+   "laeq_e": 59.1,
+   "laeq_n": 59.4,
    "source": "https://opendata.vlci.valencia.es/dataset/t248682-daily"
   },
   {
@@ -4930,10 +4930,10 @@
    "name": "Cádiz, 3",
    "lat": 39.4640447,
    "lon": -0.3750515000000405,
-   "date": "2026-12-24",
-   "laeq": 64.0,
-   "laeq_d": 65.2,
-   "laeq_e": 63.7,
+   "date": "2026-12-25",
+   "laeq": 62.6,
+   "laeq_d": 62.8,
+   "laeq_e": 63.5,
    "laeq_n": 61.6,
    "source": "https://opendata.vlci.valencia.es/dataset/t248655-daily"
   },
@@ -4942,11 +4942,11 @@
    "name": "Cádiz, 16",
    "lat": 39.4631424,
    "lon": -0.3746647000000394,
-   "date": "2026-12-24",
-   "laeq": 60.0,
-   "laeq_d": 61.6,
-   "laeq_e": 58.6,
-   "laeq_n": 56.4,
+   "date": "2026-12-25",
+   "laeq": 57.5,
+   "laeq_d": 57.7,
+   "laeq_e": 58.9,
+   "laeq_n": 56.2,
    "source": "https://opendata.vlci.valencia.es/dataset/t248671-daily"
   },
   {
@@ -4954,11 +4954,11 @@
    "name": "Sueca Esq. Denia",
    "lat": 39.4628376,
    "lon": -0.37588849999997365,
-   "date": "2026-12-24",
-   "laeq": 56.6,
-   "laeq_d": 58.2,
-   "laeq_e": 55.3,
-   "laeq_n": 53.7,
+   "date": "2026-12-25",
+   "laeq": 54.8,
+   "laeq_d": 54.5,
+   "laeq_e": 57.8,
+   "laeq_n": 52.5,
    "source": "https://opendata.vlci.valencia.es/dataset/t248652-daily"
   },
   {
@@ -4966,11 +4966,11 @@
    "name": "Puerto Rico, 21",
    "lat": 39.4609867,
    "lon": -0.3761412000000064,
-   "date": "2026-12-24",
-   "laeq": 58.5,
-   "laeq_d": 60.8,
-   "laeq_e": 53.8,
-   "laeq_n": 52.7,
+   "date": "2026-12-25",
+   "laeq": 55.6,
+   "laeq_d": 52.9,
+   "laeq_e": 61.0,
+   "laeq_n": 51.9,
    "source": "https://opendata.vlci.valencia.es/dataset/t248672-daily"
   },
   {
@@ -4990,11 +4990,11 @@
    "name": "Carles Cervera, 34",
    "lat": 39.4615883,
    "lon": -0.3727962000000389,
-   "date": "2026-12-24",
-   "laeq": 55.1,
-   "laeq_d": 56.5,
-   "laeq_e": 53.8,
-   "laeq_n": 53.0,
+   "date": "2026-12-25",
+   "laeq": 55.6,
+   "laeq_d": 53.0,
+   "laeq_e": 55.0,
+   "laeq_n": 57.9,
    "source": "https://opendata.vlci.valencia.es/dataset/t248678-daily"
   },
   {
@@ -5002,11 +5002,11 @@
    "name": "Vivons Chaflán Cádiz",
    "lat": 39.4599927,
    "lon": -0.3721407000000454,
-   "date": "2026-12-24",
-   "laeq": 59.7,
-   "laeq_d": 60.6,
-   "laeq_e": 61.9,
-   "laeq_n": 54.9,
+   "date": "2026-12-25",
+   "laeq": 57.4,
+   "laeq_d": 58.0,
+   "laeq_e": 58.3,
+   "laeq_n": 55.7,
    "source": "https://opendata.vlci.valencia.es/dataset/t248677-daily"
   },
   {
@@ -5014,11 +5014,11 @@
    "name": "General Prim Chaflán Donoso Cortés",
    "lat": 39.4625622,
    "lon": -0.370427100000029,
-   "date": "2026-12-24",
-   "laeq": 54.3,
-   "laeq_d": 56.1,
-   "laeq_e": 51.9,
-   "laeq_n": 50.8,
+   "date": "2026-12-25",
+   "laeq": 50.3,
+   "laeq_d": 50.7,
+   "laeq_e": 52.6,
+   "laeq_n": 47.3,
    "source": "https://opendata.vlci.valencia.es/dataset/t248661-daily"
   },
   {
@@ -5026,11 +5026,11 @@
    "name": "Salvador Abril Chaflán Maestro José Serrano",
    "lat": 39.4635655,
    "lon": -0.37060220000000754,
-   "date": "2026-12-24",
-   "laeq": 58.2,
-   "laeq_d": 59.7,
-   "laeq_e": 58.3,
-   "laeq_n": 53.7,
+   "date": "2026-12-25",
+   "laeq": 55.6,
+   "laeq_d": 56.0,
+   "laeq_e": 57.7,
+   "laeq_n": 53.2,
    "source": "https://opendata.vlci.valencia.es/dataset/t248676-daily"
   },
   {
@@ -5038,11 +5038,11 @@
    "name": "Matías Perelló Esq. Doctor Sumsi",
    "lat": 39.4614718,
    "lon": -0.36814430000003995,
-   "date": "2026-12-24",
-   "laeq": 60.2,
-   "laeq_d": 61.4,
-   "laeq_e": 61.4,
-   "laeq_n": 55.8,
+   "date": "2026-12-25",
+   "laeq": 61.1,
+   "laeq_d": 57.4,
+   "laeq_e": 67.4,
+   "laeq_n": 55.4,
    "source": "https://opendata.vlci.valencia.es/dataset/t248679-daily"
   },
   {
@@ -5050,11 +5050,11 @@
    "name": "Carles Cervera, Chaflán Reina Doña María",
    "lat": 39.4613005,
    "lon": -0.37288599999999406,
-   "date": "2026-12-24",
-   "laeq": 60.0,
-   "laeq_d": 61.5,
-   "laeq_e": 59.8,
-   "laeq_n": 56.0,
+   "date": "2026-12-25",
+   "laeq": 58.3,
+   "laeq_d": 57.1,
+   "laeq_e": 62.2,
+   "laeq_n": 56.4,
    "source": "https://opendata.vlci.valencia.es/dataset/t248670-daily"
   }
  ],
@@ -6003,9 +6003,8 @@
   {
    "id": "ruido",
    "name": "Ajuntament de València · Sonómetros de Ruzafa (datos abiertos)",
-   "ok": false,
-   "count": 16,
-   "error": "No se pudo descargar https://opendata.vlci.valencia.es/api/3/action/package_search?q=soroll+Russafa&rows=60: HTTPSConnectionPool(host='opendata.vlci.valencia.es', port=443): Max retries exceeded with url: /api/3/action/package_search?q=soroll+Russafa&rows=60 (Caused by ConnectTimeoutError(<HTTPSConn"
+   "ok": true,
+   "count": 16
   }
  ],
  "health": {
@@ -6030,10 +6029,6 @@
   "refugios": {},
   "fallas": {},
   "zas": {},
-  "ruido": {
-   "fail_since": "2026-12-26",
-   "last_error": "No se pudo descargar https://opendata.vlci.valencia.es/api/3/action/package_search?q=soroll+Russafa&rows=60: HTTPSConnectionPool(host='opendata.vlci.valencia.es', port=443): Max retries exceeded with url: /api/3/action/package_search?q=soroll+Russafa&rows=60 (Caused by ConnectTimeoutError(<HTTPSConn",
-   "fail_days": 1
-  }
+  "ruido": {}
  }
 }
