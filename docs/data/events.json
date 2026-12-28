@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:28+01:00",
+ "updated": "2026-12-28T15:10+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -420,7 +420,7 @@
  "events": [
   {
    "date": "2026-12-27",
-   "title": "Feria Valencia: JOC&ROL y EXPOJOVE",
+   "title": "Feria Valencia: EXPOJOVE",
    "type": "Feria",
    "zones": [
     "feria"
@@ -439,12 +439,12 @@
    "geo": [],
    "i18n": {
     "va": {
-     "title": "Fira València: JOC&ROL i EXPOJOVE",
+     "title": "Fira València: EXPOJOVE",
      "tip": "El metro (línies 2 i 4, parada Fira València) i els accessos al recinte van plens, sobretot per la vesprada i el cap de setmana.",
      "people": "desenes de milers de visitants"
     },
     "en": {
-     "title": "Feria Valencia: JOC&ROL and EXPOJOVE",
+     "title": "Feria Valencia: EXPOJOVE",
      "tip": "The metro (lines 2 and 4, Fira València stop) and the access roads to the venue are crowded, especially in the afternoon and at weekends.",
      "people": "tens of thousands of visitors"
     }
@@ -452,7 +452,7 @@
    "from": "10:00",
    "source": {
     "name": "Feria Valencia (calendario oficial)",
-    "url": "https://www.saloncomicvalencia.com/"
+    "url": "https://www.expojove.com/"
    }
   },
   {
@@ -637,6 +637,37 @@
    "source": {
     "name": "Roig Arena (web oficial)",
     "url": "https://www.roigarena.com/es/event/luli-pampin-en-valencia-20261229/"
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Nueva manifestación por las víctimas de la dana este martes en València",
+   "type": "Manifestación",
+   "zones": [],
+   "level": 2,
+   "start": "",
+   "to": "",
+   "people": "",
+   "tip": "Convocatoria publicada en prensa; hora y recorrido pueden cambiar. Las manifestaciones suelen cortar calles del centro y pueden ser ruidosas.",
+   "official": false,
+   "confirmed": false,
+   "approx": true,
+   "raw": "Nueva manifestación por las víctimas de la dana este martes en València Castellón Diario",
+   "tags": [],
+   "sid": "prensa",
+   "geo": [],
+   "i18n": {
+    "va": {
+     "tip": "Convocatòria publicada en premsa; l'hora i el recorregut poden canviar. Les manifestacions solen tallar carrers del centre i poden ser sorolloses."
+    },
+    "en": {
+     "tip": "Call published in the press; time and route may change. Demonstrations usually close streets in the centre and can be noisy."
+    }
+   },
+   "from": "",
+   "source": {
+    "name": "Prensa: Castellón Diario",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQV9BQkwxakd2N09MdGxZWk9ycWxzck5rUk9fUGU3SkgyVkZTN3J2ei1zMWkxSTI1S2xpRXBSUnB1dl81WXpjWFYyNHBDV1ZsMnRPSVhVZW1kM3kycHFPXzNBb1lZOWpVeVB0NERDcFU1Z2o5RmQ1dGNaRklJNllpQ2N0bW42a3hMYmhqTjNqOUdFNWVmZzRlZkNkSTF1ZExxSFE?oc=5"
    }
   },
   {
@@ -1786,43 +1817,8 @@
    }
   },
   {
-   "date": "2027-01-19",
-   "title": "Valencia Basket vs ZVVZ USK Praha",
-   "type": "Baloncesto",
-   "zones": [
-    "roig"
-   ],
-   "level": 2,
-   "start": "",
-   "to": "",
-   "people": "unas 12.000 personas",
-   "tip": "Evita el entorno del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
-   "official": true,
-   "confirmed": true,
-   "approx": true,
-   "raw": "",
-   "tags": [],
-   "sid": "roig_arena",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "tip": "Evita els voltants del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
-     "people": "unes 12.000 persones"
-    },
-    "en": {
-     "tip": "Avoid the area around the Roig Arena (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
-     "people": "about 12,000 people"
-    }
-   },
-   "from": "",
-   "source": {
-    "name": "Roig Arena (web oficial)",
-    "url": "https://www.roigarena.com/es/event/valencia-basket-vs-usk-202701/"
-   }
-  },
-  {
    "date": "2027-01-20",
-   "title": "Feria Valencia: BABYKID SPAIN, FOOTOLOGY y FIMI – Otoño/invierno",
+   "title": "Feria Valencia: BABYKID SPAIN, FIMI – Otoño/invierno y FOOTOLOGY",
    "type": "Feria",
    "zones": [
     "feria"
@@ -1843,12 +1839,12 @@
    "geo": [],
    "i18n": {
     "va": {
-     "title": "Fira València: BABYKID SPAIN, FOOTOLOGY i FIMI – Otoño/invierno",
+     "title": "Fira València: BABYKID SPAIN, FIMI – Otoño/invierno i FOOTOLOGY",
      "tip": "Fira professional: més trànsit i metro una mica més ple cap a Fira València a l'hora d'entrada i d'eixida.",
      "people": "fira professional"
     },
     "en": {
-     "title": "Feria Valencia: BABYKID SPAIN, FOOTOLOGY and FIMI – Otoño/invierno",
+     "title": "Feria Valencia: BABYKID SPAIN, FIMI – Otoño/invierno and FOOTOLOGY",
      "tip": "Trade fair: more traffic and a somewhat busier metro towards Feria Valencia at opening and closing times.",
      "people": "trade fair"
     }
@@ -1896,7 +1892,7 @@
   },
   {
    "date": "2027-01-21",
-   "title": "Feria Valencia: BABYKID SPAIN, FOOTOLOGY y FIMI – Otoño/invierno",
+   "title": "Feria Valencia: BABYKID SPAIN, FIMI – Otoño/invierno y FOOTOLOGY",
    "type": "Feria",
    "zones": [
     "feria"
@@ -1917,12 +1913,12 @@
    "geo": [],
    "i18n": {
     "va": {
-     "title": "Fira València: BABYKID SPAIN, FOOTOLOGY i FIMI – Otoño/invierno",
+     "title": "Fira València: BABYKID SPAIN, FIMI – Otoño/invierno i FOOTOLOGY",
      "tip": "Fira professional: més trànsit i metro una mica més ple cap a Fira València a l'hora d'entrada i d'eixida.",
      "people": "fira professional"
     },
     "en": {
-     "title": "Feria Valencia: BABYKID SPAIN, FOOTOLOGY and FIMI – Otoño/invierno",
+     "title": "Feria Valencia: BABYKID SPAIN, FIMI – Otoño/invierno and FOOTOLOGY",
      "tip": "Trade fair: more traffic and a somewhat busier metro towards Feria Valencia at opening and closing times.",
      "people": "trade fair"
     }
@@ -2007,7 +2003,7 @@
   },
   {
    "date": "2027-01-22",
-   "title": "Feria Valencia: BABYKID SPAIN, FOOTOLOGY y FIMI – Otoño/invierno",
+   "title": "Feria Valencia: BABYKID SPAIN, FIMI – Otoño/invierno y FOOTOLOGY",
    "type": "Feria",
    "zones": [
     "feria"
@@ -2028,12 +2024,12 @@
    "geo": [],
    "i18n": {
     "va": {
-     "title": "Fira València: BABYKID SPAIN, FOOTOLOGY i FIMI – Otoño/invierno",
+     "title": "Fira València: BABYKID SPAIN, FIMI – Otoño/invierno i FOOTOLOGY",
      "tip": "Fira professional: més trànsit i metro una mica més ple cap a Fira València a l'hora d'entrada i d'eixida.",
      "people": "fira professional"
     },
     "en": {
-     "title": "Feria Valencia: BABYKID SPAIN, FOOTOLOGY and FIMI – Otoño/invierno",
+     "title": "Feria Valencia: BABYKID SPAIN, FIMI – Otoño/invierno and FOOTOLOGY",
      "tip": "Trade fair: more traffic and a somewhat busier metro towards Feria Valencia at opening and closing times.",
      "people": "trade fair"
     }
@@ -2291,6 +2287,41 @@
    "source": {
     "name": "LaLiga (web oficial)",
     "url": "https://www.laliga.com/clubes/valencia-cf/proximos-partidos"
+   }
+  },
+  {
+   "date": "2027-01-26",
+   "title": "Valencia Basket vs ZVVZ USK Praha",
+   "type": "Baloncesto",
+   "zones": [
+    "roig"
+   ],
+   "level": 2,
+   "start": "19:30",
+   "to": "22:15",
+   "people": "unas 12.000 personas",
+   "tip": "Evita el entorno del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
+   "official": true,
+   "confirmed": true,
+   "approx": true,
+   "raw": "",
+   "tags": [],
+   "sid": "roig_arena",
+   "geo": [],
+   "i18n": {
+    "va": {
+     "tip": "Evita els voltants del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
+     "people": "unes 12.000 persones"
+    },
+    "en": {
+     "tip": "Avoid the area around the Roig Arena (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
+     "people": "about 12,000 people"
+    }
+   },
+   "from": "18:15",
+   "source": {
+    "name": "Roig Arena (web oficial)",
+    "url": "https://www.roigarena.com/es/event/valencia-basket-vs-usk-202701/"
    }
   },
   {
@@ -4763,11 +4794,11 @@
    "name": "Cura Femenía, 14",
    "lat": 39.46227,
    "lon": -0.3732538,
-   "date": "2026-12-26",
-   "laeq": 67.0,
-   "laeq_d": 65.0,
-   "laeq_e": 72.3,
-   "laeq_n": 62.6,
+   "date": "2026-12-27",
+   "laeq": 60.8,
+   "laeq_d": 60.2,
+   "laeq_e": 60.8,
+   "laeq_n": 61.5,
    "source": "https://opendata.vlci.valencia.es/dataset/t251234-daily"
   },
   {
@@ -4775,11 +4806,11 @@
    "name": "Sueca, 2",
    "lat": 39.4633107,
    "lon": -0.3766378000000259,
-   "date": "2026-12-26",
-   "laeq": 53.6,
-   "laeq_d": 52.5,
-   "laeq_e": 57.2,
-   "laeq_n": 52.1,
+   "date": "2026-12-27",
+   "laeq": 52.9,
+   "laeq_d": 52.6,
+   "laeq_e": 52.5,
+   "laeq_n": 53.4,
    "source": "https://opendata.vlci.valencia.es/dataset/t248683-daily"
   },
   {
@@ -4787,11 +4818,11 @@
    "name": "Sueca, 61",
    "lat": 39.4605601,
    "lon": -0.37411520000000564,
-   "date": "2026-12-26",
-   "laeq": 63.1,
-   "laeq_d": 62.8,
-   "laeq_e": 67.3,
-   "laeq_n": 57.6,
+   "date": "2026-12-27",
+   "laeq": 59.8,
+   "laeq_d": 60.7,
+   "laeq_e": 58.0,
+   "laeq_n": 59.0,
    "source": "https://opendata.vlci.valencia.es/dataset/t248684-daily"
   },
   {
@@ -4799,11 +4830,11 @@
    "name": "Sueca, 32",
    "lat": 39.4613594,
    "lon": -0.37514680000003864,
-   "date": "2026-12-26",
-   "laeq": 62.7,
-   "laeq_d": 62.0,
-   "laeq_e": 67.1,
-   "laeq_n": 57.6,
+   "date": "2026-12-27",
+   "laeq": 58.7,
+   "laeq_d": 59.4,
+   "laeq_e": 59.9,
+   "laeq_n": 56.1,
    "source": "https://opendata.vlci.valencia.es/dataset/t248680-daily"
   },
   {
@@ -4811,11 +4842,11 @@
    "name": "Cuba, 3",
    "lat": 39.4628861,
    "lon": -0.3775977000000239,
-   "date": "2026-12-26",
-   "laeq": 61.7,
-   "laeq_d": 59.3,
-   "laeq_e": 67.0,
-   "laeq_n": 57.9,
+   "date": "2026-12-27",
+   "laeq": 62.5,
+   "laeq_d": 59.2,
+   "laeq_e": 64.3,
+   "laeq_n": 64.3,
    "source": "https://opendata.vlci.valencia.es/dataset/t248682-daily"
   },
   {
@@ -4823,11 +4854,11 @@
    "name": "Cádiz, 3",
    "lat": 39.4640447,
    "lon": -0.3750515000000405,
-   "date": "2026-12-26",
-   "laeq": 65.0,
-   "laeq_d": 64.5,
-   "laeq_e": 68.3,
-   "laeq_n": 62.9,
+   "date": "2026-12-27",
+   "laeq": 65.2,
+   "laeq_d": 63.7,
+   "laeq_e": 68.5,
+   "laeq_n": 64.5,
    "source": "https://opendata.vlci.valencia.es/dataset/t248655-daily"
   },
   {
@@ -4835,11 +4866,11 @@
    "name": "Cádiz, 16",
    "lat": 39.4631424,
    "lon": -0.3746647000000394,
-   "date": "2026-12-26",
-   "laeq": 64.3,
-   "laeq_d": 61.8,
-   "laeq_e": 70.0,
-   "laeq_n": 59.4,
+   "date": "2026-12-27",
+   "laeq": 60.2,
+   "laeq_d": 59.5,
+   "laeq_e": 61.5,
+   "laeq_n": 60.6,
    "source": "https://opendata.vlci.valencia.es/dataset/t248671-daily"
   },
   {
@@ -4847,11 +4878,11 @@
    "name": "Sueca Esq. Denia",
    "lat": 39.4628376,
    "lon": -0.37588849999997365,
-   "date": "2026-12-26",
-   "laeq": 60.1,
-   "laeq_d": 59.2,
-   "laeq_e": 64.1,
-   "laeq_n": 57.3,
+   "date": "2026-12-27",
+   "laeq": 57.3,
+   "laeq_d": 57.2,
+   "laeq_e": 58.0,
+   "laeq_n": 57.2,
    "source": "https://opendata.vlci.valencia.es/dataset/t248652-daily"
   },
   {
@@ -4859,11 +4890,11 @@
    "name": "Puerto Rico, 21",
    "lat": 39.4609867,
    "lon": -0.3761412000000064,
-   "date": "2026-12-26",
-   "laeq": 60.0,
-   "laeq_d": 60.0,
-   "laeq_e": 63.1,
-   "laeq_n": 56.6,
+   "date": "2026-12-27",
+   "laeq": 57.6,
+   "laeq_d": 57.9,
+   "laeq_e": 56.8,
+   "laeq_n": 57.6,
    "source": "https://opendata.vlci.valencia.es/dataset/t248672-daily"
   },
   {
@@ -4883,11 +4914,11 @@
    "name": "Carles Cervera, 34",
    "lat": 39.4615883,
    "lon": -0.3727962000000389,
-   "date": "2026-12-26",
-   "laeq": 55.4,
-   "laeq_d": 55.7,
-   "laeq_e": null,
-   "laeq_n": 55.1,
+   "date": "2026-12-27",
+   "laeq": 59.3,
+   "laeq_d": 54.5,
+   "laeq_e": 56.8,
+   "laeq_n": 61.3,
    "source": "https://opendata.vlci.valencia.es/dataset/t248678-daily"
   },
   {
@@ -4895,11 +4926,11 @@
    "name": "Vivons Chaflán Cádiz",
    "lat": 39.4599927,
    "lon": -0.3721407000000454,
-   "date": "2026-12-26",
-   "laeq": 60.8,
-   "laeq_d": 61.1,
-   "laeq_e": 63.5,
-   "laeq_n": 57.0,
+   "date": "2026-12-27",
+   "laeq": 59.0,
+   "laeq_d": 60.2,
+   "laeq_e": 59.2,
+   "laeq_n": 56.1,
    "source": "https://opendata.vlci.valencia.es/dataset/t248677-daily"
   },
   {
@@ -4907,11 +4938,11 @@
    "name": "General Prim Chaflán Donoso Cortés",
    "lat": 39.4625622,
    "lon": -0.370427100000029,
-   "date": "2026-12-26",
-   "laeq": 52.7,
-   "laeq_d": 53.3,
-   "laeq_e": 54.8,
-   "laeq_n": 49.2,
+   "date": "2026-12-27",
+   "laeq": 51.8,
+   "laeq_d": 52.4,
+   "laeq_e": 53.5,
+   "laeq_n": 48.9,
    "source": "https://opendata.vlci.valencia.es/dataset/t248661-daily"
   },
   {
@@ -4919,11 +4950,11 @@
    "name": "Salvador Abril Chaflán Maestro José Serrano",
    "lat": 39.4635655,
    "lon": -0.37060220000000754,
-   "date": "2026-12-26",
-   "laeq": 58.6,
-   "laeq_d": 59.0,
-   "laeq_e": 61.8,
-   "laeq_n": 54.1,
+   "date": "2026-12-27",
+   "laeq": 57.1,
+   "laeq_d": 56.6,
+   "laeq_e": 59.8,
+   "laeq_n": 55.7,
    "source": "https://opendata.vlci.valencia.es/dataset/t248676-daily"
   },
   {
@@ -4931,11 +4962,11 @@
    "name": "Matías Perelló Esq. Doctor Sumsi",
    "lat": 39.4614718,
    "lon": -0.36814430000003995,
-   "date": "2026-12-26",
-   "laeq": 62.6,
-   "laeq_d": 59.1,
-   "laeq_e": 67.2,
-   "laeq_n": 62.2,
+   "date": "2026-12-27",
+   "laeq": 58.8,
+   "laeq_d": 57.9,
+   "laeq_e": 60.0,
+   "laeq_n": 59.2,
    "source": "https://opendata.vlci.valencia.es/dataset/t248679-daily"
   },
   {
@@ -4943,11 +4974,11 @@
    "name": "Carles Cervera, Chaflán Reina Doña María",
    "lat": 39.4613005,
    "lon": -0.37288599999999406,
-   "date": "2026-12-26",
-   "laeq": 62.8,
-   "laeq_d": 61.3,
-   "laeq_e": 67.3,
-   "laeq_n": 59.6,
+   "date": "2026-12-27",
+   "laeq": 60.5,
+   "laeq_d": 59.5,
+   "laeq_e": 63.0,
+   "laeq_n": 60.0,
    "source": "https://opendata.vlci.valencia.es/dataset/t248670-daily"
   }
  ],
@@ -5867,7 +5898,7 @@
    "id": "prensa",
    "name": "Prensa (Google News): manifestaciones y huelgas, marcadas como «sin confirmar»",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "meteo",
@@ -5896,9 +5927,8 @@
   {
    "id": "ruido",
    "name": "Ajuntament de València · Sonómetros de Ruzafa (datos abiertos)",
-   "ok": false,
-   "count": 16,
-   "error": "No se pudo descargar https://opendata.vlci.valencia.es/api/3/action/package_search?q=soroll+Russafa&rows=60: HTTPSConnectionPool(host='opendata.vlci.valencia.es', port=443): Max retries exceeded with url: /api/3/action/package_search?q=soroll+Russafa&rows=60 (Caused by ConnectTimeoutError(<HTTPSConn"
+   "ok": true,
+   "count": 16
   }
  ],
  "health": {
@@ -5912,10 +5942,7 @@
    "zero_days": 12
   },
   "fiestas": {},
-  "prensa": {
-   "zero_since": "2026-12-20",
-   "zero_days": 9
-  },
+  "prensa": {},
   "meteo": {
    "zero_since": "2026-12-23",
    "zero_days": 6
@@ -5923,10 +5950,6 @@
   "refugios": {},
   "fallas": {},
   "zas": {},
-  "ruido": {
-   "fail_since": "2026-12-28",
-   "last_error": "No se pudo descargar https://opendata.vlci.valencia.es/api/3/action/package_search?q=soroll+Russafa&rows=60: HTTPSConnectionPool(host='opendata.vlci.valencia.es', port=443): Max retries exceeded with url: /api/3/action/package_search?q=soroll+Russafa&rows=60 (Caused by ConnectTimeoutError(<HTTPSConn",
-   "fail_days": 1
-  }
+  "ruido": {}
  }
 }
