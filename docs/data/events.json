@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:13+01:00",
+ "updated": "2026-12-30T02:05+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -419,43 +419,6 @@
  ],
  "events": [
   {
-   "date": "2026-12-28",
-   "title": "Feria Valencia: EXPOJOVE",
-   "type": "Feria",
-   "zones": [
-    "feria"
-   ],
-   "level": 2,
-   "start": "10:00",
-   "to": "20:30",
-   "people": "decenas de miles de visitantes",
-   "tip": "El metro (líneas 2 y 4, parada Fira València) y los accesos al recinto van llenos, sobre todo por la tarde y el fin de semana.",
-   "official": true,
-   "confirmed": true,
-   "approx": true,
-   "raw": "",
-   "tags": [],
-   "sid": "feria",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "title": "Fira València: EXPOJOVE",
-     "tip": "El metro (línies 2 i 4, parada Fira València) i els accessos al recinte van plens, sobretot per la vesprada i el cap de setmana.",
-     "people": "desenes de milers de visitants"
-    },
-    "en": {
-     "title": "Feria Valencia: EXPOJOVE",
-     "tip": "The metro (lines 2 and 4, Fira València stop) and the access roads to the venue are crowded, especially in the afternoon and at weekends.",
-     "people": "tens of thousands of visitors"
-    }
-   },
-   "from": "10:00",
-   "source": {
-    "name": "Feria Valencia (calendario oficial)",
-    "url": "https://www.expojove.com/"
-   }
-  },
-  {
    "date": "2026-12-29",
    "title": "Feria Valencia: EXPOJOVE",
    "type": "Feria",
@@ -490,72 +453,6 @@
    "source": {
     "name": "Feria Valencia (calendario oficial)",
     "url": "https://www.expojove.com/"
-   }
-  },
-  {
-   "date": "2026-12-29",
-   "title": "Luli Pampín en Valencia",
-   "type": "Concierto / espectáculo",
-   "zones": [
-    "roig"
-   ],
-   "level": 2,
-   "start": "18:00",
-   "to": "21:15",
-   "people": "hasta 15.000 personas",
-   "tip": "Evita el entorno del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
-   "official": true,
-   "confirmed": true,
-   "approx": true,
-   "raw": "",
-   "tags": [],
-   "sid": "roig_arena",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "tip": "Evita els voltants del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
-     "people": "fins a 15.000 persones"
-    },
-    "en": {
-     "tip": "Avoid the area around the Roig Arena (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
-     "people": "up to 15,000 people"
-    }
-   },
-   "from": "16:45",
-   "source": {
-    "name": "Roig Arena (web oficial)",
-    "url": "https://www.roigarena.com/es/event/luli-pampin-en-valencia-20261229/"
-   }
-  },
-  {
-   "date": "2026-12-29",
-   "title": "Nueva manifestación por las víctimas de la dana este martes en València",
-   "type": "Manifestación",
-   "zones": [],
-   "level": 2,
-   "start": "",
-   "to": "",
-   "people": "",
-   "tip": "Convocatoria publicada en prensa; hora y recorrido pueden cambiar. Las manifestaciones suelen cortar calles del centro y pueden ser ruidosas.",
-   "official": false,
-   "confirmed": false,
-   "approx": true,
-   "raw": "Nueva manifestación por las víctimas de la dana este martes en València Castellón Diario",
-   "tags": [],
-   "sid": "prensa",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "tip": "Convocatòria publicada en premsa; l'hora i el recorregut poden canviar. Les manifestacions solen tallar carrers del centre i poden ser sorolloses."
-    },
-    "en": {
-     "tip": "Call published in the press; time and route may change. Demonstrations usually close streets in the centre and can be noisy."
-    }
-   },
-   "from": "",
-   "source": {
-    "name": "Prensa: Castellón Diario",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQV9BQkwxakd2N09MdGxZWk9ycWxzck5rUk9fUGU3SkgyVkZTN3J2ei1zMWkxSTI1S2xpRXBSUnB1dl81WXpjWFYyNHBDV1ZsMnRPSVhVZW1kM3kycHFPXzNBb1lZOWpVeVB0NERDcFU1Z2o5RmQ1dGNaRklJNllpQ2N0bW42a3hMYmhqTjNqOUdFNWVmZzRlZkNkSTF1ZExxSFE?oc=5"
    }
   },
   {
@@ -3436,6 +3333,41 @@
   },
   {
    "date": "2027-02-28",
+   "title": "RAMONETS",
+   "type": "Concierto / espectáculo",
+   "zones": [
+    "roig"
+   ],
+   "level": 1,
+   "start": "12:30",
+   "to": "15:45",
+   "people": "hasta 2.000 personas",
+   "tip": "Evita el entorno del Auditorio del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
+   "official": true,
+   "confirmed": true,
+   "approx": true,
+   "raw": "",
+   "tags": [],
+   "sid": "roig_arena",
+   "geo": [],
+   "i18n": {
+    "va": {
+     "tip": "Evita els voltants del Auditori del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
+     "people": "fins a 2.000 persones"
+    },
+    "en": {
+     "tip": "Avoid the area around the Roig Arena Auditorium (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
+     "people": "up to 2,000 people"
+    }
+   },
+   "from": "11:15",
+   "source": {
+    "name": "Roig Arena (web oficial)",
+    "url": "https://www.roigarena.com/es/event/ramonets-presenta-sindicat-revolurock-20270228/"
+   }
+  },
+  {
+   "date": "2027-02-28",
    "title": "Fallas: la Crida (inicio de las Fallas)",
    "type": "Fiesta / desfile",
    "zones": [
@@ -3471,6 +3403,41 @@
    "source": {
     "name": "Calendario de fiestas de València (fechas fijas)",
     "url": "https://www.visitvalencia.com/agenda-valencia/fallas-valencia"
+   }
+  },
+  {
+   "date": "2027-02-28",
+   "title": "Levante UD – RC Deportivo (LALIGA EA SPORTS)",
+   "type": "Fútbol",
+   "zones": [
+    "ciutat"
+   ],
+   "level": 3,
+   "start": "",
+   "to": "",
+   "people": "hasta 26.000 personas",
+   "tip": "Evita el entorno del estadio (Orriols, Av. Hermanos Machado) y el metro de Orriols en esa franja. La hora aún no está anunciada: LaLiga la confirma 2-3 semanas antes y el partido puede moverse un día.",
+   "official": true,
+   "confirmed": false,
+   "approx": false,
+   "raw": "",
+   "tags": [],
+   "sid": "laliga",
+   "geo": [],
+   "i18n": {
+    "va": {
+     "tip": "Evita els voltants de l'estadi (Orriols, Av. Germans Machado) i el metro d'Orriols en eixa franja. L'hora encara no està anunciada: LaLiga la confirma 2-3 setmanes abans i el partit es pot moure un dia.",
+     "people": "fins a 26.000 persones"
+    },
+    "en": {
+     "tip": "Avoid the area around the stadium (Orriols, Av. Hermanos Machado) and Orriols metro station during this time. Kick-off time not announced yet: LaLiga confirms it 2-3 weeks before and the match may move by a day.",
+     "people": "up to 26,000 people"
+    }
+   },
+   "from": "",
+   "source": {
+    "name": "LaLiga (web oficial)",
+    "url": "https://www.laliga.com/clubes/levante-ud/proximos-partidos"
    }
   },
   {
@@ -4745,6 +4712,43 @@
     "name": "Feria Valencia (calendario oficial)",
     "url": "https://www.japanweekend.com/valencia"
    }
+  },
+  {
+   "date": "2027-05-09",
+   "title": "Feria Valencia: JAPAN WEEKEND VALENCIA (ED.1)",
+   "type": "Feria",
+   "zones": [
+    "feria"
+   ],
+   "level": 2,
+   "start": "10:00",
+   "to": "20:30",
+   "people": "decenas de miles de visitantes",
+   "tip": "El metro (líneas 2 y 4, parada Fira València) y los accesos al recinto van llenos, sobre todo por la tarde y el fin de semana.",
+   "official": true,
+   "confirmed": true,
+   "approx": true,
+   "raw": "",
+   "tags": [],
+   "sid": "feria",
+   "geo": [],
+   "i18n": {
+    "va": {
+     "title": "Fira València: JAPAN WEEKEND VALENCIA (ED.1)",
+     "tip": "El metro (línies 2 i 4, parada Fira València) i els accessos al recinte van plens, sobretot per la vesprada i el cap de setmana.",
+     "people": "desenes de milers de visitants"
+    },
+    "en": {
+     "title": "Feria Valencia: JAPAN WEEKEND VALENCIA (ED.1)",
+     "tip": "The metro (lines 2 and 4, Fira València stop) and the access roads to the venue are crowded, especially in the afternoon and at weekends.",
+     "people": "tens of thousands of visitors"
+    }
+   },
+   "from": "10:00",
+   "source": {
+    "name": "Feria Valencia (calendario oficial)",
+    "url": "https://www.japanweekend.com/valencia"
+   }
   }
  ],
  "notices": [],
@@ -5822,7 +5826,7 @@
    "id": "laliga",
    "name": "LaLiga (Valencia CF y Levante UD)",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "id": "roig_arena",
@@ -5840,7 +5844,7 @@
    "id": "feria",
    "name": "Feria Valencia (calendario oficial de ferias)",
    "ok": true,
-   "count": 56
+   "count": 55
   },
   {
    "id": "cruceros",
@@ -5858,7 +5862,7 @@
    "id": "prensa",
    "name": "Prensa (Google News): manifestaciones y huelgas, marcadas como «sin confirmar»",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "meteo",
@@ -5894,7 +5898,7 @@
  "health": {
   "geoportal": {
    "zero_since": "2026-12-29",
-   "zero_days": 1
+   "zero_days": 2
   },
   "laliga": {},
   "roig_arena": {},
@@ -5902,13 +5906,16 @@
   "feria": {},
   "cruceros": {
    "zero_since": "2026-12-17",
-   "zero_days": 13
+   "zero_days": 14
   },
   "fiestas": {},
-  "prensa": {},
+  "prensa": {
+   "zero_since": "2026-12-30",
+   "zero_days": 1
+  },
   "meteo": {
    "zero_since": "2026-12-23",
-   "zero_days": 7
+   "zero_days": 8
   },
   "refugios": {},
   "fallas": {},
