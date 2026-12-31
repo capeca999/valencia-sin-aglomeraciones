@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:05+01:00",
+ "updated": "2026-12-31T01:52+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -418,43 +418,6 @@
   }
  ],
  "events": [
-  {
-   "date": "2026-12-29",
-   "title": "Feria Valencia: EXPOJOVE",
-   "type": "Feria",
-   "zones": [
-    "feria"
-   ],
-   "level": 2,
-   "start": "10:00",
-   "to": "20:30",
-   "people": "decenas de miles de visitantes",
-   "tip": "El metro (líneas 2 y 4, parada Fira València) y los accesos al recinto van llenos, sobre todo por la tarde y el fin de semana.",
-   "official": true,
-   "confirmed": true,
-   "approx": true,
-   "raw": "",
-   "tags": [],
-   "sid": "feria",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "title": "Fira València: EXPOJOVE",
-     "tip": "El metro (línies 2 i 4, parada Fira València) i els accessos al recinte van plens, sobretot per la vesprada i el cap de setmana.",
-     "people": "desenes de milers de visitants"
-    },
-    "en": {
-     "title": "Feria Valencia: EXPOJOVE",
-     "tip": "The metro (lines 2 and 4, Fira València stop) and the access roads to the venue are crowded, especially in the afternoon and at weekends.",
-     "people": "tens of thousands of visitors"
-    }
-   },
-   "from": "10:00",
-   "source": {
-    "name": "Feria Valencia (calendario oficial)",
-    "url": "https://www.expojove.com/"
-   }
-  },
   {
    "date": "2026-12-30",
    "title": "Feria Valencia: EXPOJOVE",
@@ -2251,6 +2214,37 @@
    "source": {
     "name": "Roig Arena (web oficial)",
     "url": "https://www.roigarena.com/es/event/editors-20270130/"
+   }
+  },
+  {
+   "date": "2027-01-30",
+   "title": "Los sindicatos educativos valencianos convocan manifestaciones el 30 de enero y huelgas territoriales en febrero contra la Generalitat",
+   "type": "Manifestación",
+   "zones": [],
+   "level": 2,
+   "start": "",
+   "to": "",
+   "people": "",
+   "tip": "Convocatoria publicada en prensa; hora y recorrido pueden cambiar. Las manifestaciones suelen cortar calles del centro y pueden ser ruidosas.",
+   "official": false,
+   "confirmed": false,
+   "approx": true,
+   "raw": "Los sindicatos educativos valencianos convocan manifestaciones el 30 de enero y huelgas territoriales en febrero contra la Generalitat elDiario.es",
+   "tags": [],
+   "sid": "prensa",
+   "geo": [],
+   "i18n": {
+    "va": {
+     "tip": "Convocatòria publicada en premsa; l'hora i el recorregut poden canviar. Les manifestacions solen tallar carrers del centre i poden ser sorolloses."
+    },
+    "en": {
+     "tip": "Call published in the press; time and route may change. Demonstrations usually close streets in the centre and can be noisy."
+    }
+   },
+   "from": "",
+   "source": {
+    "name": "Prensa: elDiario.es",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNRGo1U3NZQ3JMNy04WkYzTDV3RkduSEhEdTMyZENzZEV5OEE0eGozazFFWEc3NnpodVNleEtYWk9jRVBzODA5dGxjWDhQVnRLOFkzUENiVlhZRkF0VVNvbEFNSERSclZETEV4aGk1bkxyWXFFRnlfNUlITjBYYnY3eWFQUDFseVdjRm1mODBuYjZMclpjWlBpNS1xT2RmckloNkZkOW0xZTVnbzIzSEhIVVhZSUplUF9udUhrTXBzMW9NZk5sZFZPWHVvdVdkOHBvS0R0YkpJMEhzN2hmSVhYVVBRQUVpYUxBLUJMcVVDeWVieDNVbDRVTHlOMWl0SkHSAYQCQVVfeXFMTWFrMGFJSUhsLTBxWVJERWNyeFUzUGJxTXUyLVdCcWJVV3U1czFlYzdjVjlZMnRUcFpWZ1hiX2h5WnkzVmJ6ZkFmM0ZES0lyWDlRelRxT3lNM1BfSmw0enFNNlk1SERPZVFsRXhPLUJyYUVfa05RVU53UVlZcXk0OW9QXy1vd2dTZHVuTnhEc1k3c2xLRlN0dFEtZl9QMUZ1c211WklFOVQ5N1dqa1gwQlhKWWstWUpDMTFhenZIZmVIT1ZEQmE4WE51TWF5WWRYLVN0NzJsODVSU08wejZ0U21aTUhHcnA3OFI5MjNOVFZQTWtrNTBUbnV5QkVpNVBWV0czWjM?oc=5"
    }
   },
   {
@@ -5844,7 +5838,7 @@
    "id": "feria",
    "name": "Feria Valencia (calendario oficial de ferias)",
    "ok": true,
-   "count": 55
+   "count": 54
   },
   {
    "id": "cruceros",
@@ -5862,7 +5856,7 @@
    "id": "prensa",
    "name": "Prensa (Google News): manifestaciones y huelgas, marcadas como «sin confirmar»",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "meteo",
@@ -5891,14 +5885,15 @@
   {
    "id": "ruido",
    "name": "Ajuntament de València · Sonómetros de Ruzafa (datos abiertos)",
-   "ok": true,
-   "count": 16
+   "ok": false,
+   "count": 16,
+   "error": "No se pudo descargar https://opendata.vlci.valencia.es/api/3/action/package_search?q=soroll+Russafa&rows=60: HTTPSConnectionPool(host='opendata.vlci.valencia.es', port=443): Max retries exceeded with url: /api/3/action/package_search?q=soroll+Russafa&rows=60 (Caused by ConnectTimeoutError(<HTTPSConn"
   }
  ],
  "health": {
   "geoportal": {
    "zero_since": "2026-12-29",
-   "zero_days": 2
+   "zero_days": 3
   },
   "laliga": {},
   "roig_arena": {},
@@ -5906,20 +5901,21 @@
   "feria": {},
   "cruceros": {
    "zero_since": "2026-12-17",
-   "zero_days": 14
+   "zero_days": 15
   },
   "fiestas": {},
-  "prensa": {
-   "zero_since": "2026-12-30",
-   "zero_days": 1
-  },
+  "prensa": {},
   "meteo": {
    "zero_since": "2026-12-23",
-   "zero_days": 8
+   "zero_days": 9
   },
   "refugios": {},
   "fallas": {},
   "zas": {},
-  "ruido": {}
+  "ruido": {
+   "fail_since": "2026-12-31",
+   "last_error": "No se pudo descargar https://opendata.vlci.valencia.es/api/3/action/package_search?q=soroll+Russafa&rows=60: HTTPSConnectionPool(host='opendata.vlci.valencia.es', port=443): Max retries exceeded with url: /api/3/action/package_search?q=soroll+Russafa&rows=60 (Caused by ConnectTimeoutError(<HTTPSConn",
+   "fail_days": 1
+  }
  }
 }
