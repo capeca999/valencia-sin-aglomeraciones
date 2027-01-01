@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:37+01:00",
+ "updated": "2027-01-01T23:15+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -4838,7 +4838,7 @@
    "kind": "wind",
    "level": 1,
    "from": "2027-01-02T00:00+01:00",
-   "to": "2027-01-02T05:59+01:00",
+   "to": "2027-01-02T02:59+01:00",
    "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos?k=val"
   },
   {
@@ -4851,7 +4851,7 @@
   {
    "kind": "wind",
    "level": 2,
-   "from": "2027-01-02T06:00+01:00",
+   "from": "2027-01-02T03:00+01:00",
    "to": "2027-01-02T17:59+01:00",
    "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos?k=val"
   },
