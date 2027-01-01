@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:52+01:00",
+ "updated": "2027-01-01T02:06+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -419,43 +419,6 @@
  ],
  "events": [
   {
-   "date": "2026-12-30",
-   "title": "Feria Valencia: EXPOJOVE",
-   "type": "Feria",
-   "zones": [
-    "feria"
-   ],
-   "level": 2,
-   "start": "10:00",
-   "to": "20:30",
-   "people": "decenas de miles de visitantes",
-   "tip": "El metro (líneas 2 y 4, parada Fira València) y los accesos al recinto van llenos, sobre todo por la tarde y el fin de semana.",
-   "official": true,
-   "confirmed": true,
-   "approx": true,
-   "raw": "",
-   "tags": [],
-   "sid": "feria",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "title": "Fira València: EXPOJOVE",
-     "tip": "El metro (línies 2 i 4, parada Fira València) i els accessos al recinte van plens, sobretot per la vesprada i el cap de setmana.",
-     "people": "desenes de milers de visitants"
-    },
-    "en": {
-     "title": "Feria Valencia: EXPOJOVE",
-     "tip": "The metro (lines 2 and 4, Fira València stop) and the access roads to the venue are crowded, especially in the afternoon and at weekends.",
-     "people": "tens of thousands of visitors"
-    }
-   },
-   "from": "10:00",
-   "source": {
-    "name": "Feria Valencia (calendario oficial)",
-    "url": "https://www.expojove.com/"
-   }
-  },
-  {
    "date": "2026-12-31",
    "title": "Feria Valencia: EXPOJOVE",
    "type": "Feria",
@@ -490,45 +453,6 @@
    "source": {
     "name": "Feria Valencia (calendario oficial)",
     "url": "https://www.expojove.com/"
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Nochevieja en la Plaza del Ayuntamiento",
-   "type": "Fiesta / desfile",
-   "zones": [
-    "ayuntamiento"
-   ],
-   "level": 3,
-   "start": "22:00",
-   "to": "01:30",
-   "people": "decenas de miles de personas",
-   "tip": "Campanadas, música y fuegos artificiales. Hay petardos, mucho ruido y olor a pólvora en toda la ciudad; si te afecta el ruido, lleva protección auditiva.",
-   "official": false,
-   "confirmed": true,
-   "approx": true,
-   "raw": "",
-   "tags": [
-    "fuego"
-   ],
-   "sid": "fiestas",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "title": "Nit de Cap d'Any a la plaça de l'Ajuntament",
-     "tip": "Campanades, música i focs artificials. Hi ha petards, molt de soroll i olor de pólvora per tota la ciutat; si t'afecta el soroll, porta protecció auditiva.",
-     "people": "desenes de milers de persones"
-    },
-    "en": {
-     "title": "New Year's Eve in Plaza del Ayuntamiento",
-     "tip": "Midnight bells, music and fireworks. There are firecrackers, lots of noise and the smell of gunpowder all over the city; if noise affects you, bring ear protection.",
-     "people": "tens of thousands of people"
-    }
-   },
-   "from": "22:00",
-   "source": {
-    "name": "Calendario de fiestas de València (fechas fijas)",
-    "url": "https://www.visitvalencia.com/agenda-valencia"
    }
   },
   {
@@ -4940,7 +4864,36 @@
    "source": "https://opendata.vlci.valencia.es/dataset/t248670-daily"
   }
  ],
- "weather": [],
+ "weather": [
+  {
+   "kind": "wind",
+   "level": 1,
+   "from": "2027-01-02T00:00+01:00",
+   "to": "2027-01-02T05:59+01:00",
+   "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos?k=val"
+  },
+  {
+   "kind": "coastal",
+   "level": 1,
+   "from": "2027-01-02T00:00+01:00",
+   "to": "2027-01-02T15:59+01:00",
+   "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos?k=val"
+  },
+  {
+   "kind": "wind",
+   "level": 2,
+   "from": "2027-01-02T06:00+01:00",
+   "to": "2027-01-02T17:59+01:00",
+   "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos?k=val"
+  },
+  {
+   "kind": "wind",
+   "level": 1,
+   "from": "2027-01-02T18:00+01:00",
+   "to": "2027-01-02T23:59+01:00",
+   "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos?k=val"
+  }
+ ],
  "refuges": [
   {
    "name": "Biblioteca Clara Santiró i Font",
@@ -5838,7 +5791,7 @@
    "id": "feria",
    "name": "Feria Valencia (calendario oficial de ferias)",
    "ok": true,
-   "count": 54
+   "count": 53
   },
   {
    "id": "cruceros",
@@ -5862,7 +5815,7 @@
    "id": "meteo",
    "name": "AEMET · avisos meteorológicos (vía MeteoAlarm)",
    "ok": true,
-   "count": 0
+   "count": 4
   },
   {
    "id": "refugios",
@@ -5892,7 +5845,7 @@
  "health": {
   "geoportal": {
    "zero_since": "2026-12-29",
-   "zero_days": 3
+   "zero_days": 4
   },
   "laliga": {},
   "roig_arena": {},
@@ -5900,14 +5853,11 @@
   "feria": {},
   "cruceros": {
    "zero_since": "2026-12-17",
-   "zero_days": 15
+   "zero_days": 16
   },
   "fiestas": {},
   "prensa": {},
-  "meteo": {
-   "zero_since": "2026-12-23",
-   "zero_days": 9
-  },
+  "meteo": {},
   "refugios": {},
   "fallas": {},
   "zas": {},
