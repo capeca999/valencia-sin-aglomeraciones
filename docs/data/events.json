@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T13:09+01:00",
+ "updated": "2027-01-02T21:44+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -525,41 +525,6 @@
    "source": {
     "name": "Roig Arena (web oficial)",
     "url": "https://www.roigarena.com/es/event/harry-sinfonico-12-270102/"
-   }
-  },
-  {
-   "date": "2027-01-02",
-   "title": "Levante UD – Valencia CF (LALIGA EA SPORTS)",
-   "type": "Fútbol",
-   "zones": [
-    "ciutat"
-   ],
-   "level": 3,
-   "start": "16:15",
-   "to": "19:15",
-   "people": "hasta 26.000 personas",
-   "tip": "Evita el entorno del estadio (Orriols, Av. Hermanos Machado) y el metro de Orriols en esa franja.",
-   "official": true,
-   "confirmed": true,
-   "approx": false,
-   "raw": "",
-   "tags": [],
-   "sid": "laliga",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "tip": "Evita els voltants de l'estadi (Orriols, Av. Germans Machado) i el metro d'Orriols en eixa franja.",
-     "people": "fins a 26.000 persones"
-    },
-    "en": {
-     "tip": "Avoid the area around the stadium (Orriols, Av. Hermanos Machado) and Orriols metro station during this time.",
-     "people": "up to 26,000 people"
-    }
-   },
-   "from": "14:15",
-   "source": {
-    "name": "LaLiga (web oficial)",
-    "url": "https://www.laliga.com/clubes/levante-ud/proximos-partidos"
    }
   },
   {
@@ -1714,6 +1679,41 @@
   },
   {
    "date": "2027-01-23",
+   "title": "Muse 2027",
+   "type": "Concierto / espectáculo",
+   "zones": [
+    "roig"
+   ],
+   "level": 2,
+   "start": "20:30",
+   "to": "23:45",
+   "people": "hasta 15.000 personas",
+   "tip": "Evita el entorno del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
+   "official": true,
+   "confirmed": true,
+   "approx": true,
+   "raw": "",
+   "tags": [],
+   "sid": "roig_arena",
+   "geo": [],
+   "i18n": {
+    "va": {
+     "tip": "Evita els voltants del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
+     "people": "fins a 15.000 persones"
+    },
+    "en": {
+     "tip": "Avoid the area around the Roig Arena (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
+     "people": "up to 15,000 people"
+    }
+   },
+   "from": "19:15",
+   "source": {
+    "name": "Roig Arena (web oficial)",
+    "url": "https://www.roigarena.com/es/event/muse-20270123/"
+   }
+  },
+  {
+   "date": "2027-01-23",
    "title": "Fin de gira - Carlos Ares",
    "type": "Concierto / espectáculo",
    "zones": [
@@ -1745,41 +1745,6 @@
    "source": {
     "name": "Roig Arena (web oficial)",
     "url": "https://www.roigarena.com/es/event/carlos-ares-20270123/"
-   }
-  },
-  {
-   "date": "2027-01-23",
-   "title": "Muse 2027",
-   "type": "Concierto / espectáculo",
-   "zones": [
-    "roig"
-   ],
-   "level": 2,
-   "start": "",
-   "to": "",
-   "people": "hasta 15.000 personas",
-   "tip": "Evita el entorno del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
-   "official": true,
-   "confirmed": true,
-   "approx": true,
-   "raw": "",
-   "tags": [],
-   "sid": "roig_arena",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "tip": "Evita els voltants del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
-     "people": "fins a 15.000 persones"
-    },
-    "en": {
-     "tip": "Avoid the area around the Roig Arena (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
-     "people": "up to 15,000 people"
-    }
-   },
-   "from": "",
-   "source": {
-    "name": "Roig Arena (web oficial)",
-    "url": "https://www.roigarena.com/es/event/muse-20270123/"
    }
   },
   {
@@ -4764,20 +4729,6 @@
  "weather": [
   {
    "kind": "wind",
-   "level": 2,
-   "from": "2027-01-02T03:00+01:00",
-   "to": "2027-01-02T17:59+01:00",
-   "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos?k=val"
-  },
-  {
-   "kind": "coastal",
-   "level": 1,
-   "from": "2027-01-02T11:00+01:00",
-   "to": "2027-01-02T15:59+01:00",
-   "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos?k=val"
-  },
-  {
-   "kind": "wind",
    "level": 1,
    "from": "2027-01-02T18:00+01:00",
    "to": "2027-01-02T23:59+01:00",
@@ -5663,7 +5614,7 @@
    "id": "laliga",
    "name": "LaLiga (Valencia CF y Levante UD)",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "id": "roig_arena",
@@ -5705,7 +5656,7 @@
    "id": "meteo",
    "name": "AEMET · avisos meteorológicos (vía MeteoAlarm)",
    "ok": true,
-   "count": 3
+   "count": 1
   },
   {
    "id": "refugios",
