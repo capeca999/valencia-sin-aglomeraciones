@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:15+01:00",
+ "updated": "2027-01-02T02:02+01:00",
  "zones": {
   "roig": {
    "name": "Roig Arena",
@@ -419,43 +419,6 @@
  ],
  "events": [
   {
-   "date": "2026-12-31",
-   "title": "Feria Valencia: EXPOJOVE",
-   "type": "Feria",
-   "zones": [
-    "feria"
-   ],
-   "level": 2,
-   "start": "10:00",
-   "to": "20:30",
-   "people": "decenas de miles de visitantes",
-   "tip": "El metro (líneas 2 y 4, parada Fira València) y los accesos al recinto van llenos, sobre todo por la tarde y el fin de semana.",
-   "official": true,
-   "confirmed": true,
-   "approx": true,
-   "raw": "",
-   "tags": [],
-   "sid": "feria",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "title": "Fira València: EXPOJOVE",
-     "tip": "El metro (línies 2 i 4, parada Fira València) i els accessos al recinte van plens, sobretot per la vesprada i el cap de setmana.",
-     "people": "desenes de milers de visitants"
-    },
-    "en": {
-     "title": "Feria Valencia: EXPOJOVE",
-     "tip": "The metro (lines 2 and 4, Fira València stop) and the access roads to the venue are crowded, especially in the afternoon and at weekends.",
-     "people": "tens of thousands of visitors"
-    }
-   },
-   "from": "10:00",
-   "source": {
-    "name": "Feria Valencia (calendario oficial)",
-    "url": "https://www.expojove.com/"
-   }
-  },
-  {
    "date": "2027-01-01",
    "title": "Feria Valencia: EXPOJOVE",
    "type": "Feria",
@@ -490,41 +453,6 @@
    "source": {
     "name": "Feria Valencia (calendario oficial)",
     "url": "https://www.expojove.com/"
-   }
-  },
-  {
-   "date": "2027-01-01",
-   "title": "Concierto Año Nuevo",
-   "type": "Concierto / espectáculo",
-   "zones": [
-    "roig"
-   ],
-   "level": 2,
-   "start": "19:30",
-   "to": "22:45",
-   "people": "hasta 15.000 personas",
-   "tip": "Evita el entorno del Roig Arena (Quatre Carreres) y el transporte hacia allí en esa franja. La salida del público suele ser el momento más agobiante.",
-   "official": true,
-   "confirmed": true,
-   "approx": true,
-   "raw": "",
-   "tags": [],
-   "sid": "roig_arena",
-   "geo": [],
-   "i18n": {
-    "va": {
-     "tip": "Evita els voltants del Roig Arena (Quatre Carreres) i el transport cap allí en eixa franja. L'eixida del públic sol ser el moment més agobiant.",
-     "people": "fins a 15.000 persones"
-    },
-    "en": {
-     "tip": "Avoid the area around the Roig Arena (Quatre Carreres) and transport heading there during this time. The crowd leaving is usually the most overwhelming moment.",
-     "people": "up to 15,000 people"
-    }
-   },
-   "from": "18:15",
-   "source": {
-    "name": "Roig Arena (web oficial)",
-    "url": "https://www.roigarena.com/es/event/concierto-ano-nuevo-20270101/"
    }
   },
   {
@@ -5748,7 +5676,7 @@
    "id": "roig_arena",
    "name": "Roig Arena (web oficial)",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "id": "visitvalencia",
@@ -5760,7 +5688,7 @@
    "id": "feria",
    "name": "Feria Valencia (calendario oficial de ferias)",
    "ok": true,
-   "count": 53
+   "count": 52
   },
   {
    "id": "cruceros",
@@ -5814,7 +5742,7 @@
  "health": {
   "geoportal": {
    "zero_since": "2026-12-29",
-   "zero_days": 4
+   "zero_days": 5
   },
   "laliga": {},
   "roig_arena": {},
@@ -5822,12 +5750,12 @@
   "feria": {},
   "cruceros": {
    "zero_since": "2026-12-17",
-   "zero_days": 16
+   "zero_days": 17
   },
   "fiestas": {},
   "prensa": {
    "zero_since": "2027-01-01",
-   "zero_days": 1
+   "zero_days": 2
   },
   "meteo": {},
   "refugios": {},
